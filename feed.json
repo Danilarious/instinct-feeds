@@ -2600,6 +2600,27 @@
      "url": "https://farside.co.uk/zec/"
     }
    ]
+  },
+  {
+   "id": "mkt-night-btc-5pct-recross-2026-11-28-1935",
+   "date": "2026-11-28",
+   "topic": "blockchain",
+   "project": "cardano",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "NIGHT/BTC upside alert: re-crosses +5% at 7:35pm on a real 7.8% rise since the afternoon check",
+   "summary": "Evening pair re-crossing at about 7:35pm PT on November 28: NIGHT/BTC read 0.000000946252, up 13.54% over the trailing 24 hours, after the 1:35pm check showed +4.37% and ended the delivered morning leg below threshold, making this a literal new leg. The pair itself rose 7.83% and NIGHT rose 7.92% to $0.056111 since 1:35pm, so this crossing is a genuine fresh rise, not a rolling-window artifact. NIGHT's 24-hour dollar gain of 12.43% stays below the +15% dollar trigger.",
+   "detail": "Snapshot taken about 7:35pm PT on November 28 from the CoinGecko API; a record of the alert, not live data. Keep the measures separate: the 13.54% figure is the BTC-denominated pair's 24-hour comparison, while the dollar gain of 12.43% remains under the +15% FOMO threshold, so this is a pair notification, not the dollar trigger. The rest of the board at the same check: BTC $59,251, down 1.08%; ZEC $723.63, down 3.20%; ADA $0.144191, down 2.25%; ZEC/BTC 0.01220320, down 2.25%. Kraken's NIGHT last of $0.05618 confirms the dollar level with venue and timing differences. No support or new-low extension; anchors unchanged at $55,100, $677.61 and $0.04018. No verified new catalyst for the move, and no attribution to November 27's MOU. Kraken lists no NIGHT/BTC pair, so pair figures are CoinGecko-only. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
