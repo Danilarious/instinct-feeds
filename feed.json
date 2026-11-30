@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "topics": [
   {
    "id": "blockchain",
@@ -2699,6 +2699,69 @@
     {
      "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "blockchain",
+   "id": "mkt-night-zecbtc-overnight-legs-2026-11-30",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alerts / overnight legs, current status stated",
+   "title": "Overnight alerts: NIGHT fell through -5% in dollars and versus BTC; ZEC/BTC crossed +5%, left and re-crossed",
+   "summary": "At the 1:37am PST check on November 30, NIGHT traded at $0.051324, down 7.72% over the trailing 24 hours, and NIGHT/BTC read 0.000000867018, down 8.58%, both fresh negative recrosses after the 10:36pm check had both inside the -5% band (USD -3.94%, pair -4.92%). The actual move since 10:36pm was -4.01% in dollars and -2.60% versus BTC. ZEC/BTC read 0.01265298, up 6.00%, a fresh positive pair crossing even though the pair actually fell 0.43% since 10:36pm, so that crossing was rolling-window math, not a fresh rally. By 7:37am NIGHT in dollars had recrossed -5% again ($0.050435, -7.09%, after -4.62% at 4:37am; actual -0.87% since 4:37am), while NIGHT/BTC (-4.83%) and ZEC/BTC (+4.36%) were both back inside their bands. At 8:20am the pair status was: NIGHT/USD still below -5% at -6.33%, NIGHT/BTC just inside at -4.94%, and ZEC/BTC re-crossed at +6.19% (actual +1.44% since 7:37am).",
+   "detail": "Snapshots from the CoinGecko API at about 1:37am, 7:37am and 8:20am PST on November 30; a record of the alerts, not live data. Keep the measures separate: 24-hour percentages compare against a moving base, while since-check figures compare spot snapshots, and the two can point in opposite directions. At 8:20am NIGHT's dollar price was actually up 1.03% since 7:37am despite the -6.33% rolling reading. The overnight NIGHT/BTC and the 1:37am ZEC/BTC crossings are historical where they have since ended; only the legs named as current at 8:20am were still live. ZEC's dollar leg from the evening of November 29 had ended by 7:37am (ZEC $776.48, +4.63% at 8:20am), so the ZEC/BTC re-crossing is a BTC-pair alert, not a fresh dollar trigger. Kraken's NIGHT last of $0.05133 at 1:37am (low $0.05118) and $0.05052 at 7:37am (low $0.04981) corroborate the level. No named support break and no new long-term low: the delivered low anchor remains $0.04018 and all anchors are unchanged. No above -2% recovery has occurred in the downside sequence. No verified catalyst is attributed to either move. Kraken returned unknown asset pair for the direct BTC-pair request, so pair figures are CoinGecko-only. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "blockchain",
+   "id": "mkt-monday-digest-2026-11-30",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Morning snapshot / overnight legs delivered",
+   "title": "Monday digest: BTC $59,144; NIGHT still below -5% in dollars, ZEC/BTC above +5%",
+   "summary": "At 8:20am PST on November 30, CoinGecko showed BTC at $59,144, down 1.30% over the trailing 24 hours; ZEC at $776.48, up 4.63%; ADA at $0.143987, down 0.92%; and NIGHT at $0.050954, down 6.33%. ZEC/BTC read 0.01316229, up 6.19%, outperforming BTC, while NIGHT/BTC read 0.000000863726, down 4.94%, underperforming and just inside its -5% band. Kraken's lasts of $59,128.30 for BTC, $777.74 for ZEC, $0.143750 for ADA and $0.05109 for NIGHT (24-hour low $0.04981) are close; CoinGecko is used consistently.",
+   "detail": "The overnight NIGHT downside recross, the ZEC/BTC overnight and morning crossings and the 7:37am NIGHT dollar recross were delivered with this digest and are archived as their own alert entry, with historical and current legs separated. NIGHT's dollar price rose 1.03% since 7:37am despite the -6.33% rolling reading, so the window, not a new drop, explains much of the threshold status. No named support break or new long-term low; anchors unchanged at $55,100, $677.61 and $0.04018. No fresh primary-verified Zcash or Midnight milestone and no verified new AI sat-stacker launch this morning; a claimed Tachyon audit start is unverified and a Poloniex NIGHT listing notice has an unresolved token identity conflict, so neither is treated as fact here. Kraken lists no NIGHT/BTC or ZEC/BTC pair, so pair figures are CoinGecko-only. Historical snapshots, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "blockchain",
+   "id": "bbit-swiss-spot-bitcoin-etf-2026-11-30",
+   "project": "bitcoin",
+   "type": "Institutional access",
+   "status": "Issuer releases verified / access limited to qualified investors",
+   "title": "Switzerland's first spot Bitcoin ETF, BBIT, lists on SIX with AMINA as custodian",
+   "summary": "SIX's November 26 release welcomes the listing of the BIT Asset Management Bitcoin Fund ETF (BBIT), which it calls Switzerland's first Bitcoin ETF: issued by Pernet von Ballmoos AG, sponsored and managed by BIT Asset Management, tracking the SIX Reference Rate Bitcoin Index, traded in CHF and USD with Flow Traders as market maker, coins held offline at a Swiss bank. AMINA Bank's November 30 release names AMINA as the custodian under its CISA licence and says the fund is available to qualified investors.",
+   "detail": "This is an additional access route in Switzerland, not evidence of new inflows, price impact or availability to US retail investors. The qualified-investor limit comes from AMINA's own release; the SIX release describes the product as direct Bitcoin access through a Swiss-regulated fund and does not itself state the investor limit. AMINA's headline claim that BBIT is Europe's only crypto ETF is the custodian's marketing wording, not verified here. Both items are issuer or custodian press releases, not independent reporting. Not investment advice.",
+   "sources": [
+    {
+     "label": "SIX: BIT Asset Management brings Switzerland's first spot Bitcoin ETF to SIX (Nov 26)",
+     "url": "https://www.six-group.com/en/newsroom/media-releases/2026/20261126-bit-etf-issuer.html"
+    },
+    {
+     "label": "AMINA: BBIT live with AMINA as sole qualified custodian (Nov 30)",
+     "url": "https://aminagroup.com/press/europes-only-crypto-etf-bbit-now-live-with-amina-as-sole-qualified-custodian/"
     }
    ]
   }
