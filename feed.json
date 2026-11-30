@@ -2680,6 +2680,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-night-down-zec-up-2026-11-29-1936",
+   "date": "2026-11-29",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "Evening alerts: NIGHT crosses -5% in dollars and versus BTC; ZEC crosses +5% in dollars only",
+   "summary": "Two fresh threshold legs at the 7:36pm PST check on November 29. NIGHT traded at $0.052798, down 5.94% over the trailing 24 hours, a fresh downside -5% dollar cross, and NIGHT/BTC read 0.000000875395, down 7.62%, a fresh negative pair cross, after the 4:36pm check showed NIGHT up 1.83% in dollars and up 0.58% versus BTC. The actual moves since 4:36pm are smaller: NIGHT fell 2.22% in dollars and 2.90% versus BTC, so the rolling comparison window contributes materially to the threshold swing. ZEC traded at $770.35, up 6.31% over the trailing 24 hours, a fresh positive +5% dollar cross from +4.89% at 4:36pm, with an actual dollar rise of 2.18% between the checks. ZEC/BTC read 0.01277257, up 4.42%, outperforming BTC but below the pair's +5% threshold.",
+   "detail": "Snapshots taken about 7:36pm PST on November 29 from the CoinGecko API; a record of the alerts, not live data. Keep the measures separate: the 24-hour percentages compare against a moving base, while the since-4:36pm figures compare spot snapshots, and for NIGHT the window accounts for most of the threshold swing. The NIGHT leg is a fresh threshold cross, not a new long-term low or verified support break; the delivered low anchor remains $0.04018, and all anchors are unchanged at $55,100, $677.61 and $0.04018. The rest of the board at the same check: BTC $60,300, up 1.80%; ADA $0.144499, up 0.29%. Kraken's lasts of $0.05286 for NIGHT (24-hour low $0.05235) and $768.49 for ZEC corroborate the dollar levels with venue and timing differences. No newly verified material catalyst; current coverage recycles the MOU and Sapling drafts rather than a new activated policy or protocol event. Kraken returned unknown asset pair for the direct BTC-pair request again, so pair figures are CoinGecko-only. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
