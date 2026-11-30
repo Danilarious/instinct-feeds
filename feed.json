@@ -2764,6 +2764,27 @@
      "url": "https://aminagroup.com/press/europes-only-crypto-etf-bbit-now-live-with-amina-as-sole-qualified-custodian/"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-5pct-upcross-2026-11-30-1337",
+   "date": "2026-11-30",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "ZEC upside alert: back above +5% in dollars at 1:37pm, mostly window math (actual +0.56%)",
+   "summary": "Afternoon dollar threshold recross at about 1:37pm PST on November 30: ZEC traded at $774.55, up 5.98% over the trailing 24 hours, versus +2.64% at 10:37am, making this a fresh USD leg. The actual price rose only 0.56% since 10:37am, so the rolling comparison window does much of the work; this is not a sudden 6% rally. ZEC/BTC read 0.01320027, up 7.36%, outperforming BTC; that is the same pair upside leg already delivered this morning, not a new pair alert. NIGHT/BTC read 0.000000878642, down 4.10%, inside the pair's -5% band.",
+   "detail": "Snapshot taken about 1:37pm PST on November 30 from the CoinGecko API; a record of the alert, not live data. Keep the measures separate: the 5.98% and 7.36% figures compare against a moving base, while the 0.56% since-10:37am figure compares spot snapshots. NIGHT at $0.051556, down 5.33%, remains the same USD downside leg already delivered, with no above -2% recovery. The rest of the board: BTC $58,764, down 1.12%; ADA $0.143876, up 1.01%. Kraken's ZEC last of $775.55 corroborates the dollar level with venue and timing differences. No support or anchor break; anchors unchanged at $55,100, $677.61 and $0.04018. No newly verified catalyst: an unresolved Poloniex token-identity conflict and an undated NMKR integration headline do not establish a fresh listing or launch. Pair figures are CoinGecko-only, since Kraken's direct pair check this morning returned unknown asset pair. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
