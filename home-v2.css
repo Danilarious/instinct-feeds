@@ -1,6 +1,4 @@
-/* Home page restyle v2. Loaded only by index.html. Does not touch style.css or chapter pages. */
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&display=swap');
-:root{--display:'Fraunces','Cooper Black',Georgia,serif;--red:#C7432B;--coral:#E85D3A;--sage:#B4C8C0;--lav:#D2CBEB;--ease:cubic-bezier(.19,1,.22,1);--spring:cubic-bezier(.5,1.6,.4,1)}
+/* Home page restyle v2. Loaded only by index.html after tokens.css. Does not touch style.css or chapter pages. */
 body{font-size:16px}
 .mast{border-bottom:3px solid var(--ink)}
 .mast-inner{align-items:center;font-size:11px}
@@ -38,10 +36,7 @@ body{font-size:16px}
 .toc-dot::before{content:"NEW"}
 .toc-foot{font-size:11px}
 footer{border-top:3px solid var(--ink)}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
-@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-10px) rotate(var(--r,0deg))}}
 .toc-hero::before{--r:14deg}
 .toc-section>summary:focus-visible{outline-offset:-4px}
 @media(max-width:900px){.toc-hero::after{right:4%;top:20px;width:52px;height:52px}.toc-hero::before{display:none}}
 @media(max-width:600px){.toc-hero{padding:34px 0 18px}.toc-hero h1{font-size:clamp(46px,15vw,64px)}.toc-hero .intro{font-size:16px}.toc-section{border-radius:14px;box-shadow:4px 4px 0 var(--ink);margin-bottom:20px}.toc-section>summary{padding:14px 16px}.toc-items{padding:2px 16px 10px}.toc-items>li{font-size:17px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
