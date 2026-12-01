@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "topics": [
   {
    "id": "blockchain",
@@ -2783,6 +2783,39 @@
     {
      "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "ordinals-field-guide-2026-12-01",
+   "date": "2026-12-01",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Weekly field guide",
+   "status": "Published edition / source-linked research",
+   "title": "Ordinals field guide: sliding Bitcoin sales and a block-driven shared inscription",
+   "summary": "The December 1 edition covers press reports of CryptoSlam data showing Bitcoin NFT sales down for a second week and led by BRC-20 token trades, an artist's account of a block-hash-driven layer on a shared inscription, and newsletter-reported mints that are not confirmed.",
+   "detail": "Market figures are press reports (crypto.news, TokenPost) of CryptoSlam snapshots and were not checked against CryptoSlam directly; BRC-20 sales are token trades, not art sales. The filament description is the artist's own post about his layer. Shielded Wizards and RGBStone status comes from a newsletter summarizing social posts; no project announcement was recovered, and RGB is separate from Ordinals inscriptions. No market-wide ranking or sales total was verified. The separate field guide preserves all earlier editions and original cards.",
+   "sources": [
+    {
+     "label": "December 1 field guide and archive",
+     "url": "https://danilarious-ordinals-field-guide.netlify.app/"
+    },
+    {
+     "label": "Weekly NFT sales report (crypto.news)",
+     "url": "https://crypto.news/weekly-nft-sales-fall-nov-28/"
+    },
+    {
+     "label": "Weekly NFT sales report (TokenPost)",
+     "url": "https://www.tokenpost.com/news/investing/66092"
+    },
+    {
+     "label": "filament artist post (Ben Meadows)",
+     "url": "https://thebenmeadows.com/blog/filament/"
+    },
+    {
+     "label": "ExtraOrdinal Weekly #460",
+     "url": "https://xo-daily.beehiiv.com/p/extraordinal-weekly-460-christmas-come-early"
     }
    ]
   }
