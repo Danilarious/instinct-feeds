@@ -1,0 +1,43 @@
+/* Feeds chapter pages restyle. Link after style.css and tokens.css. Restyle only: no markup or content changes. */
+.mast-inner{align-items:center;font-size:11px}
+.mast-inner>a{background:var(--ink);color:var(--yellow);padding:7px 14px;border-radius:var(--r-pill);letter-spacing:.08em;transition:transform var(--t) var(--spring)}
+.mast-inner>a:hover{transform:rotate(-2deg) scale(1.04)}
+.mast-inner>span{border:2px solid var(--ink);background:#fff;padding:6px 14px;border-radius:var(--r-pill);transform:rotate(1.5deg)}
+.chapter-links a{border:2px solid var(--ink);border-radius:var(--r-pill);padding:10px 16px;background:#fff;transition:transform var(--t) var(--spring),box-shadow var(--t) var(--ease)}
+.chapter-links a:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.chapter-links a[aria-current]{background:var(--yellow);box-shadow:3px 3px 0 var(--ink)}
+.eyebrow{display:inline-block;background:#fff;border:2px solid var(--ink);border-radius:var(--r-pill);padding:6px 14px;color:var(--ink);transform:rotate(-1.5deg)}
+.hero h1,.page h1{font-family:var(--display);font-weight:900;letter-spacing:-.03em;line-height:.98}
+h2{font-family:var(--display);font-weight:900;letter-spacing:-.02em}
+h3{font-family:var(--display);font-weight:800;letter-spacing:-.01em}
+.signal-art{border-radius:var(--r-card);border:var(--bw) solid var(--ink);box-shadow:var(--shadow-lift)}
+.signal-art .nodes span,.nodes span{border-radius:var(--r-sm);border:2px solid var(--ink)}
+.view-tabs{border-radius:var(--r-card);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:6px}
+.view-tabs button,.view-tabs a{border-radius:var(--r-pill);transition:background var(--t) var(--ease),transform var(--t) var(--spring)}
+.view-tabs button:hover,.view-tabs a:hover{transform:translateY(-2px)}
+.view-tabs button[aria-pressed=true]{box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+.chapter{border-bottom-width:2px}
+.stamp{border:2px solid var(--ink);border-radius:var(--r-sm);background:#fff}
+.note,.project-card,.resource-card,.event,.method,.at-tool,.repo-pick{border:var(--bw) solid var(--ink);border-radius:var(--r-card);box-shadow:var(--shadow);overflow:hidden;transition:transform var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.note:hover,.project-card:hover,.resource-card:hover,.event:hover,.at-tool:hover,.repo-pick:hover{transform:translate(-2px,-2px);box-shadow:var(--shadow-lift)}
+.note-top{border-bottom-width:var(--bw)}
+.note-links{border-top-width:2px}
+.method{box-shadow:6px 6px 0 var(--yellow)}
+.project-card .symbol{border:2px solid var(--ink);border-radius:var(--r-sm)}
+input,select{border:var(--bw) solid var(--ink);border-radius:var(--r-sm);box-shadow:3px 3px 0 var(--ink)}
+.project-filters button,.repo-archive-controls button{border:2px solid var(--ink);border-radius:var(--r-pill);background:#fff;transition:transform var(--t) var(--spring),background var(--t) var(--ease)}
+.project-filters button:hover,.repo-archive-controls button:hover{transform:translateY(-2px)}
+.project-filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.project-card button{border-radius:var(--r-pill);box-shadow:3px 3px 0 var(--ink);transition:transform var(--t) var(--spring)}
+.project-card button:hover{transform:translate(-2px,-2px)}
+.repo-archive-controls input{border-radius:var(--r-sm)}
+.note-links a,.event a,.resource-card a{transition:color .2s}
+.note-links a:hover,.event a:hover,.resource-card a:hover{color:var(--red)}
+/* chapter 02 and 03 specific blocks */
+.section-nav{border-radius:var(--r-card);border-width:var(--bw);box-shadow:var(--shadow)}
+.feature,.card,.thread,.spotlight,.voice,.topic-tile,.repo,.safety,.world-art,.creator-art,.scene,.status{border-radius:var(--r-card)}
+.world-art,.creator-art,.feature,.card,.spotlight{border-width:var(--bw)}
+.cta{border-radius:var(--r-pill);box-shadow:3px 3px 0 var(--ink);transition:transform var(--t) var(--spring)}
+.cta:hover{transform:translate(-2px,-2px)}
+footer{border-top:var(--bw) solid var(--ink)}
+@media(max-width:600px){.note,.project-card,.resource-card,.event,.method,.at-tool,.repo-pick{border-radius:14px;box-shadow:4px 4px 0 var(--ink)}.chapter-links a{flex:1 1 100%}}
