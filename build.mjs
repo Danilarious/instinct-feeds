@@ -6,7 +6,7 @@ const m=JSON.parse(fs.readFileSync('multi-agent.json','utf8'));
 const a=JSON.parse(fs.readFileSync('agentic-trading.json','utf8'));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist/data',{recursive:true});
-for(const f of ['index.html','blockchain.html','style.css','home-v2.css','app.js','creators.html','creators.json','multi-agent.html','multi-agent.json','agent-town.html','repo-archive.js','repo-archive.css','graph-engineering.html'])fs.copyFileSync(f,'dist/'+f);
+for(const f of ['index.html','blockchain.html','style.css','tokens.css','theme-v2.css','home-v2.css','app.js','creators.html','creators.json','multi-agent.html','multi-agent.json','agent-town.html','repo-archive.js','repo-archive.css','graph-engineering.html'])fs.copyFileSync(f,'dist/'+f);
 fs.copyFileSync('feed.json','dist/data/feed.json');fs.copyFileSync('agentic-trading.json','dist/data/agentic-trading.json');fs.writeFileSync('dist/feed-data.js','window.FEED_DATA='+JSON.stringify(d)+';');
 const latest=(arr,n)=>[...arr].sort((x,y)=>y.date.localeCompare(x.date)).slice(0,n).map(e=>({date:e.date,title:e.title}));
 const laneSig=arr=>createHash('sha256').update(JSON.stringify(arr)).digest('hex').slice(0,12);
