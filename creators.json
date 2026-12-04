@@ -1,7 +1,86 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "editorial": "A checked collection, not a live trend chart. Dates on notes are publication dates when known; repository metrics are snapshots. Older essays are marked as archive. Inclusion is not endorsement.",
  "entries": [
+  {
+   "id": "suno-kelley-dismissal-denied-20261125",
+   "date": "2026-11-25",
+   "kind": "Court ruling / procedural",
+   "lens": "Rights & labor",
+   "title": "Judge denies Suno's motion to dismiss the Isbell publicity-rights class action, on the amended complaint",
+   "summary": "Complete Music Update reports that US District Judge Angel Kelley denied Suno's motion to dismiss Jason Isbell and David Lowery's right-of-publicity case on November 25, one day after the amended complaint added 16 plaintiffs, saying the motion was denied \"in light of the amended complaint\". Digital Music News, which broke the ruling, says the full order was not yet public.",
+   "detail": "This is the follow-up to the November 25 entry on the amended complaint, which noted Suno's November 3 motion to dismiss. The denial is procedural: it does not decide Suno's defenses on the merits, and a renewed dismissal motion against the amended complaint is possible. Suno says users cannot prompt for a specific artist and that its training data has no artist-name field; the complaint answers with examples where the platform replaces an artist's name with style descriptions. Allegations are claims, not established fact, and Suno denies wrongdoing.",
+   "sources": [
+    {
+     "label": "Complete Music Update, November 26",
+     "url": "https://completemusicupdate.com/judge-declines-to-dismiss-suno-publicity-rights-case-as-sixteen-more-musicians-join-the-legal-battle/"
+    },
+    {
+     "label": "Digital Music News, November 25",
+     "url": "https://www.digitalmusicnews.com/2026/11/25/lowery-v-suno-dismissal-motion-rejected/"
+    }
+   ]
+  },
+  {
+   "id": "udio-sony-logs-order-20261201",
+   "date": "2026-12-01",
+   "kind": "Court order / discovery",
+   "lens": "Music & sound",
+   "title": "Udio ordered to hand Sony a sample of its prompt and output logs by December 18",
+   "summary": "Music Business Worldwide reports that Judge Jeannette Vargas of the Southern District of New York entered an order on December 1 requiring Udio to produce a sample of its prompt and output logs to Sony Music by December 18. The logs are the records of what users typed into the generator and what it produced.",
+   "detail": "The deadline follows a joint letter of November 18 asking to push back the earlier November 20 date. According to that letter, the parties jointly hired a neutral statistician to design a representative sample, and the design was still being refined. The sample size and the size of the full logs were not disclosed. The case is Sony's copyright suit over alleged unauthorized training, pending since June 2024. A discovery order says nothing about who will win.",
+   "sources": [
+    {
+     "label": "Music Business Worldwide, December 2",
+     "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/"
+    }
+   ]
+  },
+  {
+   "id": "genoa-italian-brainrot-ai-authorship-20261202",
+   "date": "2026-12-02",
+   "kind": "Court order / legal analysis",
+   "lens": "Rights & labor",
+   "title": "A Genoa court says documenting prompts is not enough to show human authorship of AI characters",
+   "summary": "Legal500 reports that the Court of Genoa, in an order of November 6, refused an interim injunction sought by creators of \"Italian Brainrot\" AI characters against makers of trading cards and stickers. The court found the evidence insufficient to show authorship or the human creative contribution needed for protection.",
+   "detail": "The applicants produced material showing seven stages of prompts. The court judged the instructions too generic to tie the character's specific look to the author's creative choices, and noted a mismatch between a requested single leg and an image showing two. The article stresses this is not a seven-prompt rule and does not hold that generative AI rules out copyright: the order applies Italy's amended Article 1 (Law 132/2025), which protects AI-assisted works that result from the author's intellectual work. It is an interim ruling on a prima facie showing, written up by a law firm, not a final judgment.",
+   "sources": [
+    {
+     "label": "Legal500 / Herbert Smith Freehills Kramer, December 2",
+     "url": "https://www.legal500.com/intelligence/italy/intellectual-property/ai-and-copyright-the-court-of-genoa-tests-the-limit-of-protection-for-ai-generated-content"
+    }
+   ]
+  },
+  {
+   "id": "prs-koda-suno-20261203",
+   "date": "2026-12-03",
+   "kind": "Rights enforcement / lawsuit",
+   "lens": "Music & sound",
+   "title": "PRS for Music joins Koda's copyright suit against Suno",
+   "summary": "Digital Music News reports that UK collecting society PRS for Music has joined Denmark's Koda in its copyright action against Suno, by third-party intervention, adding examples of allegedly infringing soundalike outputs of songs such as \"Last Christmas\", \"Wonderwall\", \"Take On Me\" and \"Fix You\". Koda started the case about 13 months ago.",
+   "detail": "The claims include training on members' works without authorization, deepfake-style audio, stream ripping and market dilution. PRS's CEO said Suno built its service \"without permission or payment\". Digital Music News frames joining an existing case as quicker than a new filing and notes Warner Music and BMG chose licensing deals with Suno while other majors sue; that framing and any settlement speculation are the outlet's, not the filing parties'. The report is based on statements from Koda and PRS. Allegations are claims, and Suno denies wrongdoing.",
+   "sources": [
+    {
+     "label": "Digital Music News, December 3",
+     "url": "https://www.digitalmusicnews.com/2026/12/03/prs-for-music-koda-suno-suit/"
+    }
+   ]
+  },
+  {
+   "id": "bff-stability-ai-germany-20261203",
+   "date": "2026-12-03",
+   "kind": "Cease-and-desist / planned lawsuit",
+   "lens": "Art & image",
+   "title": "German photographers' association sends Stability AI a cease-and-desist and plans a test case",
+   "summary": "PetaPixel, citing ProfiFoto, reports that the German Association of Freelance Photographers and Filmmakers (BFF) sent Stability AI a cease-and-desist letter and is preparing a test case for three members whose photographs it says appear in the LAION dataset used to train Stable Diffusion. It seeks an injunction, removal from the model, disclosure of use and compensation.",
+   "detail": "The BFF says it found 8,501 references to the three photographers' work in LAION, and at least 30,000 instances across members it checked, with nine in ten members examined affected. One photograph carried an \"All rights reserved\" notice in its metadata, which the BFF cites against reliance on opt-out mechanisms. Separately, PetaPixel notes Germany's Federal Court of Justice is expected to announce its decision in Kneschke v. LAION on December 17, with a possible referral to the European Court of Justice; the BFF does not plan to wait. The search counts are the association's own, and no suit has been filed yet.",
+   "sources": [
+    {
+     "label": "PetaPixel, December 3",
+     "url": "https://petapixel.com/2026/12/03/german-photographers-take-on-stability-ai-in-major-copyright-test-case/"
+    }
+   ]
+  },
   {
    "id": "suno-class-action-amended-20261125",
    "date": "2026-11-25",
@@ -930,6 +1009,30 @@
    "url": "https://github.com/heygen-com/hyperframes",
    "label": "Editorial pick / active project, not a new-launch claim",
    "caveat": "Apache-2.0 code. Not a generative-video model or a guarantee of finished production quality. Check fonts, music, footage and any connected services separately."
+  },
+  {
+   "id": "creator-repo-phosphene-20261204",
+   "date": "2026-12-04",
+   "name": "mrbizarro/Phosphene",
+   "summary": "A free Mac app for making AI video, images, speech and songs offline on Apple Silicon via MLX, wrapping models such as LTX-2.5 and MiniMax H3, with lip-sync and character LoRA training, and a local CLI, HTTP API and MCP server for agents.",
+   "stars": 550,
+   "checked": "2026-12-04",
+   "why": "Gets discussed this week as a one-window alternative to wiring models together in ComfyUI, with nothing uploaded and no API key. The built-in MCP server makes it a concrete case of an agent driving a local creative studio.",
+   "url": "https://github.com/mrbizarro/Phosphene",
+   "label": "Editorial pick / launch posts Nov 26 to Dec 2, repo created April 29",
+   "caveat": "MIT-licensed app code. Needs a recent Apple Silicon Mac with enough unified memory, and large model downloads. Model licenses and training-data rights are separate from the app license. Developer-reported capabilities, not tested here."
+  },
+  {
+   "id": "creator-repo-h3-ncnn-vulkan-20261204",
+   "date": "2026-12-04",
+   "name": "nihui/h3-ncnn-vulkan",
+   "summary": "An ncnn implementation of MiniMax H3 that generates video and stereo audio from text, keyframes or multimodal references on local GPUs through Vulkan.",
+   "stars": 1779,
+   "checked": "2026-12-04",
+   "why": "Created November 19 and growing quickly; it targets mixed consumer GPUs rather than one vendor's stack, which widens who can run local video-with-sound generation without a cloud account.",
+   "url": "https://github.com/nihui/h3-ncnn-vulkan",
+   "label": "Editorial pick / created Nov 19, last push Dec 3",
+   "caveat": "Apache-2.0 code. Model weights and their terms are separate, and hardware needs vary. Description is from the repository; output quality not tested here."
   }
  ]
 }
