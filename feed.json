@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "topics": [
   {
    "id": "blockchain",
@@ -2816,6 +2816,111 @@
     {
      "label": "ExtraOrdinal Weekly #460",
      "url": "https://xo-daily.beehiiv.com/p/extraordinal-weekly-460-christmas-come-early"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-extension-low-2026-12-03-0440",
+   "date": "2026-12-03",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "BTC extension: Kraken 24h low $50,876.30 is 7.67% under the prior $55,100 anchor, below the $53,447 line",
+   "summary": "At about 4:40am PST on December 3, Bitcoin's Kraken 24-hour low read $50,876.30, below the $53,447 extension line, which sits 3% under the $55,100 low anchor. Kraken last was $51,897.50; CoinGecko showed $51,912, down 13.38% over the trailing 24 hours. The low is an intraday API field, not a candle-close break.",
+   "detail": "Backfilled to the hub on December 4 from the original 4:40am PST alert; the figures are as of that check, a record of the alert, not live data. Other legs at the same check, CoinGecko only: ZEC $699.85, down 13.17%, with ZEC/BTC 0.01343453, down 0.06%; ADA $0.135762, down 8.91%; NIGHT $0.04596451, down 4.21% in dollars, while NIGHT/BTC read 0.000000882344 (88.23 sats), up 10.26%, a fresh positive pair cross that outperformed BTC. Kraken lows of $682 for ZEC and $0.04462 for NIGHT stayed above their delivered lows of $677.61 and $0.04018, so no other anchor changed. No verified causal catalyst; a new Bonsai headline was an unresearched lead at that hour. Kraken lows are 24-hour API fields, and pair figures are CoinGecko-only. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-ada-down-legs-2026-12-03-1040",
+   "date": "2026-12-03",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "BTC and ADA add fresh downside legs at 10:40am: BTC -12.31% at $52,041, ADA -5.87%, no new BTC extension",
+   "summary": "At about 10:40am PST on December 3, CoinGecko showed BTC at $52,041, down 12.31% over the trailing 24 hours versus down 8.94% at the 8:21am digest, an actual move of about 4.1% since then. ADA read $0.1373, down 5.87% versus down 3.23% at the digest, about a 3.3% actual move, a fresh -5% leg. Kraken's BTC day low stayed at $50,731.90, so there was no new 3% extension under the $50,876.30 anchor (next line $49,350.01).",
+   "detail": "Backfilled to the hub on December 4 from the original 10:40am PST alert; a record of the alert, not live data. Same-leg extensions that did not consume new alerts: ZEC up 17.53% at $913.85, a dollar rise of only about 1.8% since the digest, with ZEC/BTC at 0.01771646, up 35.16%; NIGHT up 6.86% at $0.050122, inside its dollar band, with NIGHT/BTC at 0.000000971693 (97.17 sats), up 22.89%. Pair quotes are CoinGecko-only because Kraken's direct pair request returned an unknown asset pair. Two news leads checked afterward did not hold up: the Sony/S.BLOX NIGHT and ADA listing dates to August 24, and the Tether item on Morpho refers to an unrelated EVM lending product also named Midnight. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-extension-low-2026-12-04-1041",
+   "date": "2026-12-04",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "BTC extension: Kraken 24h low $49,270 breaks the $49,350.01 line, 3% under the $50,876.30 anchor",
+   "summary": "At about 10:41am PST on December 4, Bitcoin's Kraken 24-hour low read $49,270.00, below the $49,350.01 extension line. Kraken last was $49,751.20, and CoinGecko showed $49,646, down 4.44%, so the price was partly off the low. The low is an API field, not a candle close; resetting the anchor to $49,270 puts the next 3% line at $47,791.90.",
+   "detail": "Backfilled to the hub on December 4 from the original 10:41am PST alert; a record of the alert, not live data. Same legs at the same check, no new alerts: ZEC $941.62, up 3.49% (Kraken $943.17), with ZEC/BTC 0.01899187, up 8.93%, outperforming BTC; NIGHT $0.049477, down 1.48%, back above -2% after the digest's -4.56% leg, with NIGHT/BTC at 0.000000997911 (99.8 sats), up 3.71%; ADA $0.136259, down 0.60%. Pair quotes are CoinGecko-only. No verified catalyst: a Grayscale ZEC ETF inflow claim, an UMBRA preview item and a Midnight roadmap piece were unverified leads at that hour. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-extension-night-ada-down-2026-12-04-1341",
+   "date": "2026-12-04",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "BTC extension to a $47,419 Kraken low as NIGHT and ADA cross -5% again at 1:41pm",
+   "summary": "At about 1:41pm PST on December 4, Bitcoin's Kraken 24-hour low read $47,419.00, below the $47,791.90 line, 3% under the $49,270 anchor. Kraken last was $48,145.80; CoinGecko showed $48,105, down 10.11%, an actual move of about 3% since 10:41am. NIGHT read $0.048229, down 5.41%, and ADA $0.133294, down 5.93%, both fresh -5% legs after recovering earlier in the day. The BTC low is an API field, not a candle close; the next 3% line after a reset to $47,419 is $45,996.40.",
+   "detail": "Backfilled to the hub on December 4 from the original 1:41pm PST alert; a record of the alert, not live data. NIGHT stayed well above its named supports ($0.0415, $0.0378, $0.0325) and its delivered low of $0.04018, with Kraken last $0.04819 and day low $0.04815; NIGHT/BTC read 0.000001000 (100 sats), up 4.81%, outperforming BTC. ADA's Kraken last was $0.133207. ZEC read $964.29, up 3.81% (Kraken $961.17), with ZEC/BTC 0.02001936, up 15.03%; that is the same upside leg extended, not a new dollar threshold. Pair quotes are CoinGecko-only. The two news leads from the morning did not verify against primaries. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-extension-broad-selloff-2026-12-04-1641",
+   "date": "2026-12-04",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "BTC extension to a $42,500 Kraken low in a broad selloff; ZEC, ADA and NIGHT add new down legs",
+   "summary": "At about 4:41pm PST on December 4, Bitcoin's Kraken 24-hour low read $42,500.00, below the $45,996.40 line, 3% under the $47,419 anchor. Kraken last was $44,704.60; CoinGecko showed $44,799, down 15.31%, about 7% lower than at 1:41pm. ZEC fell to $888.76, down 6.70%, a fresh -5% leg that reversed from up 3.8% at 1:41pm. ADA read $0.118277, down 16.52% (Kraken low $0.1111), about 11% under the earlier leg. NIGHT read $0.044918, down 11.75%, above its named supports.",
+   "detail": "Backfilled to the hub on December 4 from the original 4:41pm PST alert; a record of the alert, not live data. Kraken lows are 24-hour API fields, not candle closes; resetting the BTC anchor to $42,500 puts the next 3% line at $41,225. ZEC's Kraken last was $884.99 with a low of $850, still well above the delivered low of $677.61 (next line $657.28), so no ZEC extension; ZEC/BTC read 0.01982919, up 10.30%, still outperforming BTC. NIGHT's Kraken last was $0.04481 with a low of $0.04402, above the delivered low of $0.04018 (next line $0.03897) and the named supports $0.0415, $0.0378 and $0.0325, so no support break; NIGHT/BTC read 0.000001000 (100 sats), up 4.34%. The move looks like broad risk-off, not NIGHT-specific. No verified catalyst: Midnight's December 4 post-quantum blog is a design and positioning post, not a launch, and a Grayscale ZEC ETF inflow claim still lacks a primary source. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
   }
