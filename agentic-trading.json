@@ -1,93 +1,93 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-05",
  "editorial": "A weekly rundown of the agentic trading space: agents and LLMs managing deterministic trading systems and strategies, agent wallets, on-chain automation and native swaps. The SatStacker beat leads. Dates belong to the news; stars and versions are checked snapshots, not live ranks. Nothing here is investment advice.",
  "stack": [
   {
    "id": "hummingbot",
    "name": "Hummingbot",
    "role": "Execution framework",
-   "note": "New stable release. Includes connector and backtest fixes plus removal of the remote order-book source that deserialized remote HTTP data with pickle; see the specific security note below. Not installed or tested.",
+   "note": "Unchanged: v2.18.0 remains the latest stable release (November 18). The repository was pushed December 4. Not installed or tested.",
    "latest": "v2.18.0",
    "latestDate": "2026-11-18",
-   "stars": 21418,
-   "checked": "2026-11-28",
+   "stars": 21518,
+   "checked": "2026-12-05",
    "url": "https://github.com/hummingbot/hummingbot"
   },
   {
    "id": "condor",
    "name": "Condor",
    "role": "Agent harness",
-   "note": "Still no tagged or published releases, though repository commits continued through November 26. Not installed or tested.",
+   "note": "Still no tagged or published releases; last repository push November 26. Not installed or tested.",
    "latest": "No tagged releases",
    "latestDate": "2026-11-26",
-   "stars": 270,
-   "checked": "2026-11-28",
+   "stars": 275,
+   "checked": "2026-12-05",
    "url": "https://github.com/hummingbot/condor"
   },
   {
    "id": "nautilus",
    "name": "Nautilus Trader",
    "role": "Execution engine",
-   "note": "Unchanged release split: GitHub latest stable and PyPI remain 1.231.0; 2.0.0rc9 is a separate prerelease from November 10, not a stable upgrade recommendation.",
-   "latest": "v1.231.0 stable / v2.0.0rc9 prerelease",
-   "latestDate": "2026-11-10",
-   "stars": 31877,
-   "checked": "2026-11-28",
+   "note": "GitHub latest stable and PyPI remain 1.231.0. 2.0.0rc10 is a new prerelease from November 30, not a stable upgrade recommendation.",
+   "latest": "v1.231.0 stable / v2.0.0rc10 prerelease",
+   "latestDate": "2026-11-30",
+   "stars": 32065,
+   "checked": "2026-12-05",
    "url": "https://github.com/nautechsystems/nautilus_trader"
   },
   {
    "id": "jesse",
    "name": "Jesse",
    "role": "Strategy research + live",
-   "note": "Two releases inside the week: 3.7.0 on November 23, then 3.7.1 on November 28. Not installed or tested.",
-   "latest": "3.7.1",
-   "latestDate": "2026-11-28",
-   "stars": 8842,
-   "checked": "2026-11-28",
+   "note": "Three PyPI releases since the last check: 3.7.2 on November 30, then 3.7.3 and 3.7.4 on December 3 (UTC upload times). Not installed or tested.",
+   "latest": "3.7.4",
+   "latestDate": "2026-12-03",
+   "stars": 8877,
+   "checked": "2026-12-05",
    "url": "https://github.com/jesse-ai/jesse"
   },
   {
    "id": "freqtrade",
    "name": "Freqtrade + FreqAI",
    "role": "Bot + ML loop",
-   "note": "GitHub stable and PyPI both remain 2026.10. No new release this week; simulated performance still does not establish live fills or profitability.",
-   "latest": "2026.10",
-   "latestDate": "2026-10-30",
-   "stars": 57353,
-   "checked": "2026-11-28",
+   "note": "New release 2026.11 on GitHub and PyPI. Notes include a reworked FreqUI backtesting view and a security change confining RemotePairList and FreqAI local files to user_data. Simulated performance still does not establish live fills or profitability.",
+   "latest": "2026.11",
+   "latestDate": "2026-11-30",
+   "stars": 57580,
+   "checked": "2026-12-05",
    "url": "https://github.com/freqtrade/freqtrade"
   },
   {
    "id": "wavelength",
    "name": "Wavelength / Lightning agent tools",
    "role": "Agent payments (BTC)",
-   "note": "Separate projects: Wavelength stable remains v0.2.1 (62 stars); v0.2.2-rc1 is a tag, not a published release. lightning-agent-tools remains v0.2.5, released February 11 (61 stars, last pushed May 29). No new stable BTC-payment release found this week.",
+   "note": "Separate projects: Wavelength stable remains v0.2.1 (63 stars; the v0.2.2-rc1 tag is not a published release, repository pushed December 4). lightning-agent-tools remains v0.2.5, released February 11 (60 stars, last pushed May 29). No new stable BTC-payment release found this week.",
    "latest": "Wavelength v0.2.1 / agent-tools v0.2.5",
    "latestDate": "2026-10-31",
    "stars": 63,
-   "checked": "2026-11-28",
+   "checked": "2026-12-05",
    "url": "https://github.com/lightninglabs/wavelength"
   },
   {
    "id": "agentkit",
    "name": "Coinbase AgentKit",
    "role": "Agent wallets",
-   "note": "PyPI coinbase-agentkit remains 0.7.4 from October 2025; GitHub release records still show March 2025 nightlies. Repository last pushed November 10, 2026. No fresh release inferred from Coinbase product announcements.",
+   "note": "PyPI coinbase-agentkit remains 0.7.4 from October 2025; GitHub release records still show March 2025 nightlies. Repository last pushed December 4, 2026. No fresh release inferred from Coinbase product announcements.",
    "latest": "PyPI 0.7.4 / old GitHub nightlies",
    "latestDate": "2025-10-03",
-   "stars": 1364,
-   "checked": "2026-11-28",
+   "stars": 1365,
+   "checked": "2026-12-05",
    "url": "https://github.com/coinbase/agentkit"
   },
   {
    "id": "turnkey",
    "name": "Turnkey",
    "role": "Wallet infrastructure",
-   "note": "Latest SDK release published November 21 at 00:46 UTC (November 20 PST). v2026.11.3 added checked remote signers and encryption/import changes; v2026.11.4 bumps vulnerable dependencies and removes SDK-server proxies. Release descriptions do not establish exploitation or a complete trading strategy.",
-   "latest": "v2026.11.4",
-   "latestDate": "2026-11-21",
+   "note": "New SDK release v2026.12.0 published December 4 (21:08 UTC). Notes list OAuth2 flow updates, ephemeral stampers, demo API keys generated locally instead of committed, and tighter release-workflow permissions. Release descriptions do not establish exploitation or a complete trading strategy.",
+   "latest": "v2026.12.0",
+   "latestDate": "2026-12-04",
    "stars": 104,
-   "checked": "2026-11-28",
+   "checked": "2026-12-05",
    "url": "https://github.com/tkhq/sdk"
   }
  ],
@@ -670,6 +670,101 @@
      "url": "https://api.github.com/repos/tkhq/sdk/releases"
     }
    ]
+  },
+  {
+   "id": "at-sok-trust-boundaries-2026-12-02",
+   "date": "2026-12-02",
+   "type": "Security / research",
+   "status": "Preprint / authors' own sample, not independently replicated",
+   "title": "Notre Dame preprint: in agent payment stacks, almost nothing checks that the approved payee matches the address the wallet signs",
+   "summary": "A University of Notre Dame preprint, posted December 2, examines six combinations of agent commerce protocols (AP2, ACP, Visa TAP, Coinbase x402) and crypto wallets across 41 specification and code files. The authors report that only 4 of 29 payment facts, such as payee or amount, stay bound from purchase approval to the token transfer, and that none of the four combinations that carry a payee address binds it.",
+   "detail": "These are the authors' findings from their own sample and synthetic checks, not an incident report, and no loss of funds is claimed. In the AP2 and x402 sample they say the code library drops the merchant's payee address from the user's mandate, and that 20 of 22 further x402 scheme files leave the payee to the server. In local tests with 4,096 recipient-gate cases, deterministic comparison rejected mismatched recipients, while model judges still missed some substitutions even when told the approved payee. The paper proposes a candidate conformance profile of eleven checks. It is a design lesson for agent wallets that hold real balances: a spending cap alone does not confirm the recipient. Preprint on arXiv; not installed or tested here.",
+   "sources": [
+    {
+     "label": "arXiv: SoK, Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets",
+     "url": "https://arxiv.org/html/2612.03456"
+    }
+   ]
+  },
+  {
+   "id": "at-coinbase-wallet-mcp-agent-wallet-2026-12-03",
+   "date": "2026-12-03",
+   "type": "Agent wallets",
+   "status": "Live / optional opt-in / vendor description",
+   "title": "Coinbase Wallet MCP adds an agent wallet that trades inside a daily limit without per-transaction approval",
+   "summary": "Coinbase Wallet's product lead announced on December 3 that Wallet MCP, which until now required approval for every swap, send or x402 payment, now lets an opted-in agent transact on its own. The agent gets a second self-custodial wallet with its own address, funded by the user, with a user-set daily limit.",
+   "detail": "This is Coinbase's own description, not independently tested. Per the post, the agent wallet can trade tokens on EVM chains and Solana including cross-chain swaps, send to an address, ENS name or Basename, and make x402 payments. Before anything is signed, two checks run: the action must be one the agent wallet supports, and Wallet MCP prices it against what is left of the daily limit. Users who decline keep approving each transaction. The post says plainly that the agent will make mistakes and that inside the limit they are final because onchain transactions cannot be reversed, and it advises starting small. The limit bounds how much can be spent, not whether a given trade is wise or the recipient is right. Compare the earlier October 22 Coinbase agent-access item.",
+   "sources": [
+    {
+     "label": "Coinbase Wallet: Touch grass. Your agent has a wallet (product lead, December 3)",
+     "url": "https://coinbasewallet.substack.com/p/touch-grass-your-agent-has-a-wallet"
+    }
+   ]
+  },
+  {
+   "id": "at-olas-pearl-connect-2026-12-03",
+   "date": "2026-12-03",
+   "type": "Agent wallets",
+   "status": "Live feature / vendor-reported benchmark figures",
+   "title": "Olas Pearl Connect gives a coding agent its own wallet on five more chains and a feed of what it did",
+   "summary": "Olas announced on December 3 that Pearl Connect, which lets a user's own coding agent hold a wallet, now works on Ethereum, Celo, Arbitrum, Optimism and Base, in addition to Gnosis, Polygon and Robinhood Chain. A feed in Pearl shows the agent's trades and transfers, and the user can ask what it did and what the wallet holds.",
+   "detail": "Olas's own announcement. It also describes olas-ocb-agent, in beta and shown as OCB CLI in Pearl, as an alternative to Codex or Claude Code for onchain work. Olas reports that in its first OnchainBench run the agent lost no funds to hidden attacks, completed 89.9% of tasks and cost about $0.05 per completed task on a low-cost open-weight model. Those are vendor-reported figures on a benchmark Valory, a core Olas contributor, helped release; they are not independently reproduced here. Each Pearl Connect works on one chain with its own wallet, feed and settings, and each message to it is paid from the coding agent's wallet. Olas ties the update to OLAS marketplace activity, so treat it as a product announcement. Earlier items: the OnchainBench launch (November 26) and the olas-ocb-agent repo pick.",
+   "sources": [
+    {
+     "label": "Olas: Pearl Connect arrives on five more chains",
+     "url": "https://olas.network/blog/connect-five"
+    }
+   ]
+  },
+  {
+   "id": "at-ibkr-autonomous-claude-2026-12-04",
+   "date": "2026-12-04",
+   "type": "Exchange agents",
+   "status": "Trade-press report of broker documentation / IB docs not read directly",
+   "title": "Interactive Brokers reportedly documents a way for Claude to place orders without per-order approval, in a separately funded partition",
+   "summary": "Trading Technology reported on December 4 that Interactive Brokers has documented an autonomous option for its Claude integration: the AI can place orders without a customer approving each one, but only inside an account partition funded separately, so its reach is limited to the money and assets assigned to it. The earlier setup needed customer approval before any instruction became an order.",
+   "detail": "This rests on the trade-press report; Interactive Brokers' own documentation was not read here, so details such as product scope, limits and availability by region are unconfirmed. The article sets the change on a five-stage permission ladder from read-only to discretionary execution, and warns that leveraged products show why a plausible analysis can still lead to a bad outcome through margin, spreads and gaps. It also points to the UK Financial Conduct Authority's personal AI agents publication, dated November 30, which says firms keep their obligations when a customer uses an agent, that customers should be told what an agent can do, and that consent should be clear and reversible with suitable limits. The same pattern as Coinbase's agent wallet this week: a separate funded sleeve plus limits, not full account access.",
+   "sources": [
+    {
+     "label": "Trading Technology: Interactive Brokers documents autonomous Claude trading (December 4)",
+     "url": "https://tradingtechnology.org/news/interactive-brokers-documents-autonomous-claude-trading"
+    },
+    {
+     "label": "FCA: Personal AI agents, good practice and areas for improvement (November 30)",
+     "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"
+    }
+   ]
+  },
+  {
+   "id": "at-stack-watch-2026-12-05",
+   "date": "2026-12-05",
+   "type": "Stack watch",
+   "status": "GitHub/PyPI snapshots checked December 5 / no installs",
+   "title": "Stack watch: Freqtrade 2026.11, Jesse 3.7.2 to 3.7.4, Nautilus 2.0.0rc10 and Turnkey v2026.12.0; Hummingbot and the BTC tools hold",
+   "summary": "Since the November 28 check: Freqtrade published 2026.11 on November 30 (GitHub and PyPI). Jesse reached 3.7.2 on November 30 and 3.7.3 and 3.7.4 on December 3 (PyPI upload times, UTC). Nautilus Trader published the 2.0.0rc10 prerelease on November 30, while GitHub's latest stable and PyPI remain 1.231.0. Turnkey's SDK published v2026.12.0 on December 4. Hummingbot remains v2.18.0 from November 18.",
+   "detail": "BTC lane: Wavelength stable remains v0.2.1 (the v0.2.2-rc1 tag is not a published release) though the repository was pushed December 4, and lightning-agent-tools remains v0.2.5. Condor still has no tagged or published releases, with its last push November 26. AgentKit's PyPI package remains 0.7.4 from October 2025, though the repository was pushed December 4. Freqtrade's 2026.11 notes list a reworked FreqUI backtesting view, a minimum pandas version of 3.0 and a security change that confines RemotePairList and FreqAI local files to the user_data directory. Turnkey's v2026.12.0 notes list updated OAuth2 flow, ephemeral stampers, a fix so demo API keys are generated locally instead of committed, and tighter release-workflow permissions. Release records, not proof of execution quality or returns. All eight stack cards carry December 5 checks and star snapshots. No strategies, accounts or software were changed.",
+   "sources": [
+    {
+     "label": "Freqtrade releases API",
+     "url": "https://api.github.com/repos/freqtrade/freqtrade/releases"
+    },
+    {
+     "label": "Jesse on PyPI",
+     "url": "https://pypi.org/pypi/jesse/json"
+    },
+    {
+     "label": "Nautilus Trader releases API",
+     "url": "https://api.github.com/repos/nautechsystems/nautilus_trader/releases"
+    },
+    {
+     "label": "Turnkey SDK v2026.12.0",
+     "url": "https://github.com/tkhq/sdk/releases/tag/v2026.12.0"
+    },
+    {
+     "label": "Hummingbot releases API",
+     "url": "https://api.github.com/repos/hummingbot/hummingbot/releases"
+    }
+   ]
   }
  ],
  "repoPicks": [
@@ -959,6 +1054,42 @@
    "why": "Included because the artifact matters more than the count: the benchmark's tasks and methodology are worth reading alongside its announcement, and the honest snapshot is three stars as of this check.",
    "url": "https://github.com/valory-xyz/onchainbench",
    "caveat": "Apache-2.0, created November 19. Methodology is self-published and results are vendor-reported; near-zero adoption so far. Not installed or tested.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "risk-aware-trading-agents-2026-12-05",
+   "date": "2026-12-05",
+   "name": "jackson-cmd/risk-aware-trading-agents",
+   "summary": "A benchmark and leaderboard for LLM trading agents that replays news at the minute it was published, plus paper-trading agents for US stocks, with an MCP server.",
+   "stars": 533,
+   "checked": "2026-12-05",
+   "why": "Included for the methodology: the README argues that date-joined news backtests let a headline published after the close trade at that close, and replays headlines by minute with next-open fills over frozen 2020, 2022 and 2026 markets. That is the same honesty problem this watch keeps raising about backtests.",
+   "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+   "caveat": "MIT, created November 12; 533 stars and 95 forks at this check. US-stock focus, not crypto. Leaderboard results are self-published, and the licensed headlines behind them are not distributed. Paper and live trading on brokers is described; not installed or tested.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "awesome-agentic-commerce-2026-12-05",
+   "date": "2026-12-05",
+   "name": "sthamann/awesome-agentic-commerce",
+   "summary": "A curated, daily-updated list of agentic commerce protocols, SDKs, payment providers, research and standards, including x402 and AP2.",
+   "stars": 129,
+   "checked": "2026-12-05",
+   "why": "Included as a map of the payment-protocol layer behind this week's items. The README lists each protocol with its spec, repository, licence and released version, and the list is generated from a public data set, which makes it easier to check than a blog roundup.",
+   "url": "https://github.com/sthamann/awesome-agentic-commerce",
+   "caveat": "CC0-1.0, created November 24; 129 stars. A link list, not software; protocol entries were last source-checked November 9 per its README, with the list updated December 2. Maintained by one author and tied to the agentic-commerce.sh site.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "tradingagents-crypto-2026-12-05",
+   "date": "2026-12-05",
+   "name": "Dart-veider01/TradingAgents-crypto",
+   "summary": "A TradingAgents-based multi-agent crypto research desk that can send its Buy or Sell decision to an exchange through BYTtrade's bytx library.",
+   "stars": 142,
+   "checked": "2026-12-05",
+   "why": "Included as an example of the research-to-execution gap this watch tracks: the README says the execution driver is off by default and orders go to an exchange demo until the user chooses live, and only crypto decisions are sent.",
+   "url": "https://github.com/Dart-veider01/TradingAgents-crypto",
+   "caveat": "Apache-2.0, created November 15 and last pushed the same day; 142 stars and 82 forks. Self-described adaptation of TauricResearch/TradingAgents (listed here November 28) that routes to BYTtrade's bytx, so the maintainers have a commercial stake. Exchange passphrases are needed for several venues. Not installed or tested; live orders carry real risk.",
    "label": "Notable open-source / editorial pick"
   }
  ]
