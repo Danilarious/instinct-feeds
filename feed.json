@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "topics": [
   {
    "id": "blockchain",
@@ -2934,6 +2934,27 @@
    "title": "BTC extension: Kraken 24h low $40,702.60 breaks the $41,225 line; NIGHT adds a new Kraken low at $0.04219",
    "summary": "At about 7:51am PST on December 5, Bitcoin's Kraken 24-hour low read $40,702.60, below the $41,225 extension line, which sits 3% under the $42,500 anchor. CoinGecko showed BTC at $42,441, down 16.86% over the trailing 24 hours. NIGHT's Kraken 24-hour low read $0.04219, a new extension from the $0.04402 low at the December 4 4:41pm alert; CoinGecko showed $0.043476, down 10.81%, with NIGHT/BTC at +6.68%, outperforming BTC. The lows are API fields, not candle closes.",
    "detail": "A record of the alert at about 7:51am PST on December 5, from the CoinGecko and Kraken APIs; not live data. NIGHT stayed above its named supports ($0.0415, $0.0378, $0.0325), so this is not a support break. ZEC at $771.99, down 13.38%, and ADA at $0.116839, down 14.51%, are the same legs as at the December 4 4:41pm alert, with no new lows. Pair quotes are CoinGecko-only. No verified catalyst for the move. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-zec-support-break-2026-12-07-1044",
+   "date": "2026-12-07",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "ZEC breaks the $775-795 support zone: $745.06, down 11.0% in 24 hours, while BTC rebounds",
+   "summary": "At about 10:44am PST on December 7, Zcash traded at $745.06, down 11.0% over the trailing 24 hours, below its $775-795 support zone. ZEC/BTC read down 14.5%, so ZEC fell well behind Bitcoin, which showed $47,876, up 3.8%. The $677.61 low anchor was not hit. CoinGecko and Kraken were the sources.",
+   "detail": "A record of the alert at about 10:44am PST on December 7, from the CoinGecko and Kraken APIs; not live data. The 24-hour figures use a trailing window, not a spot-to-spot comparison. ZEC sits $67.45 above the $677.61 anchor, which was not touched. The pair move is CoinGecko-only. No cause established for the move. Not investment advice.",
    "sources": [
     {
      "label": "CoinGecko aggregate USD/BTC snapshot API",
