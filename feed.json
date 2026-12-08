@@ -2965,6 +2965,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-night-24h-low-zec-recovery-2026-12-07-1946",
+   "date": "2026-12-07",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price alert / live API snapshot",
+   "title": "NIGHT at its 24h low of $0.04383, anchor and support intact; ZEC recovers to $768",
+   "summary": "At about 7:46pm PST on December 7, NIGHT traded at $0.04383, down 5.4% over the trailing 24 hours and at its 24-hour low. NIGHT/BTC read down 5.5%. Part of the move is window math from the trailing comparison. The $0.04203 anchor and $0.0415 support are intact. ZEC recovered to $768, with ZEC/BTC down 4.4%, after the 14.5% down leg in the morning alert. BTC read $47,062.",
+   "detail": "A record of the alert at about 7:46pm PST on December 7, from the CoinGecko and Kraken APIs; not live data. The 24-hour figures use a trailing window, not a spot-to-spot comparison, and the NIGHT/BTC figure is a pair move, separate from the dollar move. NIGHT has not broken its named levels. ZEC at $768 is still below the $775-795 zone it broke in the 10:44am PST alert; the 24-hour ZEC/BTC leg narrowed from -14.5% to -4.4%. Pair moves are CoinGecko-only. No cause established. Not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
