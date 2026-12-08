@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "topics": [
   {
    "id": "blockchain",
@@ -2984,6 +2984,35 @@
     {
      "label": "Kraken ticker: NIGHT/USD, ZEC/USD, BTC/USD and ADA/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "ordinals-field-guide-2026-12-08",
+   "date": "2026-12-08",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Weekly field guide",
+   "status": "Published edition / source-linked research",
+   "title": "Ordinals field guide: token trades lift Bitcoin sales and 10,000 cities are announced",
+   "summary": "The December 8 edition covers press reports of CryptoSlam data showing Bitcoin NFT sales jumping on a few very large BRC-20 token trades, and CyberSea's announced Data Empire collection of 10,000 Bitcoin-rendered cities with no mint date yet.",
+   "detail": "Market figures are press reports (crypto.news, TokenPost) of CryptoSlam snapshots and were not checked against CryptoSlam directly; BRC-20 sales are token trades, not art sales, and one trade of about $9.91 million made up roughly 79% of Bitcoin's total in the December 5 snapshot. Data Empire details come from a CATALOGUE report based on the artist's posts; no mint date or price has been announced, so no mint is confirmed. No market-wide ranking or sales total was verified. The separate field guide preserves all earlier editions and original cards.",
+   "sources": [
+    {
+     "label": "December 8 field guide and archive",
+     "url": "https://danilarious-ordinals-field-guide.netlify.app/"
+    },
+    {
+     "label": "Weekly NFT sales report (crypto.news)",
+     "url": "https://crypto.news/weekly-nft-sales-december-5-bitcoin-ethereum/"
+    },
+    {
+     "label": "Weekly NFT sales report (TokenPost)",
+     "url": "https://www.tokenpost.com/news/investing/71153"
+    },
+    {
+     "label": "Data Empire report (CATALOGUE)",
+     "url": "https://catalogue.gallery/stories/cybersea-data-empire-ordinals/"
     }
    ]
   }
