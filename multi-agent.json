@@ -1,7 +1,105 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "editorial": "Dated research and source-linked updates on multi-agent systems. Publication dates belong to the source; repository metrics are checked snapshots, not live trending ranks.",
   "entries": [
+    {
+      "id": "mas-t3code-v0-1-15-2026-12-08",
+      "date": "2026-12-08",
+      "type": "Release",
+      "status": "Stable release / vendor-described features",
+      "title": "T3 Code v0.1.15: interrupted scheduled tasks no longer skip their slot",
+      "summary": "Maintenance release landed December 8 (GitHub release record, published 03:12 UTC): stopping Codex during startup no longer loses its accepted turn; fixed-time scheduled tasks interrupted before dispatch no longer skip their slot; oversized file previews load; force-stop finishes when the target run settles; workflow editor shortcut and preview-cache fixes.",
+      "detail": "v0.1.14 stayed nightly-only, so stable went straight from v0.1.13 (November 26, logged in the December 2 edition) to v0.1.15. Vendor-described release notes, not installed or tested. GitHub API snapshot at publish check December 9: 94,632 stars and 16,163 forks, a popularity snapshot rather than a trend rank.",
+      "sources": [
+        {
+          "label": "T3 Code v0.1.15 release - GitHub",
+          "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.15"
+        },
+        {
+          "label": "GitHub API repository snapshot",
+          "url": "https://api.github.com/repos/pingdotgg/t3code"
+        }
+      ]
+    },
+    {
+      "id": "mas-coordination-failure-diagnosis-2026-12-04",
+      "date": "2026-12-04",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Diagnosing coordination failures: full plan visibility can cut goal attainment below isolation",
+      "summary": "arXiv 2612.06884 runs 1,817 organizations of 14 LLM agents (GPT-6 Luna, DeepSeek V4.1). Author-reported: under simultaneous revision, full visibility cut goal attainment below isolation by 41 percentage points (GPT-6 Luna) and 15 points (DeepSeek); sequential revision raised attainment above 97% in congestion and commons settings. The failure mechanism differs by task: overshoot from underscaled corrections in congestion, which a dashboard did not prevent, versus withdrawal cascades in threshold provision, which a dashboard reduced.",
+      "detail": "The prescription is to match information and update policies to the failure mechanism, not to maximize transparency. Continues the transparency-is-not-free line from the November 9 information-networks paper and the November 30 communication-in-games paper. Author-reported, not independently reproduced.",
+      "sources": [
+        {
+          "label": "arXiv:2612.06884",
+          "url": "https://arxiv.org/abs/2612.06884"
+        }
+      ]
+    },
+    {
+      "id": "mas-minicorp-v3-2026-12-04",
+      "date": "2026-12-04",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "MiniCorp v3: a closed-loop enterprise simulator with persistent roles and counterfactual replay",
+      "summary": "Version 3 of the October MiniCorp paper (arXiv 2610.05912, revised December 4): a closed-loop enterprise simulator with an external world and an internal world of agents in persistent org roles, recording communications, decisions and outcomes with checkpointing for counterfactual replay. Author-reported: five frontier models over 26 simulated weeks show systematic gaps (underinvestment in long-term growth, failure to revise harmful decisions); skills distilled from real strategies raised gross profit 52-106%; and MiniCorp-Ops is a 110-task benchmark derived from recorded trajectories.",
+      "detail": "An e-commerce demo world, so results are about simulated enterprises, not deployed ones. Author-reported, not independently reproduced.",
+      "sources": [
+        {
+          "label": "arXiv:2610.05912",
+          "url": "https://arxiv.org/abs/2610.05912"
+        }
+      ]
+    },
+    {
+      "id": "mas-respond-disaster-sim-2026-12-04",
+      "date": "2026-12-04",
+      "type": "Paper",
+      "status": "Preprint / applied demo, simulacra edge case",
+      "title": "RESPOND: flood forecasting coupled to an LLM-driven population model",
+      "summary": "arXiv 2612.06788 is a demo paper coupling flood forecasting with an agent-based population model that uses LLM-driven cognition for alerts, road closures and social signals.",
+      "detail": "Logged as a simulacra edge case: applied disaster simulation rather than core multi-agent coordination research. Author-described demo, not independently evaluated.",
+      "sources": [
+        {
+          "label": "arXiv:2612.06788",
+          "url": "https://arxiv.org/abs/2612.06788"
+        }
+      ]
+    },
+    {
+      "id": "mas-natureswarm-2026-12-03",
+      "date": "2026-12-03",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "NatureSwarm: leaderless coordination beats central control once the world outruns the coordinator",
+      "summary": "arXiv 2612.06455 tests central coordination against leaderless, animal-group-inspired mechanisms on three testbeds up to 1,024 agents. Author-reported: in a 128-drone wildfire rescue, smaller-LLM central coordinators saved 41% of victims against 79% for response-threshold task division; a span-of-control law fitted on small teams predicted the decline for six of seven models; at 1,024 drones a smaller model running NatureSwarm neared a frontier coordinator at under a third of the price per episode, and beat it at 32-64 drones once the world kept moving during model calls; under cut radio it rescued 9.9-46.9 percentage points more victims than the strongest central designs.",
+      "detail": "The authors' takeaway: central control works while every agent can be reached in time. Simulated testbeds, author-reported, not independently reproduced.",
+      "sources": [
+        {
+          "label": "arXiv:2612.06455",
+          "url": "https://arxiv.org/abs/2612.06455"
+        }
+      ]
+    },
+    {
+      "id": "mas-scion-v0-3-0-2026-11-11",
+      "date": "2026-11-11",
+      "type": "Release",
+      "status": "Out-of-window catch-up / stable release",
+      "title": "Catch-up: Scion v0.3.0 stable routes every agent operation through a Hub",
+      "summary": "An out-of-window catch-up logged December 9: Scion v0.3.0 stable shipped November 11 (GitHub release record), rolling up the v0.3.0 preview cycle. Every agent operation now runs through a Hub, local or hosted, with unified project management, content-addressed templates and skills, recorded delegation chains and versioned cryptographic signing rings.",
+      "detail": "Hardening per the release notes: Hub and Runtime Broker endpoints refuse non-loopback plaintext, every signed Hub-Broker request needs a single-use nonce (replay gets a 401), and trusted-proxy lists are explicit. Breaking changes: local-only and assistant modes removed (scion server start is required), and destructive schema migrations carry a downgrade floor at nightly-20261009. Recorded delegation chains and signing rings sit squarely on the trusted-network thread this chapter tracks. A scan surfaced this release with a December 5 date the GitHub record does not support, so it is logged as a labeled catch-up at the source date; a v0.4.0 stable followed on December 7 and is not yet logged separately. Vendor-described release notes; not installed or tested.",
+      "sources": [
+        {
+          "label": "Scion v0.3.0 release notes",
+          "url": "https://googlecloudplatform.github.io/scion/release-notes/v0-3-0/"
+        },
+        {
+          "label": "Scion releases - GitHub",
+          "url": "https://github.com/GoogleCloudPlatform/scion/releases"
+        }
+      ]
+    },
     {
       "id": "mas-communication-llm-games-2026-11-30",
       "date": "2026-11-30",
@@ -720,8 +818,8 @@
       "date": "2026-10-23",
       "name": "pixel-agents-hq/pixel-agents",
       "summary": "An agent-office interface for coordinating Claude Code workers, with designed characters, recent-conversation resume, usage and context bars, and an embedded browser terminal as of v1.6.0.",
-      "stars": 10503,
-      "checked": "2026-12-02",
+      "stars": 10628,
+      "checked": "2026-12-09",
       "why": "The most visibly shipping project in the agent-office genre this month; v1.6.0 turns the roster into a designed cast while keeping orchestration state visible.",
       "url": "https://github.com/pixel-agents-hq/pixel-agents",
       "caveat": "MIT. Feature claims are the project's own; not installed or tested. Star, fork and issue counts are checked snapshots, not trend ranks or a security review.",
