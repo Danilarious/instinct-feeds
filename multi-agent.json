@@ -22,6 +22,25 @@
       ]
     },
     {
+      "id": "mas-scion-v0-4-0-2026-12-07",
+      "date": "2026-12-07",
+      "type": "Release",
+      "status": "Stable release / vendor-described features",
+      "title": "Scion v0.4.0 stable: owner-approved agent secrets and owner/direct/tree message modes",
+      "summary": "Scion v0.4.0 stable shipped December 7 (GitHub release record; promoted unchanged from v0.4.0-preview.6), rolling up the v0.4.0 preview cycle. Headline: on_demand secrets replacing variable secrets, owner-approved agent secrets, owner / direct / tree message modes, idle-agent activity and suspended-terminal screen capture, a full SQLite-to-Postgres migration (scion server migrate), default-on Conduit outside hosted HA, a reorganized admin web UI, and scion show.",
+      "detail": "Owner-approved agent secrets and the owner/direct/tree message modes extend the scoped-grant delegation arc this chapter tracks (v0.3.0's recorded delegation chains and signing rings, logged December 9 as a catch-up). Breaking changes: the downgrade floor rises from nightly-20261009 to nightly-20261204, and non-backward-compatible migrations rewrite artifact review grants, retire variable secrets, and rewrite stored message modes (lineage to owner, branch to direct). The project notes the immutable v0.4.0 GitHub release shipped without a versioned docs snapshot, to be restored in a docs-site update. Vendor-described release notes; not installed or tested.",
+      "sources": [
+        {
+          "label": "Scion v0.4.0 release notes",
+          "url": "https://googlecloudplatform.github.io/scion/release-notes/v0-4-0/"
+        },
+        {
+          "label": "Scion v0.4.0 release - GitHub",
+          "url": "https://github.com/GoogleCloudPlatform/scion/releases/tag/v0.4.0"
+        }
+      ]
+    },
+    {
       "id": "mas-coordination-failure-diagnosis-2026-12-04",
       "date": "2026-12-04",
       "type": "Paper",
