@@ -1,7 +1,86 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "editorial": "Dated research and source-linked updates on multi-agent systems. Publication dates belong to the source; repository metrics are checked snapshots, not live trending ranks.",
   "entries": [
+    {
+      "id": "mas-communication-llm-games-2026-11-30",
+      "date": "2026-11-30",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Free-form chat in repeated games helps honest agents and gives deceptive ones cover",
+      "summary": "arXiv 2611.40554 studies free-form communication in repeated games (Iterated Prisoner's Dilemma, Public Good Game). Author-reported: communication lets honest agents signal intent and repair reputations, but it also gives a deceptive agent a credible excuse to keep exploiting, and whether talk self-corrects depends on the game's reciprocity structure.",
+      "detail": "One model (Gemma-3-12B-it) and 30-round games, so read this as a single-model result, not a general law. Results are author-reported and not independently reproduced. Extends the transparency-is-conditional line from the November 9 information-networks paper logged in this chapter.",
+      "sources": [
+        {
+          "label": "arXiv:2611.40554",
+          "url": "https://arxiv.org/abs/2611.40554"
+        }
+      ]
+    },
+    {
+      "id": "mas-decentralized-goal-assignment-2026-11-27",
+      "date": "2026-11-27",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Can LLM agents coordinate without negotiation? Tacit agreement is model-dependent",
+      "summary": "arXiv 2611.36814 tests decentralized goal assignment: each agent picks a goal on its own, and conflicts are settled by every agent independently nominating a winner, one retry, then a random tie-break. Author-reported over 7 local models, 100 maps and 3,500 trials: five models agreed on more than 90% of 8,511 conflicts in round one (Gemma 4 E4B/12B at 96.6%/99.0%, two Llama models at 70.7%/60.6%), so tacit coordination is model-dependent. The decider rule beat a lowest-index rule on makespan for every model, and Gemma 4 closed about 80% of the greedy-to-optimal gap.",
+      "detail": "Local open-weight models on grid maps, not frontier APIs or physical robots. Results are author-reported and not independently reproduced.",
+      "sources": [
+        {
+          "label": "arXiv:2611.36814",
+          "url": "https://arxiv.org/abs/2611.36814"
+        }
+      ]
+    },
+    {
+      "id": "mas-pantheon-local-team-failures-2026-11-27",
+      "date": "2026-11-27",
+      "type": "News",
+      "status": "Practitioner write-up / self-described system",
+      "title": "Building a local AI agent team: 11 of 29 model calls failed on the test task",
+      "summary": "A DEV Community write-up of Pantheon, a small open-source local multi-agent workspace, logs what broke: 11 of 29 model calls failed on the test task, about 40% of proxied provider calls dropped mid-flight, and streaming failed almost every time. The companion repo (RyosukeSAMA/github-ai) is personal-scale: 5 stars, MIT.",
+      "detail": "A failure log from a small self-built local setup, the counterweight to polished vendor demos. Self-described; the companion repo is personal-scale code, not installed or tested, and tiny star counts at that size are not a quality signal.",
+      "sources": [
+        {
+          "label": "DEV Community write-up",
+          "url": "https://dev.to/ryosuke_sama/i-built-a-local-ai-agent-team-heres-everything-that-broke-2886"
+        },
+        {
+          "label": "Companion repo - RyosukeSAMA/github-ai",
+          "url": "https://github.com/RyosukeSAMA/github-ai"
+        }
+      ]
+    },
+    {
+      "id": "mas-t3code-v0-1-13-2026-11-26",
+      "date": "2026-11-26",
+      "type": "Release",
+      "status": "Stable release / vendor-described features",
+      "title": "T3 Code v0.1.13: workflow subjects, concurrency pools and prompt-stash protection",
+      "summary": "Version 0.1.13 landed November 26 (GitHub release record, published 19:32 UTC) with 401 changes from 52 contributors. Headline features per the release notes: workflow subjects (link runs to an issue or PR), workflow concurrency (named pools cap concurrent runs and queue the rest), stopping individual simulators and emulators from the Device panel, copying full file paths from the Files panel, GBK/GB18030 support, prompt stash protection and shared checkout protection.",
+      "detail": "The Workflow beta from v0.1.12 (logged November 25) is maturing into a durable-orchestration surface: subjects anchor runs to external work items, and pools make multi-run scheduling explicit. Vendor-described release notes, not an installed or tested workflow. T3 Code was this chapter's October 23 repo pick.",
+      "sources": [
+        {
+          "label": "T3 Code v0.1.13 release - GitHub",
+          "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.13"
+        }
+      ]
+    },
+    {
+      "id": "mas-agent-team-postmortem-27-days-2026-11-26",
+      "date": "2026-11-26",
+      "type": "News",
+      "status": "Practitioner write-up / self-described system",
+      "title": "What broke in 27 days of running a team of AI agents on real work",
+      "summary": "A postmortem of a one-operator Claude Code coordinator setup - written manual, daily runs, briefs split across worker sessions, group-chat reporting, hard wall at payments. The failure log: 35 coordinator sessions in 27 days as context fills (a handoff file plus state-on-disk is the fix); a scheduled coordinator invisible on the author's phone behind an approval click; greeting the previous day's session four mornings running; a worker whose non-blocking wait tool looped through about 290k tokens per turn, 77% of the roughly 1.3B tokens read that day; a listener that handled only 401 responses, leaving another user's agent deaf for 19 days; and a listener exit-code-2 that woke nobody because only the dependent session watched it.",
+      "detail": "The author's own lesson matches this chapter's reading of the November 19 overlap-gate write-up: fail-loud is half the fix; deciding who hears it is the other half. Self-described single-operator system, not an independent audit.",
+      "sources": [
+        {
+          "label": "What broke in 27 days of running a team of AI agents - Ethan",
+          "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/"
+        }
+      ]
+    },
     {
       "id": "mas-t3code-v0-1-12-2026-11-25",
       "date": "2026-11-25",
@@ -641,8 +720,8 @@
       "date": "2026-10-23",
       "name": "pixel-agents-hq/pixel-agents",
       "summary": "An agent-office interface for coordinating Claude Code workers, with designed characters, recent-conversation resume, usage and context bars, and an embedded browser terminal as of v1.6.0.",
-      "stars": 10387,
-      "checked": "2026-11-25",
+      "stars": 10503,
+      "checked": "2026-12-02",
       "why": "The most visibly shipping project in the agent-office genre this month; v1.6.0 turns the roster into a designed cast while keeping orchestration state visible.",
       "url": "https://github.com/pixel-agents-hq/pixel-agents",
       "caveat": "MIT. Feature claims are the project's own; not installed or tested. Star, fork and issue counts are checked snapshots, not trend ranks or a security review.",
