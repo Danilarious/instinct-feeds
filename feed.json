@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "topics": [
   {
    "id": "blockchain",
@@ -3013,6 +3013,56 @@
     {
      "label": "Data Empire report (CATALOGUE)",
      "url": "https://catalogue.gallery/stories/cybersea-data-empire-ordinals/"
+    }
+   ]
+  },
+  {
+   "id": "cardano-x402-mainnet-settlement-2026-12-10",
+   "date": "2026-12-10",
+   "topic": "blockchain",
+   "project": "cardano",
+   "type": "Ecosystem",
+   "status": "Live on mainnet / issuer-announced",
+   "title": "x402 payment settlement goes live on Cardano mainnet",
+   "summary": "The Cardano Foundation announced on December 10 that its x402 facilitator is live on Cardano mainnet: an API can charge per request over plain HTTP and accept ADA, with the facilitator verifying payments and settling them on-chain. The Foundation describes the facilitator as free and open source and says it never holds funds. x402 revives the HTTP 402 \"Payment Required\" status code; it was created by Coinbase and is now stewarded by the x402 Foundation under the Linux Foundation. TypeScript and Python implementations are available, with Go and Java to follow.",
+   "detail": "First-party check: the Foundation's December 10 blog post describes the facilitator as \"live on mainnet today\", and its same-day X post says the facilitator \"verifies and settles\" payments on mainnet; the Foundation's September x402 integration was preprod-only, so this is the move to production. Caveats: the open-source facilitator repository's README (last updated November 24) still says \"nothing has run on mainnet\", so repo documentation lags the announcement; and verification and settlement run through the Foundation-operated facilitator, which is a trust and centralization point. This is agent-payments infrastructure for ADA, not a Cardano protocol upgrade.",
+   "sources": [
+    {
+     "label": "Cardano Foundation blog: How to Add Cardano to an x402 API",
+     "url": "https://cardanofoundation.org/blog/how-to-add-cardano-x402-api"
+    },
+    {
+     "label": "cardano-foundation/cardano-x402-facilitator - GitHub",
+     "url": "https://github.com/cardano-foundation/cardano-x402-facilitator"
+    },
+    {
+     "label": "Agentic Commerce on Cardano - Developer Portal",
+     "url": "https://developers.cardano.org/x402/"
+    }
+   ]
+  },
+  {
+   "id": "zcash-nu8-testnet-dec-11-2026-12-10",
+   "date": "2026-12-10",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Upgrade",
+   "status": "Testnet activation scheduled / mainnet not scheduled",
+   "title": "Zcash NU8 targets public testnet activation on December 11; no mainnet date",
+   "summary": "NU8, Zcash's post-quantum network upgrade, is scheduled to activate on the public testnet on Friday, December 11 at block height 4,726,000, per the Zakura node's merged PR #2956. The deployment document, ZIP 280 (merged December 9, still in Draft status), assigns the NU8 branch ID and testnet protocol version but lists both activation heights as \"to be determined\", so there is no mainnet date. NU8 adds post-quantum signatures for transparent addresses, starts deprecating the Sapling pool, and sets groundwork for a post-quantum shielded pool (Ironwood).",
+   "detail": "First-party check: zakura-core/zakura PR #2956 (merged December 8) sets the testnet height and states the December 11 plan; ZIP 280 on zcash/zips confirms draft status and TBD heights. Zebra's NU8 work is still open tracking issues and PRs (including #12795 and #12796 for the testnet and mainnet heights), so secondary reports crediting both node implementations with setting the height overstate Zebra's state. Announced and scheduled, not live. Separately, a Bonsai test network already runs every NU8 rule per CoinDesk (December 9), with a poll 99.95% in favor at about 9% of supply voting. This is a consensus upgrade for post-quantum migration, not ZSA or smart-contract programmability.",
+   "sources": [
+    {
+     "label": "zakura PR #2956: activate NU8 on Testnet at height 4,726,000",
+     "url": "https://github.com/zakura-core/zakura/pull/2956"
+    },
+    {
+     "label": "ZIP 280: Deployment of the NU8 Network Upgrade (draft)",
+     "url": "https://github.com/zcash/zips/blob/main/zips/zip-0280.md"
+    },
+    {
+     "label": "CoinDesk: Zcash quantum-safe signatures testnet context",
+     "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor"
     }
    ]
   }
