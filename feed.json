@@ -3067,14 +3067,12 @@
    ]
   },
   {
-   "id": "night-usd-support-cross-2026-12-10",
+   "id": "mkt-night-usd-support-cross-2026-12-10-1350",
    "date": "2026-12-10",
+   "topic": "blockchain",
    "project": "ecosystem",
-   "type": "Alert",
-   "labels": [
-    "USD SUPPORT WATCH: $0.0415",
-    "HISTORICAL SNAPSHOT"
-   ],
+   "type": "Market structure",
+   "status": "Price alert / observed support-level cross",
    "title": "NIGHT trades through $0.0415 support; -7.46% over 24h",
    "summary": "NIGHT changed hands at $0.04159 in the 1:50pm PT snapshot, 7.46% lower than 24 hours earlier on the CoinGecko aggregate, and Kraken's 24-hour low printed $0.04144 - briefly through the watched $0.0415 support level. Against bitcoin, NIGHT was down 2.23% over the same window while ZEC was up 5.07%. The alert attributes no cause to the move.",
    "detail": "Second NIGHT alert on December 10; the first crossed $0.0460 this morning. The $0.0415 level is the watched support in this alert series. The Kraken low is the exchange's 24-hour API low field, not a candle close, and the NIGHT/BTC figure is a separate pair move, distinct from the USD threshold that triggered the alert. Sources: CoinGecko market page and Kraken public ticker (NIGHT/USD), checked around 1:50pm PT. Historical snapshot, not live quotes or investment advice.",
