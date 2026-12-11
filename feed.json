@@ -3136,6 +3136,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-overnight-low-extension-2026-12-11-0825",
+   "date": "2026-12-11",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / overnight move recap",
+   "title": "ZEC extends its overnight decline; Kraken 24-hour low reaches $688.04",
+   "summary": "ZEC was down 8.16% over 24 hours at 1:51am PT, when Kraken showed a $706.50 24-hour low. By 8:25am PT, CoinGecko showed ZEC at $711.24, down 7.20% over 24 hours, while the Kraken low had fallen to $688.04. ZEC/BTC was down 5.55% and NIGHT/BTC was down 5.51% at the morning check.",
+   "detail": "One continuous move from the December 10 downside alert, recorded in the December 11 morning digest. The later Kraken low was 2.6% below the overnight low and remained above the older $677.61 reference. Kraken lows are venue ticker fields, not candle closes. CoinGecko’s 24-hour changes use a trailing window, so the less negative morning USD reading does not mean ZEC rose between checks. The BTC-pair readings are separate from the USD changes. No cause attributed. Historical snapshots, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ZEC/USD",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=ZECUSD"
+    }
+   ]
   }
  ],
  "timeline": [
