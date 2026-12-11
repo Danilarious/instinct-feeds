@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-11",
  "editorial": "A checked collection, not a live trend chart. Dates on notes are publication dates when known; repository metrics are snapshots. Older essays are marked as archive. Inclusion is not endorsement.",
  "entries": [
+  {
+   "id": "tidal-ai-removals-begin-20261209",
+   "date": "2026-12-09",
+   "kind": "Platform policy / rollout started",
+   "lens": "Music & sound",
+   "title": "TIDAL begins removing music it identifies as wholly AI-generated",
+   "summary": "TIDAL says it began removing existing wholly AI-generated tracks on December 9 and will block new arrivals it identifies as fully generated. This moves beyond the earlier policy of labeling those tracks and excluding them from payouts.",
+   "detail": "This follows the November 25 announcement already in the archive. TIDAL says the cleanup will not happen overnight. This is not confirmation that the catalog is already clear, nor that the platform can reliably distinguish every partially AI-assisted track.",
+   "sources": [
+    {
+     "label": "TIDAL Magazine, December 9",
+     "url": "https://tidal.com/magazine/article/our-defense-of-human-creativity-begins/1-99824"
+    },
+    {
+     "label": "WIRED, December 6",
+     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    }
+   ]
+  },
+  {
+   "id": "npr-indie-musicians-ai-discovery-20261207",
+   "date": "2026-12-07",
+   "kind": "Artist perspectives / reported",
+   "lens": "Rights & labor",
+   "title": "Independent musicians tell NPR how AI soundalikes compete for listeners",
+   "summary": "Country artist Tony Justice and hip-hop producers Curtiss King and DJ Pain 1 describe what is at stake for independent musicians in their lawsuits against Suno and Udio. Justice says an influx of synthetic trucking songs makes his niche catalog harder to find.",
+   "detail": "A creator perspective on existing litigation, not a new filing or a ruling. NPR reports that the cases are entering discovery and that the artists want access to the actual training data. Finding a track in a possible training dataset is not proof it trained a specific model. Suno disputes the claims; Udio declined to comment to NPR.",
+   "sources": [
+    {
+     "label": "NPR, December 7",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6053028/independent-artists-hope-lawsuit-stops-their-music-from-being-used-for-ai-training"
+    }
+   ]
+  },
+  {
+   "id": "bishop-udio-complaint-20261204",
+   "date": "2026-12-04",
+   "kind": "Court filing / allegations",
+   "lens": "Rights & labor",
+   "title": "Independent electronic artist Zanther files a copyright and DMCA suit against Udio",
+   "summary": "Zachary Bishop, who releases music as Zanther, filed suit in federal court in Iowa on December 4. The complaint alleges unauthorized copying for training, removal of copyright-management information, and infringing soundalike outputs.",
+   "detail": "The December 7 coverage concerns Bishop’s own complaint, separate from the label litigation and the independent-artist class actions. These are allegations in a new filing, not findings that Udio used his recordings or that the outputs infringed.",
+   "sources": [
+    {
+     "label": "Federal complaint, filed December 4 (CourtListener)",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.iasd.95940/gov.uscourts.iasd.95940.1.0.pdf"
+    },
+    {
+     "label": "Digital Music News, December 7",
+     "url": "https://www.digitalmusicnews.com/2026/12/07/zanther-udio-lawsuit/"
+    }
+   ]
+  },
+  {
+   "id": "youtube-ai-music-subscription-payouts-20261204",
+   "date": "2026-12-04",
+   "kind": "Platform policy / rolling out",
+   "lens": "Music & sound",
+   "title": "YouTube starts excluding fully AI tracks from music subscription payouts",
+   "summary": "YouTube says it is rolling out changes to exclude fully AI-generated tracks from subscription payouts. It also says it now labels songs where AI played a significant role and is introducing opt-in singing-voice likeness detection for participating artists.",
+   "detail": "The payout change covers subscriptions, not a blanket ban on AI music or a statement about all ad revenue. Labels and the payout rule have different thresholds. The likeness tool helps participating artists flag deceptive imitations for review, rather than automatically taking every match down. Announced December 4; covered by CineD this week.",
+   "sources": [
+    {
+     "label": "YouTube announcement, December 4",
+     "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+    },
+    {
+     "label": "CineD, December 11",
+     "url": "https://www.cined.com/youtube-takes-a-stand-against-ai-generated-music-no-subscription-payouts-singing-voice-detection-and-ai-labels/"
+    }
+   ]
+  },
   {
    "id": "suno-kelley-dismissal-denied-20261125",
    "date": "2026-11-25",
@@ -854,6 +926,18 @@
   }
  ],
  "repoPicks": [
+  {
+   "id": "creator-repo-ml-inbetweener-20261211",
+   "date": "2026-12-11",
+   "name": "lopezmauro/ml-Inbetweener",
+   "summary": "A local Blender and Maya tool that generates motion between an animator’s key poses and lets them adjust and bake the result onto a character rig.",
+   "stars": 38,
+   "checked": "2026-12-11",
+   "why": "The December 6 v1.0.0 release includes offline Windows packages for both tools. The animator still chooses the key poses; this is a way to test filling in motion without sending footage or rig data to a cloud service.",
+   "url": "https://github.com/lopezmauro/ml-Inbetweener",
+   "label": "Notable open-source / editorial pick, not a trend rank",
+   "caveat": "GPL-3.0 code. The included weights are CC BY-NC 4.0, not for commercial use; the maintainer points commercial users to training their own checkpoint on licensed data. Not installed or tested here."
+  },
   {
    "id": "creator-repo-chimera-vocal-synth-20261127",
    "date": "2026-11-27",
