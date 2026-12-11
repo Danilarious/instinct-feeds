@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "topics": [
   {
    "id": "blockchain",
@@ -3047,10 +3047,10 @@
    "topic": "blockchain",
    "project": "zcash",
    "type": "Upgrade",
-   "status": "Testnet activation scheduled / mainnet not scheduled",
-   "title": "Zcash NU8 targets public testnet activation on December 11; no mainnet date",
-   "summary": "NU8, Zcash's post-quantum network upgrade, is scheduled to activate on the public testnet on Friday, December 11 at block height 4,726,000, per the Zakura node's merged PR #2956. The deployment document, ZIP 280 (merged December 9, still in Draft status), assigns the NU8 branch ID and testnet protocol version but lists both activation heights as \"to be determined\", so there is no mainnet date. NU8 adds post-quantum signatures for transparent addresses, starts deprecating the Sapling pool, and sets groundwork for a post-quantum shielded pool (Ironwood).",
-   "detail": "First-party check: zakura-core/zakura PR #2956 (merged December 8) sets the testnet height and states the December 11 plan; ZIP 280 on zcash/zips confirms draft status and TBD heights. Zebra's NU8 work is still open tracking issues and PRs (including #12795 and #12796 for the testnet and mainnet heights), so secondary reports crediting both node implementations with setting the height overstate Zebra's state. Announced and scheduled, not live. Separately, a Bonsai test network already runs every NU8 rule per CoinDesk (December 9), with a poll 99.95% in favor at about 9% of supply voting. This is a consensus upgrade for post-quantum migration, not ZSA or smart-contract programmability.",
+   "status": "Live on public testnet / mainnet not scheduled",
+   "title": "Zcash NU8 live on the public testnet at height 4,726,000; no mainnet date",
+   "summary": "NU8, Zcash's post-quantum network upgrade, activated on the public testnet on December 11 at block height 4,726,000 (06:13 UTC), as planned in the Zakura node's merged PR #2956. The deployment document, ZIP 280 (still in Draft status), now lists the testnet height and still marks mainnet \"to be determined\", so there is no official mainnet date. NU8 adds post-quantum signatures for transparent addresses and v7 transactions, starts deprecating the Sapling pool, and sets groundwork for a post-quantum shielded pool (Ironwood).",
+   "detail": "Confirmed December 11: CoinDesk verified the blocks immediately before and after activation (the first NU8 block used the v7 transaction format, 06:13 UTC); the official @Zcash channel announced \"NU8 is live on public Testnet at height 4,726,000\"; ZIP 280 now sets the testnet height (previously \"to be determined\"); and Zakura shipped testnet support in v1.9.2 (\"upgrade before Testnet height 4,726,000\") with a v1.9.3 follow-up on v7 authorization rules. Mainnet remains unscheduled: ZIP 280 lists its height as \"to be determined\" and the ZIP is still Draft; CoinDesk quotes Valar Group's Dev Ojha expecting the mainnet upgrade next week, an expectation, not a schedule. Zebra's NU8 work remains open tracking issues (#12795, #12796); only Zakura has set the height. A Bonsai test network already ran every NU8 rule per CoinDesk (December 9). This is a consensus upgrade for post-quantum migration, not ZSA or smart-contract programmability. Updated in place on December 11 from the December 10 scheduled entry.",
    "sources": [
     {
      "label": "zakura PR #2956: activate NU8 on Testnet at height 4,726,000",
@@ -3063,6 +3063,14 @@
     {
      "label": "CoinDesk: Zcash quantum-safe signatures testnet context",
      "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor"
+    },
+    {
+     "label": "zakura v1.9.2 release: NU8 Testnet support",
+     "url": "https://github.com/zakura-core/zakura/releases/tag/v1.9.2"
+    },
+    {
+     "label": "CoinDesk: NU8 goes live on official testnet (Dec 11)",
+     "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
     }
    ]
   },
