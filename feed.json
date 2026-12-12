@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "topics": [
   {
    "id": "blockchain",
@@ -3159,6 +3159,27 @@
     {
      "label": "Kraken public ticker: ZEC/USD",
      "url": "https://api.kraken.com/0/public/Ticker?pair=ZECUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-kraken-low-extension-2026-12-12-0513",
+   "date": "2026-12-12",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / fresh Kraken 24-hour low",
+   "title": "NIGHT extends its decline; Kraken 24-hour low reaches $0.03868",
+   "summary": "At about 5:13am PT on December 12, Kraken showed a NIGHT/USD 24-hour low of $0.03868, about 3% below the $0.03989 low in the prior alert. In the same snapshot, CoinGecko showed NIGHT at $0.03878, down 6.05% over 24 hours. NIGHT/BTC fell 8.20%, while ZEC/BTC rose 0.19% over the same window.",
+   "detail": "Historical snapshot, not live quotes or investment advice. The roughly 3% decline compares the two reported Kraken lows, not spot prices. The Kraken low is a trailing 24-hour ticker field, not a candle close. The CoinGecko USD and BTC-pair changes are separate measures. No cause attributed.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD"
     }
    ]
   }
