@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "editorial": "A weekly rundown of the agentic trading space: agents and LLMs managing deterministic trading systems and strategies, agent wallets, on-chain automation and native swaps. The SatStacker beat leads. Dates belong to the news; stars and versions are checked snapshots, not live ranks. Nothing here is investment advice.",
  "stack": [
   {
    "id": "hummingbot",
    "name": "Hummingbot",
    "role": "Execution framework",
-   "note": "Unchanged: v2.18.0 remains the latest stable release (November 18). The repository was pushed December 4. Not installed or tested.",
+   "note": "Unchanged: v2.18.0 remains the latest stable release (November 18). The repository was pushed December 9. Not installed or tested.",
    "latest": "v2.18.0",
    "latestDate": "2026-11-18",
-   "stars": 21518,
-   "checked": "2026-12-05",
+   "stars": 21717,
+   "checked": "2026-12-12",
    "url": "https://github.com/hummingbot/hummingbot"
   },
   {
@@ -20,74 +20,74 @@
    "note": "Still no tagged or published releases; last repository push November 26. Not installed or tested.",
    "latest": "No tagged releases",
    "latestDate": "2026-11-26",
-   "stars": 275,
-   "checked": "2026-12-05",
+   "stars": 284,
+   "checked": "2026-12-12",
    "url": "https://github.com/hummingbot/condor"
   },
   {
    "id": "nautilus",
    "name": "Nautilus Trader",
    "role": "Execution engine",
-   "note": "GitHub latest stable and PyPI remain 1.231.0. 2.0.0rc10 is a new prerelease from November 30, not a stable upgrade recommendation.",
+   "note": "GitHub latest stable and PyPI remain 1.231.0. 2.0.0rc10 (November 30) remains the newest prerelease, not a stable upgrade recommendation. The repository was pushed December 12.",
    "latest": "v1.231.0 stable / v2.0.0rc10 prerelease",
    "latestDate": "2026-11-30",
-   "stars": 32065,
-   "checked": "2026-12-05",
+   "stars": 32223,
+   "checked": "2026-12-12",
    "url": "https://github.com/nautechsystems/nautilus_trader"
   },
   {
    "id": "jesse",
    "name": "Jesse",
    "role": "Strategy research + live",
-   "note": "Three PyPI releases since the last check: 3.7.2 on November 30, then 3.7.3 and 3.7.4 on December 3 (UTC upload times). Not installed or tested.",
+   "note": "No new release since the December 5 check: 3.7.4 (December 3, UTC upload time) remains the latest on PyPI. Not installed or tested.",
    "latest": "3.7.4",
    "latestDate": "2026-12-03",
-   "stars": 8877,
-   "checked": "2026-12-05",
+   "stars": 8898,
+   "checked": "2026-12-12",
    "url": "https://github.com/jesse-ai/jesse"
   },
   {
    "id": "freqtrade",
    "name": "Freqtrade + FreqAI",
    "role": "Bot + ML loop",
-   "note": "New release 2026.11 on GitHub and PyPI. Notes include a reworked FreqUI backtesting view and a security change confining RemotePairList and FreqAI local files to user_data. Simulated performance still does not establish live fills or profitability.",
+   "note": "No new release since the December 5 check: 2026.11 (November 30) remains the latest on GitHub and PyPI. The repository was pushed December 12. Simulated performance still does not establish live fills or profitability.",
    "latest": "2026.11",
    "latestDate": "2026-11-30",
-   "stars": 57580,
-   "checked": "2026-12-05",
+   "stars": 57865,
+   "checked": "2026-12-12",
    "url": "https://github.com/freqtrade/freqtrade"
   },
   {
    "id": "wavelength",
    "name": "Wavelength / Lightning agent tools",
    "role": "Agent payments (BTC)",
-   "note": "Separate projects: Wavelength stable remains v0.2.1 (63 stars; the v0.2.2-rc1 tag is not a published release, repository pushed December 4). lightning-agent-tools remains v0.2.5, released February 11 (60 stars, last pushed May 29). No new stable BTC-payment release found this week.",
+   "note": "Separate projects: Wavelength stable remains v0.2.1 (67 stars; the repository was pushed December 12). lightning-agent-tools remains v0.2.5, released February 11 (60 stars, last pushed May 29). No new stable BTC-payment release found this week.",
    "latest": "Wavelength v0.2.1 / agent-tools v0.2.5",
    "latestDate": "2026-10-31",
-   "stars": 63,
-   "checked": "2026-12-05",
+   "stars": 67,
+   "checked": "2026-12-12",
    "url": "https://github.com/lightninglabs/wavelength"
   },
   {
    "id": "agentkit",
    "name": "Coinbase AgentKit",
    "role": "Agent wallets",
-   "note": "PyPI coinbase-agentkit remains 0.7.4 from October 2025; GitHub release records still show March 2025 nightlies. Repository last pushed December 4, 2026. No fresh release inferred from Coinbase product announcements.",
+   "note": "PyPI coinbase-agentkit remains 0.7.4 from October 2025; GitHub release records still show March 2025 nightlies. Repository last pushed December 7, 2026. No fresh release inferred from Coinbase product announcements.",
    "latest": "PyPI 0.7.4 / old GitHub nightlies",
    "latestDate": "2025-10-03",
-   "stars": 1365,
-   "checked": "2026-12-05",
+   "stars": 1369,
+   "checked": "2026-12-12",
    "url": "https://github.com/coinbase/agentkit"
   },
   {
    "id": "turnkey",
    "name": "Turnkey",
    "role": "Wallet infrastructure",
-   "note": "New SDK release v2026.12.0 published December 4 (21:08 UTC). Notes list OAuth2 flow updates, ephemeral stampers, demo API keys generated locally instead of committed, and tighter release-workflow permissions. Release descriptions do not establish exploitation or a complete trading strategy.",
+   "note": "No new release since the December 5 check: v2026.12.0 (December 4) remains the latest. The repository was pushed December 11. Release descriptions do not establish exploitation or a complete trading strategy.",
    "latest": "v2026.12.0",
    "latestDate": "2026-12-04",
    "stars": 104,
-   "checked": "2026-12-05",
+   "checked": "2026-12-12",
    "url": "https://github.com/tkhq/sdk"
   }
  ],
@@ -765,6 +765,136 @@
      "url": "https://api.github.com/repos/hummingbot/hummingbot/releases"
     }
    ]
+  },
+  {
+   "id": "at-stripe-link-balance-approval-policies-2026-12-08",
+   "date": "2026-12-08",
+   "type": "Agent payments",
+   "status": "Vendor documentation / reported as announced December 8 / not independently tested",
+   "title": "Stripe documents Link balance and approval policies: an agent can pay from a customer's funded balance below a per-agent threshold without asking each time",
+   "summary": "Stripe's Link Agent Wallet documentation adds a Link balance a customer can fund and a set of approval policies that control what an agent can buy on their behalf. Below the customer's threshold the agent pays without a per-purchase approval; larger spends still go to the customer for approval in Link. Secondary coverage dates the announcement to December 8.",
+   "detail": "This extends the earlier Link wallet for agents, where every spend request needed the person's approval before Link issued a one-time card or shared payment token. Each approval policy belongs to one OAuth client, so a threshold set for one agent does not apply to another, and the account's overall spend limits still apply. Stripe's examples are tools billed per call, purchases that wait for a condition such as an item coming back in stock, and scheduled purchases such as a monthly reorder. The docs pair the flow with Mercator, which Stripe says gives agents paid services such as web search and image generation without a separate account for each; trade press reports calls can cost as little as $0.01. Link balance is available to customers in all US states except New York. This is payment plumbing rather than trading, but it is the same owner-set-limit pattern this watch tracks in agent wallets. The default and maximum thresholds are not stated in the documentation.",
+   "sources": [
+    {
+     "label": "Stripe docs: Pay with a Link balance",
+     "url": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/balance-and-approval-policies"
+    },
+    {
+     "label": "Ed's Agentic Finance Rails: Link wallet for agents",
+     "url": "https://agenticfinancerails.com/payments/link-wallet-for-agents"
+    },
+    {
+     "label": "The Defiant coverage",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/stripe-lets-ai-agents-pay-for-tools-with-link-balances"
+    }
+   ]
+  },
+  {
+   "id": "at-binance-ai-pro-strategy-hub-2026-12-08",
+   "date": "2026-12-08",
+   "type": "Exchange agents",
+   "status": "Live / vendor announcement / first batch free",
+   "title": "Binance AI Pro launches Strategy Hub: ready-made strategies users can inspect, adjust in chat and run as their own copy",
+   "summary": "Binance announced on December 8 that Strategy Hub on Binance AI Pro offers a curated selection of strategies users can review, including each strategy's approach and rules, then bring into a chat with Binance AI Pro to use as is or adjust. The first batch is free to use; Binance AI Pro usage credits and trading fees may still apply, and availability varies by region.",
+   "detail": "Trading strategies cover spot and futures, including grid trading, while opportunity and market strategies produce signal alerts or analysis reports based on the user's settings. Some strategies show backtest results based on historical market data; backtests do not establish future returns. Each deployed strategy runs as the user's own independent copy: changes to a deployed copy do not affect the original, and updates to the original do not automatically apply to deployed copies. This is Binance's own description of the product, not an independent test.",
+   "sources": [
+    {
+     "label": "Binance announcement",
+     "url": "https://www.binance.com/en/support/announcement/03177aaff93747d1ab3bcb61cfc45c13"
+    },
+    {
+     "label": "Binance Strategy Hub FAQ",
+     "url": "https://www.binance.com/en/support/faq/detail/a5347c59aac24832be7107c65b472fc3"
+    }
+   ]
+  },
+  {
+   "id": "at-amadeus-8m-agent-finance-2026-12-09",
+   "date": "2026-12-09",
+   "type": "Agent wallets / funding",
+   "status": "Funding announcement / operator-reported figures, not independently verified",
+   "title": "Amadeus announces $8M for agent finance infrastructure; its AMA Hub already trades through users' keys that cannot withdraw",
+   "summary": "Amadeus Protocol announced $8M in combined pre-seed and seed funding on December 9 for infrastructure that lets software agents execute financial strategies. A second operator statement named Fundamental Labs, Figment Capital and Lyrik Ventures as supporters and CodeCraft Capital as a key stakeholder, without saying how much each contributed. Its AMA Hub application already offers perpetual futures and multichain trades.",
+   "detail": "DeFiprime's report, which read the product documentation on December 9, is the basis here. Per that documentation: perpetual futures use Hyperliquid by default, and a first-time user signs a separate trading key that stays in the browser, is valid for 30 days, can trade but cannot withdraw; AMA Hub charges 0.031% on every Hyperliquid order on top of Hyperliquid's own fee. A deployed agent can trade autonomously within separately signed asset, chain, per-action and daily limits, and an MCP key cannot transfer assets, withdraw or approve other spenders. The operator reports 670K daily active users, 380M+ onchain transactions, 5M+ agents created and $133M+ in agentic volume; those figures are the operator's and are not independently verified. The docs also distinguish private VMs from attested TEEs, with one published agent identified as running in a TEE, and restrict opening or increasing perpetual positions in the United States, United Kingdom, Ontario and other listed jurisdictions. The terms themselves warn that a trading key without withdrawal rights can still expose an account to substantial trading losses.",
+   "sources": [
+    {
+     "label": "DeFiprime report",
+     "url": "https://defiprime.com/amadeus-raises-8m-agent-finance"
+    }
+   ]
+  },
+  {
+   "id": "at-wayfinder-simple-mode-2026-12-10",
+   "date": "2026-12-10",
+   "type": "Platforms",
+   "status": "Press release / vendor claims, not independently tested / PROMPT token tie-in",
+   "title": "Wayfinder makes Simple Mode the default and highlights an MIT-licensed Paths SDK with about 70 agent tools over MCP",
+   "summary": "Wayfinder announced on December 10, by press release, that Simple Mode is the new default interface for its AI-powered trading platform, combining market research, portfolio management and trade execution behind a personal AI agent. The release also highlights an open-source, MIT-licensed Paths SDK providing approximately 70 tools through a local MCP server, plus an API key and MCP connection for external agents such as Claude Code and Codex.",
+   "detail": "These are vendor claims from a press release, not an independent test. Per the release: users can ask the agent to research markets and prepare or execute transactions according to their approvals and configured rules; the platform is non-custodial, with transactions executed through users' own wallets. The consolidated portfolio covers tokens across supported blockchains, Hyperliquid perpetual futures and Polymarket prediction markets, and the update adds advanced spot orders across 12 chains powered by the Definitive Flash API and native trailing stops for Hyperliquid perps. The release also ties the update to Wayfinder's PROMPT token: Pro subscriptions and AI credits can be paid in PROMPT or USDC, PROMPT payments get a 10% discount, and PROMPT received directly is removed from the market. Treat the token mechanics as a vendor announcement with a commercial stake. The Paths SDK appears in this week's repo picks.",
+   "sources": [
+    {
+     "label": "GlobeNewswire press release",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419610/0/en/wayfinder-unveils-simple-mode-making-ai-powered-crypto-trading-as-easy-as-asking-a-question.html"
+    },
+    {
+     "label": "Wayfinder Paths SDK",
+     "url": "https://github.com/WayfinderFoundation/wayfinder-paths-sdk"
+    }
+   ]
+  },
+  {
+   "id": "at-coindesk-agent-payments-micropayments-2026-12-11",
+   "date": "2026-12-11",
+   "type": "Research / payment authority",
+   "status": "Press analysis / figures as cited by the article",
+   "title": "CoinDesk's year-end read: agents went mainstream in 2026, but their crypto use stayed mostly micropayments, averaging about 5 cents",
+   "summary": "CoinDesk argued on December 11 that when mainstream AI agents made big-ticket purchases in 2026 they mostly used ordinary payment cards, not crypto. It cites 68.3 million blockchain payments by agents worth a cumulative $3.7 million in the third quarter, about 5 cents each, and DefiLlama's x402 tracker logging roughly $238,000 on Black Friday, inside the prior week's $123,000 to $247,000 daily range.",
+   "detail": "Figures are as the article cites them. It reports that consumer shopping bots placed orders at 55% of online retailers in fraud-prevention firm Accertify's sample, with Meta's Muse driving about seven in ten of those orders, while still accounting for well under 1% of total purchases. Where money moved, incumbents kept it: Walmart let Muse shoppers pay with a saved card, and Google's Gemini app can complete purchases through Google Pay on the Agent Payments Protocol (AP2), with user-set guardrails and approval. Cloudflare's chief strategy officer told CoinDesk that for micropayments, mitigating fraud can cost more than the value of the fraud, while for larger payments card rails remain a better fit given fraud and other protections. The article sets 2027 as the test of whether agentic payments onchain can become repeatable, revenue-generating business. Context for this watch: the owner-approved card pattern and the autonomous crypto pattern are diverging by ticket size, a useful contrast to the December 8 Stripe item, which documents a funded balance for smaller agent payments.",
+   "sources": [
+    {
+     "label": "CoinDesk analysis",
+     "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
+    }
+   ]
+  },
+  {
+   "id": "at-stack-watch-2026-12-12",
+   "date": "2026-12-12",
+   "type": "Stack watch",
+   "status": "GitHub/PyPI snapshots checked December 12 / no installs",
+   "title": "Stack watch: a quiet release week across the eight stack-watch lanes; several repositories were pushed without new releases",
+   "summary": "Since the December 5 check, none of the projects in the eight stack-watch lanes published a new stable release. Hummingbot remains v2.18.0 (November 18), Freqtrade 2026.11 (November 30), Jesse 3.7.4 (December 3, PyPI UTC), Nautilus Trader 1.231.0 stable with 2.0.0rc10 (November 30) the newest prerelease, Turnkey's SDK v2026.12.0 (December 4), Wavelength v0.2.1, lightning-agent-tools v0.2.5 (February 11), and Coinbase AgentKit's PyPI package 0.7.4 from October 2025.",
+   "detail": "Repository activity continued without releases: Hummingbot was pushed December 9, Nautilus Trader and Freqtrade December 12, Wavelength December 12, Turnkey's SDK December 11 and AgentKit December 7. Condor still has no tagged or published releases, with its last push November 26. Adjacent release this week: Kraken's official CLI published v0.6.0 on December 10, trading crypto, tokenized stocks, forex and futures from the terminal with a built-in MCP server for agent harnesses; it appears in this week's repo picks.",
+   "sources": [
+    {
+     "label": "Hummingbot releases API",
+     "url": "https://api.github.com/repos/hummingbot/hummingbot/releases"
+    },
+    {
+     "label": "Freqtrade releases API",
+     "url": "https://api.github.com/repos/freqtrade/freqtrade/releases"
+    },
+    {
+     "label": "Jesse on PyPI",
+     "url": "https://pypi.org/pypi/jesse/json"
+    },
+    {
+     "label": "Nautilus Trader releases API",
+     "url": "https://api.github.com/repos/nautechsystems/nautilus_trader/releases"
+    },
+    {
+     "label": "Turnkey SDK releases API",
+     "url": "https://api.github.com/repos/tkhq/sdk/releases"
+    },
+    {
+     "label": "Wavelength releases API",
+     "url": "https://api.github.com/repos/lightninglabs/wavelength/releases"
+    },
+    {
+     "label": "Kraken CLI v0.6.0",
+     "url": "https://github.com/krakenfx/kraken-cli/releases/tag/v0.6.0"
+    }
+   ]
   }
  ],
  "repoPicks": [
@@ -1091,6 +1221,66 @@
    "url": "https://github.com/Dart-veider01/TradingAgents-crypto",
    "caveat": "Apache-2.0, created November 15 and last pushed the same day; 142 stars and 82 forks. Self-described adaptation of TauricResearch/TradingAgents (listed here November 28) that routes to BYTtrade's bytx, so the maintainers have a commercial stake. Exchange passphrases are needed for several venues. Not installed or tested; live orders carry real risk.",
    "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "kraken-cli-2026-12-12",
+   "date": "2026-12-12",
+   "name": "krakenfx/kraken-cli",
+   "summary": "Kraken's official CLI for trading crypto, tokenized stocks, forex and futures from a terminal or an AI agent, with a built-in MCP server for Claude, Codex and Cursor, structured JSON output, and live-price paper trading that needs no account. Ships an llms.txt and an under-20KB CONTEXT.md written for agents.",
+   "stars": 965,
+   "checked": "2026-12-12",
+   "why": "An exchange publishing first-class agent instructions (llms.txt, CONTEXT.md, MCP) is the agent-integration pattern this watch tracks, shipped by the venue itself rather than a wrapper project. v0.6.0 was released December 10.",
+   "url": "https://github.com/krakenfx/kraken-cli",
+   "caveat": "MIT. Official Kraken GitHub org. Live trading needs Kraken API keys; paper trading needs no account. Not installed or tested; an official tool does not make any strategy profitable. Star count is a snapshot, not a trend rank.",
+   "label": "Official exchange CLI / editorial pick, not an execution endorsement"
+  },
+  {
+   "id": "quantdinger-2026-12-12",
+   "date": "2026-12-12",
+   "name": "OpenByteInc/QuantDinger",
+   "summary": "Self-hosted agentic trading platform: AI-assisted research, Python strategy building, factor discovery, backtesting, optimization and paper/live trading in one stack, with releases as recent as v6.1.4 on December 11.",
+   "stars": 14342,
+   "checked": "2026-12-12",
+   "why": "A single repo that exposes the boundary between strategy research, paper testing and live execution.",
+   "url": "https://github.com/OpenByteInc/QuantDinger",
+   "caveat": "Apache-2.0. 'The most complete open-source, self-hosted Agentic Trading OS' is the project's own description. Not installed or tested; live mode carries real risk. Star count is a snapshot, not a trend rank.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "wayfinder-paths-sdk-2026-12-12",
+   "date": "2026-12-12",
+   "name": "WayfinderFoundation/wayfinder-paths-sdk",
+   "summary": "The open-source SDK highlighted in this week's Wayfinder announcement: strategy abstractions, protocol adapters (Moonwell, Hyperliquid and others) and a local MCP server that exposes balances, swaps, perps and strategy management to Claude Code. On PyPI as wayfinder-paths.",
+   "stars": 24,
+   "checked": "2026-12-12",
+   "why": "A concrete code artifact behind a vendor announcement in this week's edition: the press release's 'approximately 70 tools over MCP' can be inspected here directly.",
+   "url": "https://github.com/WayfinderFoundation/wayfinder-paths-sdk",
+   "caveat": "MIT. Small repository (24 stars, created January 2026). Published by the foundation behind the PROMPT token, so the maintainers have a commercial stake. Not installed or tested. Star count is a snapshot, not a trend rank.",
+   "label": "Notable open-source / small repo, tied to this week's vendor news"
+  },
+  {
+   "id": "gmgn-skills-2026-12-12",
+   "date": "2026-12-12",
+   "name": "GMGNAI/gmgn-skills",
+   "summary": "GMGN's official agent skills: query trending tokens, fundamentals, social signals, smart-money and insider-wallet analytics across chains, plus market and limit orders on Solana, BSC and Base through GMGN's OpenAPI. Ships as Claude/Codex/Cursor plugin folders.",
+   "stars": 779,
+   "checked": "2026-12-12",
+   "why": "A memecoin-data vendor shipping its OpenAPI as packaged agent skills, including execution, is a live example of the query-to-trade skill pattern arriving at the high-risk end of the market.",
+   "url": "https://github.com/GMGNAI/gmgn-skills",
+   "caveat": "MIT. Routes data and trades through GMGN's own OpenAPI, so usage depends on a vendor key and that service. Memecoin venues are high risk. Not installed or tested. Star count is a snapshot, not a trend rank.",
+   "label": "Official vendor skills / editorial pick, not an execution endorsement"
+  },
+  {
+   "id": "cloddsbot-2026-12-12",
+   "date": "2026-12-12",
+   "name": "alsk1992/CloddsBot",
+   "summary": "Open-source AI trading terminal (TypeScript, Node 22+) whose agent operates across prediction markets and crypto venues: Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs and five EVM chains, with 121+ skills per the README.",
+   "stars": 3176,
+   "checked": "2026-12-12",
+   "why": "Included as an example of the fully-autonomous multi-venue agent pattern extending into prediction markets, a venue category the exchange and wallet items in this watch are converging on.",
+   "url": "https://github.com/alsk1992/CloddsBot",
+   "caveat": "MIT. The README leads with a pump.fun token contract address, which is a promotion red flag; treat the project's claims accordingly. Built for a hackathon. Autonomous trading across venues carries real risk; not installed or tested. Star count is a snapshot, not a trend rank.",
+   "label": "Notable open-source / editorial pick, high-risk venue category"
   }
  ]
 }
