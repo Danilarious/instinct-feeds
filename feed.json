@@ -3047,11 +3047,19 @@
    "topic": "blockchain",
    "project": "zcash",
    "type": "Upgrade",
-   "status": "Live on public testnet / mainnet not scheduled",
-   "title": "Zcash NU8 live on the public testnet at height 4,726,000; no mainnet date",
-   "summary": "NU8, Zcash's post-quantum network upgrade, activated on the public testnet on December 11 at block height 4,726,000 (06:13 UTC), as planned in the Zakura node's merged PR #2956. The deployment document, ZIP 280 (still in Draft status), now lists the testnet height and still marks mainnet \"to be determined\", so there is no official mainnet date. NU8 adds post-quantum signatures for transparent addresses and v7 transactions, starts deprecating the Sapling pool, and sets groundwork for a post-quantum shielded pool (Ironwood).",
-   "detail": "Confirmed December 11: CoinDesk verified the blocks immediately before and after activation (the first NU8 block used the v7 transaction format, 06:13 UTC); the official @Zcash channel announced \"NU8 is live on public Testnet at height 4,726,000\"; ZIP 280 now sets the testnet height (previously \"to be determined\"); and Zakura shipped testnet support in v1.9.2 (\"upgrade before Testnet height 4,726,000\") with a v1.9.3 follow-up on v7 authorization rules. Mainnet remains unscheduled: ZIP 280 lists its height as \"to be determined\" and the ZIP is still Draft; CoinDesk quotes Valar Group's Dev Ojha expecting the mainnet upgrade next week, an expectation, not a schedule. Zebra's NU8 work remains open tracking issues (#12795, #12796); only Zakura has set the height. A Bonsai test network already ran every NU8 rule per CoinDesk (December 9). This is a consensus upgrade for post-quantum migration, not ZSA or smart-contract programmability. Updated in place on December 11 from the December 10 scheduled entry.",
+   "status": "Live on public testnet / Zebra replacement released / mainnet unscheduled",
+   "title": "Zcash NU8 stays live on public testnet after a Zebra release candidate splits off",
+   "summary": "NU8 activated on Zcash’s public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361, after activation. The Zebra team released 8.0.0-rc.1 on December 11 to correct the mismatch. The canonical NU8 testnet did not roll back. This split did not affect mainnet, where NU8 has no scheduled activation.",
+   "detail": "Zebra’s release notes attribute the split to a mismatch in how the affected build verified authorization data for version 7 transactions. The replacement follows the canonical testnet chain; operators whose nodes finalized a block on the fork may need to restore a canonical snapshot or resync, per the release notes. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. ZIP 280 remains a draft and lists mainnet activation as to be determined. Updated in place on December 11 from the December 10 scheduled entry.",
    "sources": [
+    {
+     "label": "Zebra 8.0.0-rc.1 release notes: testnet split and replacement",
+     "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1"
+    },
+    {
+     "label": "Zcash Foundation: NU8 update",
+     "url": "https://zfnd.org/nu8-update/"
+    },
     {
      "label": "zakura PR #2956: activate NU8 on Testnet at height 4,726,000",
      "url": "https://github.com/zakura-core/zakura/pull/2956"
@@ -3059,10 +3067,6 @@
     {
      "label": "ZIP 280: Deployment of the NU8 Network Upgrade (draft)",
      "url": "https://github.com/zcash/zips/blob/main/zips/zip-0280.md"
-    },
-    {
-     "label": "CoinDesk: Zcash quantum-safe signatures testnet context",
-     "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor"
     },
     {
      "label": "zakura v1.9.2 release: NU8 Testnet support",
