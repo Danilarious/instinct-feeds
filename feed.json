@@ -3182,6 +3182,35 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD"
     }
    ]
+  },
+  {
+   "id": "midnight-monument-tokenised-saver-milestone-2026-12-07",
+   "date": "2026-12-07",
+   "topic": "blockchain",
+   "project": "cardano",
+   "type": "Ecosystem",
+   "status": "Live product / bank-reported adoption milestone",
+   "title": "Monument reports over £150 million in its Midnight-linked Tokenised Saver",
+   "summary": "Monument Bank said on December 7 that its Tokenised Saver had taken more than £150 million across nearly 2,700 funded accounts in the three weeks since its November 16 launch to existing customers. The bank said it had also made the account available to new customers. This is an adoption update, not a December launch.",
+   "detail": "The reported deposits put the product more than halfway to the bank's £250 million cap for the opening phase. That is the amount deposited with the bank, not an independently verified on-chain balance. The product is a fixed-term sterling deposit at Monument opened in its app. A record of the deposit is kept on Midnight; the bank retains the funds and customers do not need a crypto wallet or acquire NIGHT. The token record cannot be transferred or sold.",
+   "sources": [
+    {
+     "label": "Monument Bank news: December 7 milestone",
+     "url": "https://www.monument.co/news"
+    },
+    {
+     "label": "Monument Bank’s December 7 release, carried by FF News",
+     "url": "https://ffnews.com/news/monument-s-tokenised-saver-races-ahead-of-targets-with-over-150-million-in-depos-ab1096ce"
+    },
+    {
+     "label": "Midnight’s December 9 recap: November 16 launch",
+     "url": "https://midnight.network/blog/first-year-of-night-from-launch-to-live-network"
+    },
+    {
+     "label": "Monument Bank: Tokenised Saver",
+     "url": "https://www.monument.co/savings/tokenised-saver"
+    }
+   ]
   }
  ],
  "timeline": [
