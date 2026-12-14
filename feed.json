@@ -3049,19 +3049,31 @@
    "type": "Upgrade",
    "status": "Live on public testnet / Zebra replacement released / mainnet activation scheduled at block 3,685,000",
    "title": "Zcash NU8 live on testnet after a Zebra split; mainnet activation set for block 3,685,000",
-   "summary": "NU8 activated on Zcash's public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361, after activation, and the Zebra team released 8.0.0-rc.1 on December 11 to correct the mismatch; the canonical NU8 testnet did not roll back. On December 13, ZIP 280 was updated to set NU8 mainnet activation at block 3,685,000 when the height proposal merged. At the 25-second target block spacing, that block is expected around 03:15 UTC on December 17 - an estimate that can shift with block timing, not a confirmed time. Activation is scheduled by block height; NU8 is not active on mainnet yet.",
-   "detail": "Zebra's release notes attribute the testnet split to a mismatch in how the affected build verified authorization data for version 7 transactions. The replacement follows the canonical testnet chain; operators whose nodes finalized a block on the fork may need to restore a canonical snapshot or resync, per the release notes. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. For mainnet, zips PR #1569 proposed the height on December 13 and merged the same day at 23:41 UTC; ZIP 280 now specifies mainnet activation at 3,685,000. The matching Zakura implementation PR #3008 was a draft marked do not merge until the ZIP defined the height, with a release needed before its current builds stop supporting mainnet on December 15. No Zebra pull request setting a mainnet height had appeared when checked on December 13. Updated in place on December 11 from the December 10 scheduled entry, and twice on December 13: first with the height proposal, then with the merged ZIP 280 height.",
+   "summary": "NU8 activated on Zcash public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361 after activation; Zebra released rc.1 on December 11 to fix the mismatch, and the canonical testnet did not roll back. ZIP 280 schedules mainnet activation at block 3,685,000. The Zcash Foundation estimated about 03:22 UTC December 17 (7:22pm PST December 16) in its December 14 update. That time can shift with block production. NU8 is not active on mainnet yet.",
+   "detail": "Zebra attributed the testnet split to a mismatch in how rc.0 verified authorization data for version 7 transactions. The replacement follows the canonical testnet chain and applies ZIP 317 Revision 3 fee accounting for transparent inputs. Operators whose nodes finalized a block on the fork may need to restore a canonical snapshot or resync, per the release notes. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. The ZIP 280 height proposal merged December 13 at 23:41 UTC. Zakura v1.10.0 shipped with that mainnet height. At the December 14 check, Zebra’s mainnet-height PR was open and its mainnet-ready release was still pending; rc.1 is the public testnet replacement, not the mainnet release. Updated in place December 11, 13 and 14.",
    "sources": [
     {
-     "label": "zips PR #1569: proposed NU8 mainnet activation height 3,685,000",
+     "label": "Zcash Foundation: December 14 engineering update and activation estimate",
+     "url": "https://forum.zcashcommunity.com/t/zf-engineering-update-december-1-14-2026/60153"
+    },
+    {
+     "label": "Zakura releases: v1.10.0 shipped with the mainnet height",
+     "url": "https://github.com/zakura-core/zakura/releases"
+    },
+    {
+     "label": "Zebra PR #12860: mainnet-height update",
+     "url": "https://github.com/ZcashFoundation/zebra/pull/12860"
+    },
+    {
+     "label": "ZIP 280 PR #1569: merged mainnet activation height",
      "url": "https://github.com/zcash/zips/pull/1569"
     },
     {
-     "label": "zakura PR #3008: draft mainnet activation, do not merge",
+     "label": "Zakura PR #3008: merged mainnet activation implementation",
      "url": "https://github.com/zakura-core/zakura/pull/3008"
     },
     {
-     "label": "Zebra 8.0.0-rc.1 release notes: testnet split and replacement",
+     "label": "Zebra 8.0.0-rc.1: testnet split fix and ZIP 317 update",
      "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1"
     },
     {
@@ -3261,6 +3273,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-5pct-downcross-2026-12-14-1134",
+   "date": "2026-12-14",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC crosses the -5% 24-hour threshold at $688.22",
+   "summary": "At about 11:34am PST on December 14, CoinGecko showed ZEC at $688.22, down 5.35% over 24 hours, versus $706.01 and down 2.58% at 8:20am. On Kraken, ZEC last traded at $688.84 and the rolling 24-hour low was $681.73, below the December 11 reported low of $688.04 but above the older $677.61 reference. ZEC/BTC was down 2.77% over 24 hours.",
+   "detail": "CoinGecko’s spot snapshots were down about 2.52% from 8:20am to 11:34am; the 5.35% figure is a separate trailing 24-hour change. Kraken quotes are venue-specific, and its low is a ticker field, not a candle close. CoinGecko’s BTC-pair move is separate from the US dollar move. No cause attributed. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ZEC/USD",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=ZECUSD"
+    }
+   ]
   }
  ],
  "timeline": [
@@ -3293,7 +3326,7 @@
    "project": "zcash",
    "title": "NU8 mainnet activation",
    "status": "Set in ZIP 280 / timing estimated",
-   "description": "ZIP 280 sets NU8 mainnet activation at block 3,685,000, expected around 03:15 UTC December 17 (about 7:15pm PT December 16) at the 25-second target block spacing. The clock time is an estimate from the block height, not a confirmed timestamp.",
+   "description": "ZIP 280 schedules NU8 mainnet activation at block 3,685,000. On December 14, the Zcash Foundation estimated about 03:22 UTC December 17 (7:22pm PST December 16). Activation is tied to the block, not a fixed clock time.",
    "url": "https://zips.z.cash/zip-0280"
   }
  ]
