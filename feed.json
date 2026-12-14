@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "topics": [
   {
    "id": "blockchain",
@@ -3230,6 +3230,27 @@
    "title": "NIGHT dips through $0.0378 support; Kraken 24-hour low reaches $0.03776",
    "summary": "At about 5:18am PT on December 13, Kraken's trailing 24-hour low for NIGHT/USD reached $0.03776, the first print below the named $0.0378 support. Spot was back above it in the same snapshot: Kraken last showed $0.03833 and CoinGecko $0.03835, down 1.16% over 24 hours. NIGHT/BTC fell 1.10% and ZEC/BTC 2.77%. An intraday dip, not a confirmed close below support.",
    "detail": "Historical snapshot, not live quotes or investment advice. The new low is about 2.4% below the $0.03868 Kraken low from December 12, so the named support, not the separate 3% move rule, triggered this alert. The Kraken low is a trailing 24-hour ticker field, not a candle close. The CoinGecko USD and BTC-pair changes are separate measures. No cause attributed.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-kraken-low-extension-2026-12-14-0820",
+   "date": "2026-12-14",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / fresh Kraken 24-hour low",
+   "title": "NIGHT extends its decline; Kraken 24-hour low reaches $0.03636",
+   "summary": "At about 8:20am PT on December 14, Kraken's trailing 24-hour low for NIGHT/USD reached $0.03636, about 3.7% below the $0.03776 low in the prior alert and below the named $0.0378 support. In the same snapshot Kraken's last trade was $0.03677 and CoinGecko showed NIGHT at $0.03677, down 4.42% over 24 hours. NIGHT/BTC fell 3.11% and ZEC/BTC fell 1.24%. The next named support, $0.0325, had not been reached.",
+   "detail": "Historical snapshot, not live quotes or investment advice. The roughly 3.7% decline compares the two reported Kraken lows, not spot prices. The Kraken low is a trailing 24-hour ticker field, not a candle close. The CoinGecko USD and BTC-pair changes are separate measures. No cause attributed.",
    "sources": [
     {
      "label": "CoinGecko aggregate USD/BTC snapshot API",
