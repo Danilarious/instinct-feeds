@@ -3361,6 +3361,35 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "ordinals-field-guide-2026-12-15",
+   "date": "2026-12-15",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Weekly field guide",
+   "status": "Published edition / source-linked research",
+   "title": "Ordinals field guide: two token collections dominate Bitcoin sales and a stealth free mint sells out",
+   "summary": "The December 15 edition covers a press report of CryptoSlam data showing two BRC-20 token collections making up about 82% of Bitcoin's reported NFT sales, plus Pressmarks' sold-out free 10,000-piece mint, Harto's PARASITE quantum-safe vaults, The Eyes public mint and The Ossuary minting on the Ord Dropz launchpad.",
+   "detail": "Market figures are a crypto.news report of a CryptoSlam snapshot of December 12 and were not checked against CryptoSlam directly; BRC-20 sales are token trades, not art sales, and one $X@AI trade of $8.31 million was about 65% of Bitcoin's week. Pressmarks' sellout is the artist's own report; PARASITE details come from a CATALOGUE report and the artist's launch thread; The Eyes and The Ossuary figures come from the projects' own posts and move quickly. No market-wide ranking or art sales total was verified. The separate field guide preserves all earlier editions and original cards.",
+   "sources": [
+    {
+     "label": "December 15 field guide and archive",
+     "url": "https://danilarious-ordinals-field-guide.netlify.app/"
+    },
+    {
+     "label": "Weekly NFT sales report (crypto.news)",
+     "url": "https://crypto.news/weekly-nft-sales-december-12-bitcoin/"
+    },
+    {
+     "label": "PARASITE report (CATALOGUE)",
+     "url": "https://catalogue.gallery/stories/harto-parasite-quantum-safe-vault-ordinals/"
+    },
+    {
+     "label": "Pressmarks mint guide (Earner Work)",
+     "url": "https://www.earner.work/en/articles/pressmarks-free-mint-guide/"
+    }
+   ]
   }
  ],
  "timeline": [
