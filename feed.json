@@ -3315,6 +3315,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-ada-night-btc-downcross-2026-12-14-1734",
+   "date": "2026-12-14",
+   "topic": "blockchain",
+   "project": "cardano",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ADA/USD and NIGHT/BTC cross the -5% 24-hour alert line",
+   "summary": "At about 5:34pm PST on December 14, CoinGecko showed ADA at $0.11775, down 5.56% over 24 hours versus down 3.70% at 2:34pm. Kraken last traded at $0.11759 and showed a rolling 24-hour low of $0.11645. CoinGecko showed NIGHT/BTC at 0.0000007493 BTC per NIGHT, down 5.68% over 24 hours versus down 4.88% at 2:34pm. These are separate dollar and BTC-pair threshold crossings.",
+   "detail": "CoinGecko showed NIGHT/USD at $0.03415, down 9.72% over 24 hours, but Kraken’s rolling low of $0.03401 was only 1.16% below the $0.03441 afternoon alert low. It stayed above the next repeat-alert line (about $0.03338) and the watched $0.0325 level; this is not a new NIGHT/USD alert. Kraken’s lows are rolling ticker fields, not candle closes. CoinGecko 24-hour changes use a trailing window and are not spot-to-spot moves between checks. No cause attributed. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ADA/USD and NIGHT/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
