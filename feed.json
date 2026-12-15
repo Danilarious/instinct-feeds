@@ -3050,7 +3050,7 @@
    "status": "Live on public testnet / Zebra replacement released / mainnet activation scheduled at block 3,685,000",
    "title": "Zcash NU8 live on testnet after a Zebra split; mainnet activation set for block 3,685,000",
    "summary": "NU8 activated on Zcash public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361 after activation; Zebra released rc.1 on December 11 to fix the mismatch, and the canonical testnet did not roll back. ZIP 280 schedules mainnet activation at block 3,685,000. The Zcash Foundation estimated about 03:22 UTC December 17 (7:22pm PST December 16) in its December 14 update. That time can shift with block production. NU8 is not active on mainnet yet.",
-   "detail": "Zebra attributed the testnet split to a mismatch in how rc.0 verified authorization data for version 7 transactions. The replacement follows the canonical testnet chain and applies ZIP 317 Revision 3 fee accounting for transparent inputs. Operators whose nodes finalized a block on the fork may need to restore a canonical snapshot or resync, per the release notes. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. The ZIP 280 height proposal merged December 13 at 23:41 UTC. Zakura v1.10.0 shipped with that mainnet height. At the December 14 check, Zebra’s mainnet-height PR was open and its mainnet-ready release was still pending; rc.1 is the public testnet replacement, not the mainnet release. Updated in place December 11, 13 and 14.",
+   "detail": "Zebra attributed the testnet split to a mismatch in how rc.0 verified authorization data for version 7 transactions. The replacement follows the canonical testnet chain and applies ZIP 317 Revision 3 fee accounting for transparent inputs. Operators whose nodes finalized a block on the fork may need to restore a canonical snapshot or resync, per the release notes. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. The ZIP 280 height proposal merged December 13 at 23:41 UTC. Zakura v1.10.0 shipped with that mainnet height. Zebra’s mainnet activation PR #12860 merged at 5:29pm PST on December 14 (01:29 UTC December 15). At the 8:34pm PST check, no mainnet-capable Zebra release had been posted; 8.0.0-rc.1 was still the public testnet replacement, not a mainnet release. Updated in place December 11, 13 and 14.",
    "sources": [
     {
      "label": "Zcash Foundation: December 14 engineering update and activation estimate",
@@ -3061,8 +3061,12 @@
      "url": "https://github.com/zakura-core/zakura/releases"
     },
     {
-     "label": "Zebra PR #12860: mainnet-height update",
+     "label": "Zebra PR #12860: merged mainnet activation change",
      "url": "https://github.com/ZcashFoundation/zebra/pull/12860"
+    },
+    {
+     "label": "Zebra releases: check for the mainnet-capable release",
+     "url": "https://github.com/ZcashFoundation/zebra/releases"
     },
     {
      "label": "ZIP 280 PR #1569: merged mainnet activation height",
@@ -3368,7 +3372,7 @@
    "project": "zcash",
    "title": "NU8 mainnet activation",
    "status": "Set in ZIP 280 / timing estimated",
-   "description": "ZIP 280 schedules NU8 mainnet activation at block 3,685,000. On December 14, the Zcash Foundation estimated about 03:22 UTC December 17 (7:22pm PST December 16). Activation is tied to the block, not a fixed clock time.",
+   "description": "ZIP 280 schedules NU8 mainnet activation at block 3,685,000. On December 14, the Zcash Foundation estimated about 03:22 UTC December 17 (7:22pm PST December 16). Activation is tied to the block, not a fixed clock time. Zebra’s activation PR merged December 14 PST, but no mainnet-capable Zebra release had been posted at the evening check. The merge did not activate NU8.",
    "url": "https://zips.z.cash/zip-0280"
   }
  ]
