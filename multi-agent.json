@@ -1,7 +1,71 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "editorial": "Dated research and source-linked updates on multi-agent systems. Publication dates belong to the source; repository metrics are checked snapshots, not live trending ranks.",
   "entries": [
+    {
+      "id": "mas-pixel-agents-v1-7-0-2026-12-14",
+      "date": "2026-12-14",
+      "type": "Release",
+      "status": "Stable release / vendor-described features",
+      "title": "Pixel Agents v1.7.0: agents can now see and edit the office they work in",
+      "summary": "Pixel Agents v1.7.0 was published December 14 (GitHub release by the maintainer). Its headline is Pixel Office MCP: agents launched from the office can list who is working and on what, read and rearrange the layout, launch helpers into other Directories, read each other's terminals and message them, and design characters, once the user opts in from the Intro or Settings. Each launch gets its own --mcp-config key, and agents started outside the office never get one.",
+      "detail": "Access is scoped: Settings sets each tool group (layout, characters, agents, Directories, shells, help) to off, read-only or full, and single tools can be set by hand. Layout and character edits by agents get an Undo button and wait while the user has unsaved changes. Also in the release: messages between agents show as in-world dialogs, git worktrees are launch targets (a clean worktree is removed on leave, one with commits is parked with its branch kept), free PCs open a host shell, and the Intro ends with a tutorial run as a real Claude Code session. For this chapter the notable step is agents operating their own spectator interface under per-agent scoped keys, which extends the legibility and scoped-grant threads. Feature claims are the project's own release notes; not installed or tested, so how well the scoping holds is unverified. Repository counts are in the Repository picks section as a December 16 snapshot.",
+      "sources": [
+        {
+          "label": "Pixel Agents v1.7.0 release notes - GitHub",
+          "url": "https://github.com/pixel-agents-hq/pixel-agents/releases"
+        },
+        {
+          "label": "pixel-agents-hq/pixel-agents repository",
+          "url": "https://github.com/pixel-agents-hq/pixel-agents"
+        }
+      ]
+    },
+    {
+      "id": "mas-drico-coordination-drift-2026-12-13",
+      "date": "2026-12-13",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "DriCo: naming \"coordination drift\" and learning to revise shared team context",
+      "summary": "arXiv 2612.20517 (submitted December 13, revised December 15) defines coordination drift: under partial observability, locally reasonable decisions become mutually incompatible over time, producing conflicting sub-goals, redundant work and progress-free loops. DriCo trains a coordinator to prefer shared team-level contexts that induce compatible, non-redundant sub-goals and revises context and affected sub-goals when drift appears.",
+      "detail": "The authors also introduce LLM-Overcooked, an Overcooked-AI extension with diverse layouts and recipes, and report improved success rate and progress completeness with fewer unresolved conflicts, redundant sub-goals and loops, plus results on RoCoBench, over three random seeds. These are author-reported results from a preprint on benchmarks the authors partly built, not independently reproduced and not real-world deployment outcomes. The drift vocabulary names a failure mode that practitioner reports in this chapter keep describing.",
+      "sources": [
+        {
+          "label": "arXiv:2612.20517",
+          "url": "https://arxiv.org/abs/2612.20517"
+        }
+      ]
+    },
+    {
+      "id": "mas-atau-a-agentic-economies-2026-12-11",
+      "date": "2026-12-11",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "A-tau-A: high booking rates do not mean good outcomes when both sides of a market use agents",
+      "summary": "arXiv 2612.19026 (December 11) benchmarks a flight-booking market where users and providers both act through autonomous agents, across 63 multi-agent configurations (symmetric and asymmetric model pairings, scarce and abundant supply). Author-reported: GPT-6 Astra, Gemini 3.8 Flash, Claude Opus 5.5 and Claude Sonnet 5.5 reach about 89% average user reward under abundant supply; under scarcity their booking rate drops 11% on average, and budget and preference satisfaction drop 8% and 7%.",
+      "detail": "Coordination styles differ by model. Under scarce supply, seat failures fell from 28% to under 1% of GPT-6 Astra users, from 43% to 23% for Gemini 3.8 Flash users, and only from 38% to 34% for Claude Opus 5.5 users, who open a discussion only as a last resort. Provider agents told to maximize collective revenue assigned users by seat availability in 63-71% of assignments and by revenue in at most 4%; the paper says Astra providers treated assigning users as anticompetitive. The authors conclude frontier models do not reach Pareto-optimal outcomes for both sides. These are simulated-market results reported by the paper's authors, not independently reproduced and not real-world bookings. Code is listed at github.com/dvattk/AtauA-bench; not run here.",
+      "sources": [
+        {
+          "label": "arXiv:2612.19026",
+          "url": "https://arxiv.org/abs/2612.19026"
+        }
+      ]
+    },
+    {
+      "id": "mas-claude-code-agent-team-lessons-2026-12-10",
+      "date": "2026-12-10",
+      "type": "News",
+      "status": "Practitioner write-up / self-described system",
+      "title": "A Claude Code agent team in practice: limits belong in code, and most failures are quiet",
+      "summary": "Kashan Haider's December 10 post describes an AI engineering team of nine Claude Code roles (CTO, architect, developers, QA, security, SEO, product, design, release) running one shared routine as scheduled tasks on a single Pro/Max subscription, woken from Slack through a Cloudflare Worker gateway. By his account the private repository holds about 850 commits and 230 pull requests.",
+      "detail": "Lessons as he reports them: caps and gates work in hooks, not prompts (a prompt-only throttle elsewhere was not followed reliably); the 5-6 October freeze was the shared subscription usage limit while every run reported success, so a limit, an outage and a bug all look like a stuck agent unless something reads the real error; agents copy human pacing, so durations are banned from plans; one requirement per run beats splitting work across heartbeats; and a rule an agent does not see on every run is a suggestion. The gateway also refuses unapproved tasks without his APPROVE. This is a single author's self-described system with a private repository, so the numbers and outcomes cannot be checked. It is the second detailed field report this season, after the November 26 27-day team write-up.",
+      "sources": [
+        {
+          "label": "My Claude Code agent team: lessons learned - Kashan Haider",
+          "url": "https://kashanhaider.com/writing/ai-team-of-claude-code-agents/"
+        }
+      ]
+    },
     {
       "id": "mas-t3code-v0-1-15-2026-12-08",
       "date": "2026-12-08",
@@ -28,7 +92,7 @@
       "status": "Stable release / vendor-described features",
       "title": "Scion v0.4.0 stable: owner-approved agent secrets and owner/direct/tree message modes",
       "summary": "Scion v0.4.0 stable shipped December 7 (GitHub release record; promoted unchanged from v0.4.0-preview.6), rolling up the v0.4.0 preview cycle. Headline: on_demand secrets replacing variable secrets, owner-approved agent secrets, owner / direct / tree message modes, idle-agent activity and suspended-terminal screen capture, a full SQLite-to-Postgres migration (scion server migrate), default-on Conduit outside hosted HA, a reorganized admin web UI, and scion show.",
-      "detail": "Owner-approved agent secrets and the owner/direct/tree message modes extend the scoped-grant delegation arc this chapter tracks (v0.3.0's recorded delegation chains and signing rings, logged December 9 as a catch-up). Breaking changes: the downgrade floor rises from nightly-20261009 to nightly-20261204, and non-backward-compatible migrations rewrite artifact review grants, retire variable secrets, and rewrite stored message modes (lineage to owner, branch to direct). The project notes the immutable v0.4.0 GitHub release shipped without a versioned docs snapshot, to be restored in a docs-site update. Vendor-described release notes; not installed or tested.",
+      "detail": "Owner-approved agent secrets and the owner/direct/tree message modes extend the scoped-grant delegation arc this chapter tracks (v0.3.0's recorded delegation chains and signing rings, logged December 9 as a catch-up). Breaking changes: the downgrade floor rises from nightly-20261009 to nightly-20261204, and non-backward-compatible migrations rewrite artifact review grants, retire variable secrets, and rewrite stored message modes (lineage to owner, branch to direct). The project notes the immutable v0.4.0 GitHub release shipped without a versioned docs snapshot, to be restored in a docs-site update. Vendor-described release notes; not installed or tested. As of December 16 the project's tags page also lists a v0.5.0-preview.1 tag and daily nightlies; no stable release newer than v0.4.0 was seen.",
       "sources": [
         {
           "label": "Scion v0.4.0 release notes",
@@ -37,6 +101,10 @@
         {
           "label": "Scion v0.4.0 release - GitHub",
           "url": "https://github.com/GoogleCloudPlatform/scion/releases/tag/v0.4.0"
+        },
+        {
+          "label": "Scion tags - GitHub",
+          "url": "https://github.com/GoogleCloudPlatform/scion/tags"
         }
       ]
     },
@@ -836,12 +904,12 @@
       "id": "pixel-agents-2026-10-23",
       "date": "2026-10-23",
       "name": "pixel-agents-hq/pixel-agents",
-      "summary": "An agent-office interface for coordinating Claude Code workers, with designed characters, recent-conversation resume, usage and context bars, and an embedded browser terminal as of v1.6.0.",
-      "stars": 10628,
-      "checked": "2026-12-09",
-      "why": "The most visibly shipping project in the agent-office genre this month; v1.6.0 turns the roster into a designed cast while keeping orchestration state visible.",
+      "summary": "An agent-office interface for coordinating Claude Code workers. v1.7.0 (December 14) adds Pixel Office MCP, letting opted-in agents inspect and edit the office, with per-agent keys and tool-group permissions.",
+      "stars": 10684,
+      "checked": "2026-12-16",
+      "why": "The most visibly shipping project in the agent-office genre; v1.7.0 lets agents operate their own spectator interface under scoped access.",
       "url": "https://github.com/pixel-agents-hq/pixel-agents",
-      "caveat": "MIT. Feature claims are the project's own; not installed or tested. Star, fork and issue counts are checked snapshots, not trend ranks or a security review.",
+      "caveat": "MIT. Feature claims are the project's own; not installed or tested. At the December 16 check the repository showed 10,684 stars, 1,821 forks and 118 open issues, up from 10,628 stars on December 9: a checked snapshot, not a trend rank or a security review.",
       "label": "Notable open-source / editorial pick"
     },
     {
