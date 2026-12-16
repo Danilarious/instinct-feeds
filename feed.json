@@ -3432,6 +3432,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-night-support-break-2026-12-16-1136",
+   "date": "2026-12-16",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT trades below $0.0325 support; Kraken rolling low reaches $0.03181",
+   "summary": "At about 11:36am PST on December 16, Kraken traded through the watched $0.0325 NIGHT/USD support for the first time in this leg. Kraken's rolling 24-hour low was $0.03181 and its last trade was $0.03231. CoinGecko showed NIGHT at $0.03232, down 7.63% over 24 hours. This was an intraday break, not a confirmed candle close.",
+   "detail": "The low was 2.24% below the $0.03254 low delivered in the 8:20am digest, so this alert was triggered by the named support level, not the separate 3% re-alert rule. CoinGecko showed NIGHT/BTC at 0.0000007420 BTC per NIGHT, down 3.33% over 24 hours, and ZEC/BTC at 0.0144849, up 4.11%. No other fresh trigger was verified at this check. Kraken's low is a rolling ticker field, and CoinGecko's percentage changes use a trailing 24-hour window. The linked endpoints show current values, not the archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD venue quote",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
