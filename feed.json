@@ -3411,6 +3411,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-night-btc-downcross-2026-12-16-0820",
+   "date": "2026-12-16",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT's rolling low reaches $0.03254; BTC crosses back below its -5% line",
+   "summary": "At about 8:20am PST on December 16, Kraken's rolling 24-hour low for NIGHT/USD reached $0.03254, 5.43% below the $0.03441 delivered alert anchor and within about $0.00004 of the watched $0.0325 support. In the same check CoinGecko showed BTC at $42,769, down 5.07% over 24 hours, a fresh downside crossing after the prior day's recovery back inside the 5% line. Kraken last traded BTC at $42,866.90 and showed a rolling 24-hour low of $42,621.10.",
+   "detail": "NIGHT's earlier 5:36am crossing of the 3% re-alert line at $0.03317 is recorded as its own card; this entry extends the same decline, and the $0.03254 low is a rolling ticker field, not a candle close. CoinGecko showed NIGHT at $0.03292, down 5.27% over 24 hours, and Kraken's last trade was $0.03295 with 48.9 million tokens of rolling volume and about a 0.03% quoted spread, so no obvious thin quote at the snapshot. CoinGecko showed ZEC at $602.51 (down 1.65%; Kraken $603.97) and ADA at $0.11784 (down 2.58%). Against BTC, CoinGecko showed ZEC/BTC up 3.33% at 0.0140823 and NIGHT/BTC down 0.48% at 0.0000007693; Kraken's direct BTC pairs were unavailable at this check, with its USD quotes implying about 0.0140894 and 0.0000007687 respectively. CoinGecko 24-hour changes use a trailing window, not spot-to-spot moves between checks. No cause attributed. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC/USD and NIGHT/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
