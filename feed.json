@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "topics": [
   {
    "id": "blockchain",
@@ -3388,6 +3388,27 @@
     {
      "label": "Pressmarks mint guide (Earner Work)",
      "url": "https://www.earner.work/en/articles/pressmarks-free-mint-guide/"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-3pct-realert-downcross-2026-12-16-0536",
+   "date": "2026-12-16",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT crosses its 3% re-alert line; Kraken rolling low reaches $0.03317",
+   "summary": "At about 5:36am PST on December 16, Kraken's rolling 24-hour low for NIGHT/USD reached $0.03317, 3.60% below the $0.03441 alert anchor delivered on December 14 and through the 3% re-alert line at about $0.03338. In the same snapshot Kraken's last trade was $0.03346 and CoinGecko showed NIGHT at $0.03346, down 7.06% over 24 hours versus $0.03449 and down 3.08% at 2:35am.",
+   "detail": "The low stayed above the next named $0.0325 support. CoinGecko showed NIGHT/BTC at 0.0000007626 BTC per NIGHT, down 3.22% over 24 hours; that separate BTC-pair move did not cross its own alert threshold, and ZEC/BTC was up 1.91% over the same window. No other watched asset or pair crossed a fresh threshold at this check. Kraken's lows are rolling ticker fields, not candle closes, and CoinGecko 24-hour changes use a trailing window, not spot-to-spot moves between checks. This records the early-morning crossing, not a morning quote. No cause attributed. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD venue quote",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
   }
