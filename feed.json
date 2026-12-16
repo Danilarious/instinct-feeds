@@ -3453,6 +3453,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-btc-upcross-2026-12-16-1436",
+   "date": "2026-12-16",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC/BTC edges over its +5% watch line",
+   "summary": "At about 2:36pm PST on December 16, CoinGecko showed ZEC/BTC at 0.01456041 BTC per ZEC, up 5.0103% over 24 hours and just above the +5% watch line. The pair had been up 4.11% at the 11:36am check. ZEC was $643.16, up 2.65% in USD, while BTC was $44,179, down 1.91% in USD. The alert was for the BTC pair, not a 5% move in ZEC/USD.",
+   "detail": "Kraken's USD quotes implied about 0.01455 BTC per ZEC, close to CoinGecko's pair quote. The 24-hour pair change is CoinGecko's, not Kraken's, and uses a trailing window rather than the move between the two checks. NIGHT/BTC was down 4.33% at 0.0000007340 BTC per NIGHT; Kraken's rolling NIGHT/USD low remained at the previously delivered $0.03181, so there was no repeat NIGHT alert. The linked APIs show current values, not archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ZEC/USD, BTC/USD and NIGHT/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
