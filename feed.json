@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "topics": [
   {
    "id": "blockchain",
@@ -3487,6 +3487,27 @@
     },
     {
      "label": "Kraken public ticker: ZEC/USD, BTC/USD and NIGHT/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-btc-upcross-2026-12-17-1437",
+   "date": "2026-12-17",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT/BTC crosses above +5% after the prior night’s downside crossing",
+   "summary": "At about 2:37pm PST on December 17, CoinGecko showed NIGHT/BTC at 0.0000007758 BTC per NIGHT, up 5.66% over 24 hours and above its +5% watch line. That followed a downside crossing at 11:36pm PST on December 16, when the pair was down 5.07% over 24 hours. Separately, CoinGecko showed NIGHT at $0.03541, up 9.18% in USD over 24 hours and below its +15% USD alert line.",
+   "detail": "Kraken's USD quotes implied about 0.0000007766 BTC per NIGHT, close to CoinGecko's pair quote. Kraken's rolling 24-hour NIGHT/USD low was $0.03203, above the previously delivered $0.03181 low. CoinGecko showed the NIGHT/BTC 24-hour change at +3.27% at 11:37am PST before the afternoon crossing. These are separate trailing 24-hour readings, not a return between the checks. The linked APIs show current values, not archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD and BTC/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
