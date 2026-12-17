@@ -3047,11 +3047,27 @@
    "topic": "blockchain",
    "project": "zcash",
    "type": "Upgrade",
-   "status": "Mainnet-ready Zebra and Zakura builds released / activation scheduled, not live",
-   "title": "Zcash NU8: Zebra and Zakura ship mainnet-ready builds ahead of block 3,685,000",
-   "summary": "Zebra released 8.0.0 on December 15, joining Zakura v1.10.0 with a published build for Zcash NU8 mainnet activation at block 3,685,000. Zebra estimates that block at about 03:22 UTC December 17 (7:22pm PST December 16). That time can shift with block production. NU8 is live on public testnet but is not active on mainnet yet.",
-   "detail": "NU8 activated on public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361 because of a version 7 authorization-data mismatch. Zebra released rc.1 on December 11 to fix the split and apply ZIP 317 Revision 3 fee accounting for transparent inputs; the canonical testnet did not roll back. Nodes that finalized a block on the fork may need to restore a canonical snapshot or resync. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. ZIP 280 set the mainnet height on December 13, and Zebra PR #12860 merged December 14 PST. The Zebra 8.0.0 release published at 3:01am PST December 15. Its release notes say all Zebra mainnet nodes need the new build, including nodes on rc.1. Published software is readiness, not on-chain activation.",
+   "status": "Active on mainnet / activation block verified",
+   "title": "Zcash NU8 activates on mainnet at block 3,685,000",
+   "summary": "Zcash Network Upgrade 8 activated on mainnet at block 3,685,000. The block timestamp was 7:33:10pm PST on December 16 (03:33:10 UTC on December 17), about 11 minutes after the Zcash Foundation estimate. The next block links to the activation block.",
+   "detail": "NU8 activated on public testnet at block 4,726,000. Zebra 8.0.0-rc.0 split off at block 4,727,361 because of a version 7 authorization-data mismatch. Zebra released rc.1 on December 11 to fix the split and apply ZIP 317 Revision 3 fee accounting for transparent inputs; the canonical testnet did not roll back. Nodes that finalized a block on the fork may need to restore a canonical snapshot or resync. NU8 adds Bonsai post-quantum transparent addresses and version 7 transactions, closes Sapling to new deposits while allowing withdrawals, and lays groundwork for post-quantum shielded transactions. ZIP 280 set the mainnet height on December 13, and Zebra PR #12860 merged December 14 PST. The Zebra 8.0.0 release published at 3:01am PST December 15. Its release notes say all Zebra mainnet nodes need the new build, including nodes on rc.1. Zakura v1.10.0 also shipped with the mainnet height. Those releases established readiness; the indexed mainnet activation block and its successor now verify activation.",
    "sources": [
+    {
+     "label": "ZecBlock: mainnet activation block 3,685,000",
+     "url": "https://api.zecblock.com/v1/blocks/3685000"
+    },
+    {
+     "label": "ZecBlock: successor block 3,685,001",
+     "url": "https://api.zecblock.com/v1/blocks/3685001"
+    },
+    {
+     "label": "ZIP 280: NU8 mainnet activation height",
+     "url": "https://zips.z.cash/zip-0280"
+    },
+    {
+     "label": "Zcash Foundation: Zebra 8.0.0 release and original estimate",
+     "url": "https://zfnd.org/zebra-8-0-0-is-out-nu8-activates-on-mainnet-at-block-3-685-000"
+    },
     {
      "label": "Zebra 8.0.0: mainnet-ready release and operator upgrade notes",
      "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0"
@@ -3505,9 +3521,9 @@
    "date": "2026-12-17",
    "project": "zcash",
    "title": "NU8 mainnet activation",
-   "status": "Mainnet-ready client builds released / activation scheduled",
-   "description": "ZIP 280 schedules activation at block 3,685,000. Zebra 8.0.0 shipped December 15, joining Zakura v1.10.0 with support for that mainnet height. The estimate is about 03:22 UTC December 17 (7:22pm PST December 16). Activation is tied to the block, not a fixed clock time, and was not live when the releases were checked.",
-   "url": "https://zips.z.cash/zip-0280"
+   "status": "Active on mainnet / activation block verified",
+   "description": "NU8 activated on Zcash mainnet at block 3,685,000, timestamped 03:33:10 UTC on December 17 (7:33:10pm PST on December 16). Block 3,685,001 links to the activation block.",
+   "url": "https://api.zecblock.com/v1/blocks/3685000"
   }
  ]
 }
