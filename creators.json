@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "editorial": "A checked collection, not a live trend chart. Dates on notes are publication dates when known; repository metrics are snapshots. Older essays are marked as archive. Inclusion is not endorsement.",
  "entries": [
+  {
+   "id": "stable-audio-signature-models-20261217",
+   "date": "2026-12-17",
+   "kind": "Official release / vendor-described",
+   "lens": "Music & sound",
+   "title": "Stability AI lets musicians train Stable Audio on their own sounds",
+   "summary": "Signature Models adapts Stable Audio 3 to a collection of sounds you have permission to use. Stability offers it in Stable Audio and via API, and lets you audition training checkpoints before picking a version.",
+   "detail": "This is a fine-tune of an existing model, not a tool that trains from scratch. Stability recommends at least five to ten files and says you must have the rights to upload them. The announcement does not settle ownership of the trained model. Check terms before uploading an unreleased catalog or someone else's samples. Not tested here.",
+   "sources": [
+    {
+     "label": "Stability AI announcement",
+     "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+    }
+   ]
+  },
+  {
+   "id": "spotify-remix-compensation-20261216",
+   "date": "2026-12-16",
+   "kind": "Reporting / planned product",
+   "lens": "Rights & labor",
+   "title": "Spotify's planned remix tool has three reported ways to pay songwriters",
+   "summary": "Billboard reports that participating compositions would earn from model training, use as the reference for a generated remix or cover, and streams of those outputs on Spotify. Music Ally says Spotify confirmed the three-part structure.",
+   "detail": "This adds compensation details to the earlier licensing coverage, not a launch. Billboard reports that Kobalt and Peermusic told signees they were using opt-out for publisher participation; don't treat every partner's consent process as the same. Spotify's earlier Believe announcement confirmed royalties on streams and described a paid Premium add-on, but did not set out all three mechanisms. No live payout history or final rates verified.",
+   "sources": [
+    {
+     "label": "Billboard, citing rights-holder emails",
+     "url": "https://www.billboard.com/pro/how-payments-from-spotify-ai-remixing-will-work/"
+    },
+    {
+     "label": "Music Ally, reporting Spotify confirmation",
+     "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/"
+    },
+    {
+     "label": "Spotify and Believe licensing announcement",
+     "url": "https://newsroom.spotify.com/2026-10-20/believe-spotify-licensing-agreement-fan-made-covers-remixes/"
+    }
+   ]
+  },
+  {
+   "id": "meta-muse-video-2-20261216",
+   "date": "2026-12-16",
+   "kind": "Official release / vendor demo",
+   "lens": "Art & image",
+   "title": "Meta shows Muse Video 2 turning rough 3D blocking into a finished-looking shot",
+   "summary": "Meta demonstrates using a rough 3D animation as a reference for the shot's timing, staging and camera move. Its developer notes describe clips with sound from 4 to 30 seconds at 720p, plus edits and extensions to existing clips.",
+   "detail": "The previs workflow is a vendor demo, not evidence that every render will preserve framing or motion. It is useful to separate creative control over blocking from the final output quality. No independent test or commercial-use clearance checked here.",
+   "sources": [
+    {
+     "label": "Meta research: Muse Video 2 and 3D previs demo",
+     "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+    },
+    {
+     "label": "Meta Model API developer launch notes",
+     "url": "https://dev.meta.ai/resources/blog/build-with-muse-image-2-and-muse-video-2"
+    }
+   ]
+  },
+  {
+   "id": "google-lyria-4-flow-music-20261215",
+   "date": "2026-12-15",
+   "kind": "Official release / rolling access",
+   "lens": "Music & sound",
+   "title": "Lyria 4 adds audio references and section edits to Google Flow Music",
+   "summary": "Google says musicians can build around their own recordings, revise a specific passage, or swap an instrument stem instead of regenerating the whole track. In Flow Music, a hummed melody can become an instrumental part.",
+   "detail": "Google says the model starts from a timestamped song outline and puts a SynthID watermark on generated or edited tracks. Access varies across products: Flow Music announced availability, the Gemini app rollout is an early preview for eligible AI Ultra subscribers, and the Gemini API initially supports instrumental uploads, with vocal uploads listed as coming later. Not tested here.",
+   "sources": [
+    {
+     "label": "Google DeepMind: Lyria 4 model and rollout",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+     "label": "Google Labs: Flow Music launch",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+    }
+   ]
+  },
+  {
+   "id": "octopus-colori-premiere-20261214",
+   "date": "2026-12-14",
+   "kind": "Reporting / released tool",
+   "lens": "Art & image",
+   "title": "Colori builds reusable Premiere effects from prompts and renders them locally",
+   "summary": "CineD reports that OCTOPUS CINEMA released Colori and its Premiere plugin. A prompt defines a GPU video effect with controls such as sliders and color pickers; the result can be reused rather than generating a new clip each time.",
+   "detail": "OCTOPUS says its cloud AI service receives the prompt text, not the footage, and the completed effect runs on the local GPU without internet. That is a vendor description, not a privacy audit. Resolve and Nuke versions were listed as coming later, not included in this release. Not installed or tested here.",
+   "sources": [
+    {
+     "label": "CineD release coverage",
+     "url": "https://www.cined.com/octopus-cinema-colori-released-build-gpu-video-tools-from-a-text-prompt-real-time-in-premiere/"
+    },
+    {
+     "label": "OCTOPUS CINEMA: Premiere plugin",
+     "url": "https://www.octopuscinema.com/colori-for-premiere"
+    },
+    {
+     "label": "OCTOPUS CINEMA: Colori user guide",
+     "url": "https://www.octopuscinema.com/wiki/index.php/Colori_User_Guide"
+    }
+   ]
+  },
   {
    "id": "tidal-ai-removals-begin-20261209",
    "date": "2026-12-09",
@@ -926,6 +1025,18 @@
   }
  ],
  "repoPicks": [
+  {
+   "id": "creator-repo-diffusersjs-20261218",
+   "date": "2026-12-18",
+   "name": "huggingface/diffusers.js",
+   "summary": "A JavaScript preview for running selected image, video and music diffusion pipelines locally in a WebGPU browser.",
+   "stars": 258,
+   "checked": "2026-12-18",
+   "why": "Hugging Face announced the preview on December 15. The music pipeline includes ACE-Step 1.5, while Wan 2.1 covers video. Once weights are downloaded, generation runs on the device rather than sending prompts to a hosted inference API.",
+   "url": "https://github.com/huggingface/diffusers.js",
+   "label": "Notable open-source / editorial pick, not a trend rank",
+   "caveat": "Apache-2.0 library; model checkpoints have their own terms. Requires WebGPU for the documented browser workflow, first downloads can be several gigabytes, and the preview API can change. GitHub API star snapshot, not a trend rank. Not run here."
+  },
   {
    "id": "creator-repo-ml-inbetweener-20261211",
    "date": "2026-12-11",
