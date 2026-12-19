@@ -3532,6 +3532,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-btc-zec-night-btc-upcross-2026-12-18-2338",
+   "date": "2026-12-18",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "BTC, ZEC and NIGHT/BTC cross their +5% watch lines",
+   "summary": "At about 11:38pm PST on December 18, CoinGecko showed three fresh upside crossings over 24 hours: BTC/USD at $47,176 (+5.25%), ZEC/USD at $682.62 (+5.80%), and NIGHT/BTC at 0.00000083745 BTC per NIGHT (+5.81%). At the 8:38pm check those changes were +4.97%, +4.87% and +0.89%, respectively.",
+   "detail": "Kraken last traded BTC at $47,137.20 and ZEC at $683.46. CoinGecko showed NIGHT/USD at $0.03947 (+11.42% over 24 hours), below its separate +15% USD line. Kraken's rolling NIGHT/USD low was unchanged at $0.03226, above the delivered $0.03181 anchor. ADA was up 6.02% over 24 hours, an extension of the earlier 8:38pm alert, not a new crossing. ZEC/BTC was 0.0144832 BTC per ZEC (+0.48% over 24 hours). These are trailing 24-hour readings, not returns between checks. The linked APIs show current values, not archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC/USD, ZEC/USD and NIGHT/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
