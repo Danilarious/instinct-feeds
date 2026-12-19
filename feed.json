@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "topics": [
   {
    "id": "blockchain",
@@ -3508,6 +3508,27 @@
     },
     {
      "label": "Kraken public ticker: NIGHT/USD and BTC/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-ada-upcross-2026-12-18-2038",
+   "date": "2026-12-18",
+   "topic": "blockchain",
+   "project": "cardano",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ADA crosses above its +5% USD watch line",
+   "summary": "At about 8:38pm PST on December 18, CoinGecko showed ADA at $0.13482, up 5.38% over 24 hours and above its +5% watch line. ADA was up 3.04% over 24 hours at the 5:38pm check. Kraken's last ADA/USD trade was $0.13481 at the later check.",
+   "detail": "CoinGecko showed BTC up 4.97% and ZEC up 4.87% over 24 hours, both still below their own +5% lines. NIGHT was up 6.11% in USD, below its +15% line, and Kraken's $0.03226 rolling NIGHT/USD low stayed above the delivered $0.03181 anchor. The 24-hour changes are trailing readings, not returns between the two checks; Kraken's last trade is a separate venue quote. The linked endpoints show current values, not archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ADA/USD and NIGHT/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
