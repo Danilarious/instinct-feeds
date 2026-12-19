@@ -1,93 +1,93 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "editorial": "A weekly rundown of the agentic trading space: agents and LLMs managing deterministic trading systems and strategies, agent wallets, on-chain automation and native swaps. The SatStacker beat leads. Dates belong to the news; stars and versions are checked snapshots, not live ranks. Nothing here is investment advice.",
  "stack": [
   {
    "id": "hummingbot",
    "name": "Hummingbot",
    "role": "Execution framework",
-   "note": "Unchanged: v2.18.0 remains the latest stable release (November 18). The repository was pushed December 9. Not installed or tested.",
+   "note": "Stable unchanged. Last repository push December 17; not a release.",
    "latest": "v2.18.0",
    "latestDate": "2026-11-18",
-   "stars": 21717,
-   "checked": "2026-12-12",
+   "stars": 21790,
+   "checked": "2026-12-19",
    "url": "https://github.com/hummingbot/hummingbot"
   },
   {
    "id": "condor",
    "name": "Condor",
    "role": "Agent harness",
-   "note": "Still no tagged or published releases; last repository push November 26. Not installed or tested.",
+   "note": "No published releases or tags found. Last repository push November 26; this date is a push, not a release.",
    "latest": "No tagged releases",
    "latestDate": "2026-11-26",
-   "stars": 284,
-   "checked": "2026-12-12",
+   "stars": 287,
+   "checked": "2026-12-19",
    "url": "https://github.com/hummingbot/condor"
   },
   {
    "id": "nautilus",
    "name": "Nautilus Trader",
    "role": "Execution engine",
-   "note": "GitHub latest stable and PyPI remain 1.231.0. 2.0.0rc10 (November 30) remains the newest prerelease, not a stable upgrade recommendation. The repository was pushed December 12.",
-   "latest": "v1.231.0 stable / v2.0.0rc10 prerelease",
-   "latestDate": "2026-11-30",
-   "stars": 32223,
-   "checked": "2026-12-12",
+   "note": "December 14 UTC release candidate adds execution diagnostics and carries breaking changes. GitHub latest stable and PyPI both remain 1.231.0.",
+   "latest": "v1.231.0 stable / v2.0.0rc11 prerelease",
+   "latestDate": "2026-12-14",
+   "stars": 32450,
+   "checked": "2026-12-19",
    "url": "https://github.com/nautechsystems/nautilus_trader"
   },
   {
    "id": "jesse",
    "name": "Jesse",
    "role": "Strategy research + live",
-   "note": "No new release since the December 5 check: 3.7.4 (December 3, UTC upload time) remains the latest on PyPI. Not installed or tested.",
-   "latest": "3.7.4",
-   "latestDate": "2026-12-03",
-   "stars": 8898,
-   "checked": "2026-12-12",
+   "note": "PyPI uploaded 3.7.7 December 18 UTC, matching the newest GitHub tag. Comparison to 3.7.4 includes an efficiency-ratio fix and preserved MCP research draft settings.",
+   "latest": "3.7.7",
+   "latestDate": "2026-12-18",
+   "stars": 8923,
+   "checked": "2026-12-19",
    "url": "https://github.com/jesse-ai/jesse"
   },
   {
    "id": "freqtrade",
    "name": "Freqtrade + FreqAI",
    "role": "Bot + ML loop",
-   "note": "No new release since the December 5 check: 2026.11 (November 30) remains the latest on GitHub and PyPI. The repository was pushed December 12. Simulated performance still does not establish live fills or profitability.",
+   "note": "GitHub and PyPI still agree on 2026.11. A December 19 repository push is not a release.",
    "latest": "2026.11",
    "latestDate": "2026-11-30",
-   "stars": 57865,
-   "checked": "2026-12-12",
+   "stars": 58099,
+   "checked": "2026-12-19",
    "url": "https://github.com/freqtrade/freqtrade"
   },
   {
    "id": "wavelength",
    "name": "Wavelength / Lightning agent tools",
    "role": "Agent payments (BTC)",
-   "note": "Separate projects: Wavelength stable remains v0.2.1 (67 stars; the repository was pushed December 12). lightning-agent-tools remains v0.2.5, released February 11 (60 stars, last pushed May 29). No new stable BTC-payment release found this week.",
-   "latest": "Wavelength v0.2.1 / agent-tools v0.2.5",
-   "latestDate": "2026-10-31",
+   "note": "Wavelength adds opt-in Ark-backed channels in a December 17 release candidate; v0.2.1 is still stable. Separate lightning-agent-tools remains v0.2.5 (60 stars, last pushed May 29).",
+   "latest": "v0.2.1 stable / v0.3.0-rc1; agent-tools v0.2.5",
+   "latestDate": "2026-12-17",
    "stars": 67,
-   "checked": "2026-12-12",
+   "checked": "2026-12-19",
    "url": "https://github.com/lightninglabs/wavelength"
   },
   {
    "id": "agentkit",
    "name": "Coinbase AgentKit",
    "role": "Agent wallets",
-   "note": "PyPI coinbase-agentkit remains 0.7.4 from October 2025; GitHub release records still show March 2025 nightlies. Repository last pushed December 7, 2026. No fresh release inferred from Coinbase product announcements.",
+   "note": "PyPI coinbase-agentkit is unchanged; visible GitHub releases are March 2025 nightlies. Product announcements are not AgentKit package releases.",
    "latest": "PyPI 0.7.4 / old GitHub nightlies",
    "latestDate": "2025-10-03",
-   "stars": 1369,
-   "checked": "2026-12-12",
+   "stars": 1375,
+   "checked": "2026-12-19",
    "url": "https://github.com/coinbase/agentkit"
   },
   {
    "id": "turnkey",
    "name": "Turnkey",
    "role": "Wallet infrastructure",
-   "note": "No new release since the December 5 check: v2026.12.0 (December 4) remains the latest. The repository was pushed December 11. Release descriptions do not establish exploitation or a complete trading strategy.",
+   "note": "SDK bundle unchanged. The December 18 push and example-specific tags are not a new bundled release.",
    "latest": "v2026.12.0",
    "latestDate": "2026-12-04",
    "stars": 104,
-   "checked": "2026-12-12",
+   "checked": "2026-12-19",
    "url": "https://github.com/tkhq/sdk"
   }
  ],
@@ -895,6 +895,101 @@
      "url": "https://github.com/krakenfx/kraken-cli/releases/tag/v0.6.0"
     }
    ]
+  },
+  {
+   "id": "at-reya-strategy-marketplace-2026-12-16",
+   "date": "2026-12-16",
+   "type": "Agent trading",
+   "status": "Live / vendor-reported backtest and paper trading",
+   "title": "Reya adds a marketplace for inspectable trading rules, with a paper mode",
+   "summary": "Reya says its marketplace lets users inspect, copy, and edit a strategy before deciding whether to run it on paper or live. The displayed example switches from a historical backtest to paper trading at live prices on December 13.",
+   "detail": "Those are two kinds of simulation, not actual trades or evidence about real fills, costs, or future returns. Reya says its agent cannot deposit or withdraw, strategies can be stopped, and a configured loss limit triggers closure. The release announcement does not independently verify behavior under fast markets or failed orders. No strategy or capital tested.",
+   "sources": [
+    {
+     "label": "Reya launch and example track record",
+     "url": "https://blog.reya.xyz/strategy-marketplace/"
+    }
+   ]
+  },
+  {
+   "id": "at-sui-agent-payments-beta-2026-12-17",
+   "date": "2026-12-17",
+   "type": "Agent payments",
+   "status": "Mainnet public beta / vendor-described",
+   "title": "Sui puts agent API spending behind on-chain limits",
+   "summary": "Sui says its public beta lets a user fund a self-custodied USDC vault and delegate x402 API payments subject to a total budget, a per-payment cap, and an expiry. The provider gets paid without a fresh approval for each request under those limits.",
+   "detail": "The distinguishing feature is where the limits are enforced: Sui says the vault checks them at payment time on chain, and the owner can stop delegation or withdraw. The announced service catalog has more than 50 entries; that is a vendor count, not evidence of receipt volume or service availability for every user. Not installed or tested.",
+   "sources": [
+    {
+     "label": "Sui mainnet public beta announcement",
+     "url": "https://www.sui.io/blog/sui-agent-payments-launches-on-sui-in-public-beta"
+    },
+    {
+     "label": "Sui Agent Payments documentation",
+     "url": "https://suipay-docs.sui.io/"
+    }
+   ]
+  },
+  {
+   "id": "at-wavelength-ark-channel-rc-2026-12-17",
+   "date": "2026-12-17",
+   "type": "Agent payments",
+   "status": "Release candidate / opt-in",
+   "title": "Wavelength tests Lightning channels funded from an Ark balance",
+   "summary": "Lightning Labs released Wavelength v0.3.0-rc1 with opt-in private Lightning channels funded from an Ark balance. The release notes say a compatible hub lets users reuse one channel for outgoing invoices and incoming sats.",
+   "detail": "This is a candidate rather than the latest stable build, which remains v0.2.1. The wallet must keep processing messages, the hub must advertise support, and incoming payments depend on inbound capacity. Cooperative channel open and close can avoid an on-chain transaction, but either side can still force-close on chain. Not tested with funds.",
+   "sources": [
+    {
+     "label": "Wavelength v0.3.0-rc1 release notes",
+     "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0-rc1"
+    },
+    {
+     "label": "Wavelength latest stable release",
+     "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.2.1"
+    }
+   ]
+  },
+  {
+   "id": "at-moonpay-paybox-pancake-2026-12-18",
+   "date": "2026-12-18",
+   "type": "On-chain automation",
+   "status": "Live / vendor-described",
+   "title": "MoonPay PayBox adds Pancake swap quotes with user approval",
+   "summary": "MoonPay says the Pancake plugin lets a connected assistant get a quote, show the terms and hand it to the user for approval before execution. The plugin currently focuses on cross-chain trading on BNB Chain.",
+   "detail": "MoonPay calls the PayBox flow non-custodial, with Pancake executing the conversion. A quote is not a trade, and chain or asset coverage should be checked on the actual route. The announcement does not verify native Bitcoin settlement for any quoted BTC-branded asset. No connector authorized, quote requested or funds moved.",
+   "sources": [
+    {
+     "label": "MoonPay PayBox and Pancake announcement",
+     "url": "https://www.moonpay.com/newsroom/moonpay-pancake-paybox"
+    }
+   ]
+  },
+  {
+   "id": "at-stack-watch-2026-12-19",
+   "date": "2026-12-19",
+   "type": "Stack watch",
+   "status": "Package release and prereleases / checked December 19",
+   "title": "Stack watch: Jesse 3.7.7, Nautilus rc11 and a Wavelength candidate",
+   "summary": "Jesse reached 3.7.7 on PyPI. Nautilus Trader 2.0.0rc11 and Wavelength v0.3.0-rc1 shipped as prereleases; the latest checked stable versions remain 1.231.0 and v0.2.1 respectively.",
+   "detail": "Jesse’s tag comparison includes a fix to its Kaufman Efficiency Ratio and retention of saved annualization and simulation settings in MCP research drafts. Nautilus adds execution diagnostics and records breaking changes, including changed fatal-callback handling. A repository push or a package-specific tag does not establish a stable release. The remaining five stack rows had no new release on the checked surfaces. No upgrades tested.",
+   "sources": [
+    {
+     "label": "Jesse 3.7.7 on PyPI",
+     "url": "https://pypi.org/project/jesse/3.7.7/"
+    },
+    {
+     "label": "Jesse changes from 3.7.4 to 3.7.7",
+     "url": "https://github.com/jesse-ai/jesse/compare/v3.7.4...v3.7.7"
+    },
+    {
+     "label": "Nautilus Trader rc11 notes",
+     "url": "https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc11"
+    },
+    {
+     "label": "Wavelength release candidate",
+     "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0-rc1"
+    }
+   ]
   }
  ],
  "repoPicks": [
@@ -1281,6 +1376,42 @@
    "url": "https://github.com/alsk1992/CloddsBot",
    "caveat": "MIT. The README leads with a pump.fun token contract address, which is a promotion red flag; treat the project's claims accordingly. Built for a hackathon. Autonomous trading across venues carries real risk; not installed or tested. Star count is a snapshot, not a trend rank.",
    "label": "Notable open-source / editorial pick, high-risk venue category"
+  },
+  {
+   "id": "wavelength-ark-rc-2026-12-19",
+   "date": "2026-12-19",
+   "name": "lightninglabs/wavelength",
+   "summary": "Bitcoin payments toolkit with an opt-in Ark-backed Lightning channel in its new candidate.",
+   "stars": 67,
+   "checked": "2026-12-19",
+   "why": "Revisited because rc1 landed December 17. One channel can pay and receive, unlike a separate swap for each invoice; hub support and inbound capacity still matter.",
+   "url": "https://github.com/lightninglabs/wavelength",
+   "caveat": "Candidate only; stable remains v0.2.1. Not tested with funds.",
+   "label": "Notable repository / editorial pick"
+  },
+  {
+   "id": "coinfello-agent-2026-12-19",
+   "date": "2026-12-19",
+   "name": "CoinFello/coinfello",
+   "summary": "Client integration and skill for a hosted wallet MCP with read-only or daily spending permissions.",
+   "stars": 0,
+   "checked": "2026-12-19",
+   "why": "The repository was created December 18. Read-only is an explicit mode and useful for comparing wallet permissions before granting any ability to transact.",
+   "url": "https://github.com/CoinFello/coinfello",
+   "caveat": "MIT repository code does not imply the hosted service is open source. A daily limit may allow funds to move without another prompt. Not connected or tested.",
+   "label": "Notable repository / editorial pick"
+  },
+  {
+   "id": "payram-mcp-2026-12-19",
+   "date": "2026-12-19",
+   "name": "PayRam/payram-mcp",
+   "summary": "PayRam helper MCP and integration skills for working with the payments gateway.",
+   "stars": 157,
+   "checked": "2026-12-19",
+   "why": "Last pushed December 16; relevant to PayRam’s 3.14 announcement that its merchant payment links can accept x402 USDC on Base. The helper repo is not the gateway itself.",
+   "url": "https://github.com/PayRam/payram-mcp",
+   "caveat": "No license identifier returned by GitHub metadata; do not assume redistribution rights. Neither the helper nor merchant settlement was tested.",
+   "label": "Notable repository / editorial pick"
   }
  ]
 }
