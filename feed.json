@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "topics": [
   {
    "id": "blockchain",
@@ -3593,6 +3593,27 @@
     {
      "label": "Crypto Briefing: coverage of the Gemini announcement",
      "url": "https://cryptobriefing.com/gemini-custody-zcash-post-quantum-addresses/"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-btc-upcross-2026-12-20-0540",
+   "date": "2026-12-20",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT/BTC crosses back above its +5% watch line",
+   "summary": "At about 5:40am PST on December 20, CoinGecko showed NIGHT/BTC at 0.00000086047 BTC per NIGHT, up 5.56% over 24 hours, versus +1.53% at 2:40am. NIGHT/USD was $0.04061, up 5.55% over 24 hours, below its separate +15% watch line.",
+   "detail": "This was a fresh crossing after several below-threshold checks, separate from the December 17 and late December 18 NIGHT/BTC alerts and the early December 19 NIGHT/USD alert. Kraken's NIGHT/USD and BTC/USD quotes at the crossing implied about 0.0000008611 BTC per NIGHT; this was a cross-rate, not a direct NIGHT/BTC trade. Kraken's rolling NIGHT/USD low was $0.03801, above the prior $0.03181 alert level. The percentages are trailing 24-hour readings, not returns between checks. The APIs show current values, not archived readings. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: NIGHT/USD and BTC/USD venue quotes",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
   }
