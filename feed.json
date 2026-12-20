@@ -3574,6 +3574,27 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "zcash-gemini-nu8-transparent-withdrawals-2026-12-19",
+   "date": "2026-12-19",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Live per co-founder / withdrawal not independently tested",
+   "title": "Gemini says it now supports ZEC withdrawals to NU8 transparent addresses",
+   "summary": "On December 19 at about 3:35pm PST, Gemini co-founder Cameron Winklevoss said the exchange had shipped ZEC withdrawals to the post-quantum transparent addresses introduced with Zcash Network Upgrade 8 (NU8).",
+   "detail": "The announcement concerns outbound ZEC to a transparent destination, not shielded withdrawals, deposits or a new listing. A transparent transfer is visible on-chain. This records the exchange announcement, not independent confirmation of a completed withdrawal or of availability for any individual account.",
+   "sources": [
+    {
+     "label": "Cameron Winklevoss: Gemini withdrawal support announcement",
+     "url": "https://twitter.com/cameron/status/2134432486503399599"
+    },
+    {
+     "label": "Crypto Briefing: coverage of the Gemini announcement",
+     "url": "https://cryptobriefing.com/gemini-custody-zcash-post-quantum-addresses/"
+    }
+   ]
   }
  ],
  "timeline": [
