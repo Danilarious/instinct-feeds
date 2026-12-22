@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "topics": [
   {
    "id": "blockchain",
@@ -3647,6 +3647,39 @@
     {
      "label": "Invezz: separate ETF-flow estimate",
      "url": "https://invezz.com/news/2026/12/21/zcash-price-prediction-will-a-looming-death-cross-trigger-another-crash/"
+    }
+   ]
+  },
+  {
+   "id": "ordinals-field-guide-2026-12-22",
+   "date": "2026-12-22",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Weekly field guide",
+   "status": "Published edition / source-linked research",
+   "title": "Ordinals field guide: reported Bitcoin NFT volume falls; The Eyes claims a mint-out",
+   "summary": "The December 22 edition covers a press-reported drop in Bitcoin NFT sales and the creator-reported mint-out of The Eyes. It also tracks Ordcraft's advertised pixel-art mint and a CATALOGUE essay on permanence as an artistic constraint.",
+   "detail": "Crypto.news, citing CryptoSlam for the seven days through December 19, reports $3.97 million in Bitcoin NFT sales, down 69.18% on the dashboard's rolling comparison. One $1.64 million BRC-20 token trade made up about 41% of the Bitcoin total, so this is not a measure of art sales. The Bored Ape Gazette quotes The Eyes' creator saying all 21,000 were claimed; no independent on-chain mint count was verified. Ordcraft's date and supply come from a community raffle listing, not a confirmed mint outcome.",
+   "sources": [
+    {
+     "label": "December 22 field guide and archive",
+     "url": "https://danilarious-ordinals-field-guide.netlify.app/"
+    },
+    {
+     "label": "December 19 market report (crypto.news)",
+     "url": "https://crypto.news/weekly-nft-sales-december-19-ethereum-bitcoin/"
+    },
+    {
+     "label": "The Eyes follow-up (The Bored Ape Gazette)",
+     "url": "https://www.theboredapegazette.com/post/from-prophecy-to-reality-bayc-member-mr-black-predicted-the-mint-out-of-the-eyes-two-and-a-half-y"
+    },
+    {
+     "label": "Ordcraft listing (Tessera)",
+     "url": "https://tesserapp.org/raffle/sud-x-ordcraft"
+    },
+    {
+     "label": "On-chain permanence essay (CATALOGUE)",
+     "url": "https://catalogue.gallery/stories/permanence-is-a-medium/"
     }
    ]
   }
