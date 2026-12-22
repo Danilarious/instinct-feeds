@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "topics": [
   {
    "id": "blockchain",
@@ -3614,6 +3614,39 @@
     {
      "label": "Kraken public ticker: NIGHT/USD and BTC/USD venue quotes",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-zec-btc-downcross-2026-12-21-1741",
+   "date": "2026-12-21",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC/BTC crosses below its -5% watch line",
+   "summary": "At about 5:41pm PST on December 21, CoinGecko showed ZEC/BTC at 0.01353084 BTC per ZEC, down 5.55% over 24 hours, versus -4.03% at 2:41pm. Between those checks the spot pair fell about 1.59%: ZEC/USD fell 2.07% to $606.13 while BTC/USD fell about 0.58% to $44,829. Kraken last traded ZEC at $604.69.",
+   "detail": "CoinGecko's -7.80% ZEC/USD reading at the alert was rolling 24 hours, not a UTC close or a second alert. Blockmetric's separate December 21 UTC session closed at $609.94 (-8.6%); it tracked $4.4M of liquidations (97% longs) and a 5.2% drop in open interest. FXStreet reported that the selloff extended the prior week's loss of over 7% and that spot and futures outflows persisted despite ZCSH ETF inflows. The reports disagree on the ETF amount and streak: FXStreet cited $1.58M and a second positive week; Invezz cited about $1.9M and a prior outflow. FXStreet flagged a possible daily 50/200-day EMA crossover and roughly $593 support, not a confirmed break. These figures describe positioning and price, not an established cause. No separate Zcash protocol catalyst was verified for this alert. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ZEC/USD and BTC/USD (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Blockmetric: December 21 UTC session",
+     "url": "https://blockmetric.io/zcash-today/2026-12-21"
+    },
+    {
+     "label": "FXStreet: market flows and technical context",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/zcash-price-forecast-downside-risks-build-as-spot-and-futures-outflows-offset-etf-inflows-202612210607"
+    },
+    {
+     "label": "Invezz: separate ETF-flow estimate",
+     "url": "https://invezz.com/news/2026/12/21/zcash-price-prediction-will-a-looming-death-cross-trigger-another-crash/"
     }
    ]
   }
