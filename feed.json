@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "topics": [
   {
    "id": "blockchain",
@@ -3701,6 +3701,43 @@
     {
      "label": "Kraken public ticker: ZEC, BTC, NIGHT and ADA (live)",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-usd-rolling-low-2026-12-23-1146",
+   "date": "2026-12-23",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT trades down to $0.03588, then recovers to about $0.0369",
+   "summary": "At the December 23 check around 11:46am PST, Kraken reported a rolling 24-hour NIGHT/USD low of $0.03588, 3.08% below the prior $0.03702 alert reference. It was a traded low, not a candle close. NIGHT was back at $0.03692 on Kraken by the check. The new alert reference is $0.03588.",
+   "detail": "At the same check, CoinGecko showed ZEC at $718.84, up 19.5% over 24 hours. Bitvavo’s market API showed ZEC/EUR spot trading, with a last trade of €673.76 and about €1.02 million in rolling quote volume. Separately, the Zcash Foundation advised against new FROST multisig deployments and recommended moving funds out of existing FROST multisigs. That advisory is specific to FROST, not a general Zcash wallet alert. The Foundation said both nonbinding Sapling-pause polls would run through January 5, 2027 at 23:59 UTC. A pause was still a proposal, not an active withdrawal restriction. The exchange and market APIs show current values, not this archived check. Historical snapshot, not investment advice.",
+   "sources": [
+    {
+     "label": "Kraken public ticker: NIGHT/USD venue data (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "CoinGecko aggregate snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Bitvavo: ZEC/EUR spot market status (live)",
+     "url": "https://api.bitvavo.com/v2/markets?market=ZEC-EUR"
+    },
+    {
+     "label": "Bitvavo: ZEC/EUR ticker (live)",
+     "url": "https://api.bitvavo.com/v2/ticker/24h?market=ZEC-EUR"
+    },
+    {
+     "label": "Zcash Foundation: FROST multisig advisory",
+     "url": "https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs"
+    },
+    {
+     "label": "Zcash Foundation: Sapling-pause poll",
+     "url": "https://zfnd.org/the-sapling-pause-poll"
     }
    ]
   }
