@@ -1,7 +1,109 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "editorial": "Dated research and source-linked updates on multi-agent systems. Publication dates belong to the source; repository metrics are checked snapshots, not live trending ranks.",
   "entries": [
+    {
+      "id": "mas-my-virtual-office-v0-22-0-2026-12-21",
+      "date": "2026-12-21",
+      "type": "Release",
+      "status": "Release / maintainer-described features",
+      "title": "My Virtual Office v0.22.0 puts agent controls at each desk",
+      "summary": "Each desk in the self-hosted browser office gets an Agent Studio for provider and model, voice, instructions, files, appearance and recent activity. The chat picker groups agents by branch and can sort by name or provider.",
+      "detail": "Where supported, changing a model or editing instructions affects the connected agent, not just its avatar. Editable controls depend on the provider and user permissions. GitHub publication: December 21, 21:25 UTC. Not installed or tested.",
+      "sources": [
+        {
+          "label": "My Virtual Office v0.22.0 release notes",
+          "url": "https://github.com/eliautobot/my-virtual-office/releases/tag/v0.22.0"
+        }
+      ]
+    },
+    {
+      "id": "mas-ovis-world-live-terminal-2026-12-19",
+      "date": "2026-12-19",
+      "type": "News",
+      "status": "Community project / creator-described features",
+      "title": "Ovis World lets you walk up to a desk and use the real terminal",
+      "summary": "This Godot studio maps each connected machine to a floor and each agent to a desk. Helper agents appear as miniatures, and a directory surfaces agents waiting for attention. Sitting down routes input to the live terminal.",
+      "detail": "The project uses the Ovis SDK. It is a controller as well as a viewer; the creator lists Linux, macOS and Windows builds. These are project claims, not an independent installation or permission check.",
+      "sources": [
+        {
+          "label": "Creator discussion on Omarchy",
+          "url": "https://github.com/omacom/omarchy/discussions/23763"
+        },
+        {
+          "label": "Ovis World repository",
+          "url": "https://github.com/ricardofelixb/ovis-world"
+        }
+      ]
+    },
+    {
+      "id": "mas-mars-agent-world-viewer-2026-12-19",
+      "date": "2026-12-19",
+      "type": "News",
+      "status": "Practitioner write-up / creator-described features",
+      "title": "Mars Agent World turns local Claude Code activity into a space station",
+      "summary": "The viewer maps local project folders to pods, sessions to desks and subagents to drones. It reads Claude Code activity and conversations from local logs.",
+      "detail": "The December 19 write-up describes a localhost viewer, not a live terminal controller like Ovis. The chat box provides a command to paste; direct in-world sending was described as future work. The repository was created December 11. Not installed or tested.",
+      "sources": [
+        {
+          "label": "Creator write-up on DEV",
+          "url": "https://dev.to/k2wispp/i-built-an-office-on-mars-for-my-claude-code-agents-2e8c"
+        },
+        {
+          "label": "Mars Agent World repository",
+          "url": "https://github.com/kishore2494/mars-agent-world"
+        }
+      ]
+    },
+    {
+      "id": "mas-thaw-continuous-clock-2026-12-18",
+      "date": "2026-12-18",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Thaw keeps the world running while agents think",
+      "summary": "A team of scientists maintains a remote outpost in a deterministic simulation. A person, language model, trained policy or script can fill the same seat, and the scenario can run with a paused or running clock.",
+      "detail": "In six-model experiments, survival sometimes hid a failure to repel hazards together. On a fast supply task, longer delays reduced survival even when assigned independently of decisions. The repo supports replay and branching from saved states. These are in-game findings, not a general reliability result.",
+      "sources": [
+        {
+          "label": "Thaw preprint (arXiv:2612.31169)",
+          "url": "https://arxiv.org/abs/2612.31169"
+        },
+        {
+          "label": "Thaw simulator and run records",
+          "url": "https://github.com/jeffreykentjr/thaw"
+        }
+      ]
+    },
+    {
+      "id": "mas-parallax-intervention-replay-2026-12-18",
+      "date": "2026-12-18",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Parallax replays workplace interventions across simulated worlds",
+      "summary": "LLM workers act and talk in a rules-based environment. Runs start from the same conditions; their outcome distributions can be compared, and conversation and action records help explain the differences.",
+      "detail": "In one exploratory AI-adoption case study across six configurations, a team reward drawn from the traces plus a human-designed time incentive yielded a 72% simulated return-to-AI rate after an incident, versus 30% with no incentive. Use it to explore intervention designs, not to forecast real workers.",
+      "sources": [
+        {
+          "label": "Parallax preprint (arXiv:2612.30254)",
+          "url": "https://arxiv.org/abs/2612.30254"
+        }
+      ]
+    },
+    {
+      "id": "mas-supply-chain-recovery-partial-information-2026-12-18",
+      "date": "2026-12-18",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Supply-chain recovery when each agent sees only part of the problem",
+      "summary": "Buyer, supplier and carrier agents tried to recover from disruptions in 192 simulated cases. Baseline LLM teams incurred higher operating costs than a rule-based benchmark.",
+      "detail": "Decision aids reduced costly recoveries but increased missed opportunities. Guardrails lowered costs versus aids alone, while the cheapest available recovery package remained difficult to identify. These are simulated cases, not evidence of performance in working supply chains.",
+      "sources": [
+        {
+          "label": "Supply-chain recovery preprint (arXiv:2612.30988v1)",
+          "url": "https://arxiv.org/abs/2612.30988v1"
+        }
+      ]
+    },
     {
       "id": "mas-pixel-agents-v1-7-0-2026-12-14",
       "date": "2026-12-14",
@@ -864,6 +966,42 @@
     }
   ],
   "repoPicks": [
+    {
+      "id": "my-virtual-office-2026-12-23",
+      "date": "2026-12-23",
+      "name": "eliautobot/my-virtual-office",
+      "summary": "Shared visual workspace over multiple agent providers, now with per-agent controls.",
+      "stars": 506,
+      "checked": "2026-12-23",
+      "why": "A concrete example of an agent workspace with controls that can affect connected agents.",
+      "url": "https://github.com/eliautobot/my-virtual-office",
+      "caveat": "AGPL-3.0. GitHub API star count observed December 23; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "ovis-world-2026-12-23",
+      "date": "2026-12-23",
+      "name": "ricardofelixb/ovis-world",
+      "summary": "Early 3D studio with live terminals and machine-as-floor navigation.",
+      "stars": 4,
+      "checked": "2026-12-23",
+      "why": "A spatial interface that is also an input surface.",
+      "url": "https://github.com/ricardofelixb/ovis-world",
+      "caveat": "MIT. GitHub API star count observed December 23; not a popularity ranking. Not installed or tested. The rendered repo snapshot displayed 3; the count here is from the API.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "thaw-2026-12-23",
+      "date": "2026-12-23",
+      "name": "jeffreykentjr/thaw",
+      "summary": "Cooperative simulator with human, scripted and model teammates, deterministic replays and a clock that can continue while agents decide.",
+      "stars": 0,
+      "checked": "2026-12-23",
+      "why": "A way to compare cooperation under different timing conditions without changing the scenario.",
+      "url": "https://github.com/jeffreykentjr/thaw",
+      "caveat": "MIT. GitHub API star count observed December 23; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
     {
       "id": "magelab-2026-11-18",
       "date": "2026-11-18",
