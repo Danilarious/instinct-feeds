@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "topics": [
   {
    "id": "blockchain",
@@ -3758,6 +3758,56 @@
     },
     {
      "label": "Kraken public ticker: ZEC, BTC, NIGHT and ADA (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-ada-upside-crossings-2026-12-24-0847",
+   "date": "2026-12-24",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "BTC and ADA cross above their +5% watch lines",
+   "summary": "At the December 24 check around 8:47am PST, CoinGecko showed BTC at $49,730 (+6.37%) and ADA at $0.133084 (+6.28%) over a rolling 24 hours. Both moved higher in spot terms as well: BTC gained 2.26% and ADA 1.71% from the 5:46am check. The rolling percentages are not returns between checks.",
+   "detail": "Kraken last traded BTC at $49,825.40 and ADA at $0.133234 at the check. CoinGecko showed ZEC at $774.19 (+10.68%) and ZEC/BTC at +4.04%, part of the earlier ZEC leg. NIGHT was $0.037187 (+2.33%); Kraken’s $0.03588 rolling traded low and the prior alert reference were unchanged. These changes are trailing 24-hour readings unless a comparison time is stated. The APIs show current values, not the archived check. Historical snapshot, not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "zcash-tachyon-deployment-redesign-2026-12-24-1447",
+   "date": "2026-12-24",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Protocol",
+   "status": "Roadmap update / deployment halted",
+   "title": "Zcash Foundation says planned Tachyon deployment is halted pending redesign",
+   "summary": "In its December 23 advisory, reviewed in the December 24 2:47pm PST check, the Foundation says Tachyon’s planned deployment has been halted pending a major redesign. It gives no revised testnet or mainnet date. An interim shielded transition is planned for NU9 and possibly NU10 instead; that is not a Tachyon launch.",
+   "detail": "The project roadmap describes a possible path from review to testnet and eventual mainnet activation, not a new date. The roadmap does not supersede the Foundation’s December 23 update. In the separate market snapshot at the same check, CoinGecko showed ZEC at $786.88 (+8.86%) and NIGHT/BTC down 4.46% over 24 hours. Kraken’s $0.03575 NIGHT rolling traded low was 0.36% below the $0.03588 alert reference, not a fresh threshold alert or a close. No price move is attributed to the roadmap news. Historical market context, not investment advice.",
+   "sources": [
+    {
+     "label": "Zcash Foundation: December 23 advisory and Tachyon status",
+     "url": "https://zfnd.org/frost-on-zcash-stop-new-deployments-and-move-funds-out-of-frost-multisigs/"
+    },
+    {
+     "label": "Tachyon project roadmap",
+     "url": "https://tachyon.z.cash/roadmap/"
+    },
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
