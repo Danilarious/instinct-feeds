@@ -3740,6 +3740,27 @@
      "url": "https://zfnd.org/the-sapling-pause-poll"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-spot-downside-2026-12-23-1746",
+   "date": "2026-12-23",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC gives back part of its rally as spot prices fall against USD and BTC",
+   "summary": "At about 5:46pm PST on December 23, CoinGecko showed ZEC at $704.70, down 5.45% against USD and 5.26% against BTC over a rolling 24 hours. Since the 2:46pm check, ZEC spot fell 2.49% against USD and 2.40% against BTC. The earlier turn negative in the rolling figures came as the comparison window shifted while spot had edged up. The later spot decline confirmed weakness, but it was not a 5% drop in three hours.",
+   "detail": "Kraken last traded ZEC at $705.35. Its ZEC/USD and BTC/USD quotes implied 0.0149843 BTC per ZEC, a cross-rate rather than a direct trade. Kraken’s $682.31 rolling ZEC/USD low was a traded low, not a candle close. In the same CoinGecko snapshot, NIGHT was $0.036249 (-4.33%), BTC $47,093 (-0.25%) and ADA $0.127232 (+0.36%), all over 24 hours. Kraken’s NIGHT rolling low was unchanged at $0.03588. The linked APIs show live data, not the archived readings. Historical snapshot, not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: ZEC, BTC, NIGHT and ADA (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
   }
  ],
  "timeline": [
