@@ -1,7 +1,98 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "editorial": "A checked collection, not a live trend chart. Dates on notes are publication dates when known; repository metrics are snapshots. Older essays are marked as archive. Inclusion is not endorsement.",
  "entries": [
+  {
+   "id": "artists-dom-dolla-taupin-ai-20261223",
+   "date": "2026-12-23",
+   "kind": "Artist perspectives / reported",
+   "lens": "Music & sound",
+   "title": "Dom Dolla and Bernie Taupin push back on AI music",
+   "summary": "DJ and producer Dom Dolla called the amount of AI music on Beatport \"incredibly depressing\". Lyricist Bernie Taupin told CNN's Anderson Cooper that AI cannot write a great song because it has no heart.",
+   "detail": "These are two artists' opinions, not a measure of what musicians think. Dolla said he was not blaming Beatport itself; his criticism was of people and labels using AI carelessly. He did not publish a count of AI tracks. DJ Mag notes his post drew mixed replies, including arguments that music tools have always changed the craft.",
+   "sources": [
+    {
+     "label": "DJ Mag on Dom Dolla",
+     "url": "https://djmag.com/news/its-incredibly-depressing-dom-dolla-speaks-out-rise-of-ai-music-beatport"
+    },
+    {
+     "label": "Billboard on the Taupin interview",
+     "url": "https://www.billboard.com/music/music-news/bernie-taupin-anderson-cooper-ai-has-no-heart-songwriting-1236411970/"
+    }
+   ]
+  },
+  {
+   "id": "deezer-ai-music-filter-live-20261221",
+   "date": "2026-12-21",
+   "kind": "Official release / live",
+   "lens": "Music & sound",
+   "title": "Deezer turns on its switch to hide AI-generated music",
+   "summary": "The filter announced earlier is now live. Listeners can use a toggle to exclude tracks that Deezer's detector marks as fully AI-generated.",
+   "detail": "Deezer says it receives nearly 90,000 fully AI-generated tracks a day and that its detector has a near-zero false positive rate. Both are company figures that were not independently checked here. The filter rests on automatic detection, so an independent musician who is wrongly tagged would be hidden from listeners who turn it on.",
+   "sources": [
+    {
+     "label": "Deezer announcement",
+     "url": "https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/"
+    }
+   ]
+  },
+  {
+   "id": "wise-music-suno-anthropic-20261218",
+   "date": "2026-12-18",
+   "kind": "Court filing / allegations",
+   "lens": "Rights & labor",
+   "title": "Wise Music publishers sue Suno and Anthropic over training",
+   "summary": "Six publishing companies filed two federal suits in California, alleging their songs were copied without a license to train AI systems that later produced copied or closely matching lyrics and music.",
+   "detail": "These are allegations, not findings. CourtNews reports combined statutory damages sought of up to $1.04 billion, a legal ceiling and not an estimate of any award. As of December 21 neither company had publicly answered and no judge had ruled.",
+   "sources": [
+    {
+     "label": "Suno docket on Justia",
+     "url": "https://dockets.justia.com/docket/california/candce/4:2026cv16450/487262"
+    },
+    {
+     "label": "CourtNews summary of both suits",
+     "url": "https://www.courtnews.org/entertainment-law/wise-music-suno-anthropic-ai-copyright-lawsuits"
+    }
+   ]
+  },
+  {
+   "id": "copyright-office-starry-night-remand-20261218",
+   "date": "2026-12-18",
+   "kind": "Court procedure / reporting",
+   "lens": "Rights & labor",
+   "title": "US Copyright Office wants a second look at an AI-assisted artwork it refused",
+   "summary": "In a December 18 court filing the Office said it plans to ask for the Suryast case back, to decide again on an image made from a photograph and restyled with an AI tool. The applicant opposes this and wants the judge to decide.",
+   "detail": "Nothing has been granted or registered. The Office has not conceded that its 2023 refusal was wrong. The reported schedule has the remand motion due January 8, 2027, with briefing through January 20. The refusal stands meanwhile. For artists, the open question is how much human input is enough.",
+   "sources": [
+    {
+     "label": "Sigma Law Group explainer",
+     "url": "https://sigmalawgroup.com/blog/2026-12-24-copyright-office-remand-ai-starry-night/"
+    },
+    {
+     "label": "Media Law News, citing Law360",
+     "url": "https://medialawnews.com/articles/2026/copyright-office-wants-to-revisit-ai-starry-night-rejection.html"
+    }
+   ]
+  },
+  {
+   "id": "suno-spin-20261217",
+   "date": "2026-12-17",
+   "kind": "Official release / vendor-described",
+   "lens": "Music & sound",
+   "title": "Suno Spin reshapes songs with sliders and swaps instead of prompts",
+   "summary": "In Suno's iOS and Android apps you can start from a preset or an existing song, then change vocals, genre, instruments, tempo or lyrics to steer the next one.",
+   "detail": "Every plan gets a monthly Spin allowance, separate from song credits. Music Business Worldwide reports that songs you do not save are gone when the Spin ends, though recent ones stay in History. Suno faces several copyright suits, including the Wise Music filing in this chapter; check rights and terms before releasing anything made with it. Not tested here.",
+   "sources": [
+    {
+     "label": "Suno announcement",
+     "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno"
+    },
+    {
+     "label": "Music Business Worldwide walkthrough report",
+     "url": "https://www.musicbusinessworldwide.com/suno-launches-spin-letting-users-reshape-ai-generated-songs-with-sliders-instead-of-prompts/"
+    }
+   ]
+  },
   {
    "id": "stable-audio-signature-models-20261217",
    "date": "2026-12-17",
@@ -98,6 +189,21 @@
     {
      "label": "OCTOPUS CINEMA: Colori user guide",
      "url": "https://www.octopuscinema.com/wiki/index.php/Colori_User_Guide"
+    }
+   ]
+  },
+  {
+   "id": "getty-stability-court-of-appeal-20261210",
+   "date": "2026-12-10",
+   "kind": "Court ruling / appeal",
+   "lens": "Rights & labor",
+   "title": "Getty loses its UK appeal over Stable Diffusion model downloads",
+   "summary": "England's Court of Appeal unanimously dismissed Getty's claim that downloadable Stability model weights were infringing copies under the UK's secondary infringement rules.",
+   "detail": "Added as a late catch from December 10. The ruling is narrow: it covers secondary infringement, turning on whether a download can be an \"article\" and whether the model contains copies. It does not decide whether training on copyrighted work is lawful. Getty had dropped its primary training claim at trial because it could not show the training happened in the UK.",
+   "sources": [
+    {
+     "label": "Bird & Bird case note",
+     "url": "https://www.twobirds.com/en/insights/2026/uk/getty-v-stability-ai-court-of-appeal-dismisses-secondary-copyright-infringement-appeal"
     }
    ]
   },
@@ -1025,6 +1131,18 @@
   }
  ],
  "repoPicks": [
+  {
+   "id": "creator-repo-ace-music-v1-flash-20261225",
+   "date": "2026-12-25",
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "summary": "An app and model that writes whole songs from a description and lyrics on your own computer, and plays them while they are still being made.",
+   "stars": 8084,
+   "checked": "2026-12-25",
+   "why": "Created December 11, with installers for Mac, Windows and Linux. It is a way to try song generation locally, without sending lyrics and ideas to a hosted service.",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "label": "Notable open-source / editorial pick, not a trend rank",
+   "caveat": "Code is Apache-2.0, but the model weights have their own ACE Music community license with a revenue threshold for commercial use (USD 500,000) and an attribution link requirement for products. The maintainer lists about 13 GB of disk and at least 8 GB of GPU memory. Quality and speed claims are the maintainer's. GitHub API star snapshot. Not run here."
+  },
   {
    "id": "creator-repo-diffusersjs-20261218",
    "date": "2026-12-18",
