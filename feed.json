@@ -3811,6 +3811,31 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-btc-rolling-upside-2026-12-24-1747",
+   "date": "2026-12-24",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC/BTC crosses above its +5% watch line",
+   "summary": "At the December 24 check around 5:47pm PST, CoinGecko showed ZEC at 0.01631051 BTC, up 9.02% over a rolling 24 hours versus 4.59% at 2:47pm. Between checks the spot ratio rose 1.50% and ZEC/USD rose 2.46%. ZEC gained against BTC in spot terms, and the rolling window made the change look larger. Separately, the Zcash Foundation announced a miner sentiment poll on the proposed Sapling withdrawal pause.",
+   "detail": "Kraken’s ZEC/USD and BTC/USD last trades ($806.24 and $49,436.30) imply about 0.01631 BTC per ZEC. CoinGecko showed ZEC $806.24 (+14.50%, the same USD rally), BTC $49,420 (+4.96%), ADA $0.13074 (+2.82%), and NIGHT $0.037125 (+2.47%); NIGHT/BTC was down 2.44%. Those percentages are rolling 24-hour reads. Kraken’s NIGHT rolling traded low held at $0.03575. The separate on-chain miner poll covers the proposal to pause Sapling withdrawals January 12, 2027. It runs from block 3,722,500 through 3,753,600, inclusive (estimated December 28 at 00:00 UTC to January 5 at 23:55 UTC). The poll measures sentiment; it does not activate a pause. No price move is attributed to the poll. The APIs show live readings, not the archived check. Historical snapshot, not investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Zcash Foundation: miner sentiment poll dates and proposal",
+     "url": "https://forum.zcashcommunity.com/t/miner-sentiment-poll-pausing-sapling-withdrawals/60513"
+    }
+   ]
   }
  ],
  "timeline": [
