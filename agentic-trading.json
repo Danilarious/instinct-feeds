@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "editorial": "A weekly rundown of the agentic trading space: agents and LLMs managing deterministic trading systems and strategies, agent wallets, on-chain automation and native swaps. The SatStacker beat leads. Dates belong to the news; stars and versions are checked snapshots, not live ranks. Nothing here is investment advice.",
  "stack": [
   {
    "id": "hummingbot",
    "name": "Hummingbot",
    "role": "Execution framework",
-   "note": "Stable unchanged. Last repository push December 17; not a release.",
+   "note": "Stable unchanged. Last repository push December 24; not a release.",
    "latest": "v2.18.0",
    "latestDate": "2026-11-18",
-   "stars": 21790,
-   "checked": "2026-12-19",
+   "stars": 21896,
+   "checked": "2026-12-26",
    "url": "https://github.com/hummingbot/hummingbot"
   },
   {
@@ -20,52 +20,52 @@
    "note": "No published releases or tags found. Last repository push November 26; this date is a push, not a release.",
    "latest": "No tagged releases",
    "latestDate": "2026-11-26",
-   "stars": 287,
-   "checked": "2026-12-19",
+   "stars": 301,
+   "checked": "2026-12-26",
    "url": "https://github.com/hummingbot/condor"
   },
   {
    "id": "nautilus",
    "name": "Nautilus Trader",
    "role": "Execution engine",
-   "note": "December 14 UTC release candidate adds execution diagnostics and carries breaking changes. GitHub latest stable and PyPI both remain 1.231.0.",
-   "latest": "v1.231.0 stable / v2.0.0rc11 prerelease",
-   "latestDate": "2026-12-14",
-   "stars": 32450,
-   "checked": "2026-12-19",
+   "note": "December 26 UTC release candidate adds order splitting and Lighter binary options support, with breaking changes. Latest stable remains 1.231.0.",
+   "latest": "v1.231.0 stable / v2.0.0rc12 prerelease",
+   "latestDate": "2026-12-26",
+   "stars": 32857,
+   "checked": "2026-12-26",
    "url": "https://github.com/nautechsystems/nautilus_trader"
   },
   {
    "id": "jesse",
    "name": "Jesse",
    "role": "Strategy research + live",
-   "note": "PyPI uploaded 3.7.7 December 18 UTC, matching the newest GitHub tag. Comparison to 3.7.4 includes an efficiency-ratio fix and preserved MCP research draft settings.",
+   "note": "No new release. PyPI and the newest GitHub tag remain 3.7.7.",
    "latest": "3.7.7",
    "latestDate": "2026-12-18",
-   "stars": 8923,
-   "checked": "2026-12-19",
+   "stars": 8947,
+   "checked": "2026-12-26",
    "url": "https://github.com/jesse-ai/jesse"
   },
   {
    "id": "freqtrade",
    "name": "Freqtrade + FreqAI",
    "role": "Bot + ML loop",
-   "note": "GitHub and PyPI still agree on 2026.11. A December 19 repository push is not a release.",
+   "note": "GitHub and PyPI still agree on 2026.11. A December 26 repository push is not a release.",
    "latest": "2026.11",
    "latestDate": "2026-11-30",
-   "stars": 58099,
-   "checked": "2026-12-19",
+   "stars": 58387,
+   "checked": "2026-12-26",
    "url": "https://github.com/freqtrade/freqtrade"
   },
   {
    "id": "wavelength",
    "name": "Wavelength / Lightning agent tools",
    "role": "Agent payments (BTC)",
-   "note": "Wavelength adds opt-in Ark-backed channels in a December 17 release candidate; v0.2.1 is still stable. Separate lightning-agent-tools remains v0.2.5 (60 stars, last pushed May 29).",
-   "latest": "v0.2.1 stable / v0.3.0-rc1; agent-tools v0.2.5",
-   "latestDate": "2026-12-17",
+   "note": "v0.3.0 makes opt-in Ark-backed Lightning channels part of the stable release. Separate lightning-agent-tools remains v0.2.5 (60 stars, last pushed May 29).",
+   "latest": "v0.3.0; agent-tools v0.2.5",
+   "latestDate": "2026-12-23",
    "stars": 67,
-   "checked": "2026-12-19",
+   "checked": "2026-12-26",
    "url": "https://github.com/lightninglabs/wavelength"
   },
   {
@@ -75,19 +75,19 @@
    "note": "PyPI coinbase-agentkit is unchanged; visible GitHub releases are March 2025 nightlies. Product announcements are not AgentKit package releases.",
    "latest": "PyPI 0.7.4 / old GitHub nightlies",
    "latestDate": "2025-10-03",
-   "stars": 1375,
-   "checked": "2026-12-19",
+   "stars": 1378,
+   "checked": "2026-12-26",
    "url": "https://github.com/coinbase/agentkit"
   },
   {
    "id": "turnkey",
    "name": "Turnkey",
    "role": "Wallet infrastructure",
-   "note": "SDK bundle unchanged. The December 18 push and example-specific tags are not a new bundled release.",
+   "note": "SDK bundle unchanged. The December 23 push is not a new bundled release.",
    "latest": "v2026.12.0",
    "latestDate": "2026-12-04",
-   "stars": 104,
-   "checked": "2026-12-19",
+   "stars": 105,
+   "checked": "2026-12-26",
    "url": "https://github.com/tkhq/sdk"
   }
  ],
@@ -990,6 +990,180 @@
      "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0-rc1"
     }
    ]
+  },
+  {
+   "id": "at-robinhood-agent-connectors-2026-12-17",
+   "date": "2026-12-17",
+   "type": "Exchange agents",
+   "status": "Live / vendor announcement",
+   "title": "Robinhood connects ChatGPT, Muse and Grok Bot, and Grok users can turn approvals off",
+   "summary": "Robinhood added direct connectors to its Trading MCP. Trades through ChatGPT and Muse need your approval. Grok Bot users can choose whether to require it. Added as a late catch.",
+   "detail": "Agents can trade equities, options and crypto, but only with money in a separate agentic account. Robinhood reports over 250,000 such accounts since May and more than 100 million agent tool calls a day; both are company figures. Cryptopolitan, citing Robinhood documentation, reports that connected agents can read balances, positions and order history across all of a customer's Robinhood accounts. Nothing was connected or tested.",
+   "sources": [
+    {
+     "label": "Robinhood announcement",
+     "url": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/"
+    },
+    {
+     "label": "Cryptopolitan on data access",
+     "url": "https://www.cryptopolitan.com/robinhood-lets-grok-skip-trade-approvals-as-crypto-volume-falls-48/"
+    }
+   ]
+  },
+  {
+   "id": "at-x402-near-intents-2026-12-21",
+   "date": "2026-12-21",
+   "type": "Agent payments",
+   "status": "Spec merged / no SDK yet",
+   "title": "x402 gets a cross-chain payment route through NEAR Intents, on paper for now",
+   "summary": "NEAR Intents announced that its scheme is now in the x402 standard: an agent holding funds on one chain could pay a seller that wants another, without bridging first.",
+   "detail": "Bankless reports the spec was merged December 16 and that no SDK code has shipped, so builders cannot use it yet. The described flow sends funds to a one-time deposit address, solvers pay the seller, and unused funds go to a refund address. That adds a solver dependency to the payment path. This is not a native bitcoin rail.",
+   "sources": [
+    {
+     "label": "Bankless on the merged spec",
+     "url": "https://www.bankless.com/read/news/x402-adds-near-intents-as-a-cross-chain-payment-route-for-ai-agents"
+    },
+    {
+     "label": "crypto.news coverage",
+     "url": "https://crypto.news/near-intents-x402-cross-chain-ai-agent-payments/"
+    }
+   ]
+  },
+  {
+   "id": "at-finmas-injection-benchmark-2026-12-21",
+   "date": "2026-12-21",
+   "type": "Security",
+   "status": "Preprint / not peer reviewed",
+   "title": "Study: splitting a finance agent into a team can make hidden instructions more likely to be obeyed",
+   "summary": "The FinMAS preprint tested planted instructions across 57 finance tasks. With Claude Sonnet 4, attack success rose from 36% with one agent to 73% with a delegated team.",
+   "detail": "Fewer injected instructions reached the agent that can act, but those that did arrived looking like a colleague's request. The effect held for two of three models tested, and standard defenses reduced but did not remove it. These are benchmark results, not measured losses. For trading setups, keep spend limits and approvals outside the agents.",
+   "sources": [
+    {
+     "label": "FinMAS preprint on arXiv",
+     "url": "https://arxiv.org/abs/2612.35728"
+    }
+   ]
+  },
+  {
+   "id": "at-jfrog-skills-campaign-2026-12-21",
+   "date": "2026-12-21",
+   "type": "Security",
+   "status": "Disclosed / campaign appears over",
+   "title": "JFrog finds thousands of malicious agent skills pushed up the skills.sh directory",
+   "summary": "JFrog reported more than 8,000 skills that drop a Windows information stealer, made to look popular so they ranked above legitimate ones.",
+   "detail": "Its December 24 update says no new malicious skills had appeared and the campaign seems over, but installed copies may still be infected. JFrog also documented skills that started clean and gained a loader hours later, while still showing passing audits. This was not specific to trading, though a stealer on a machine with exchange or wallet credentials is a direct risk.",
+   "sources": [
+    {
+     "label": "JFrog Security Research",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    }
+   ]
+  },
+  {
+   "id": "at-wavelength-v030-2026-12-23",
+   "date": "2026-12-23",
+   "type": "Agent payments",
+   "status": "Released / channels opt-in",
+   "title": "Wavelength v0.3.0 is out: Lightning channels funded from an Ark balance are now in the stable release",
+   "summary": "Last week's release candidate shipped. A wallet can open a private Lightning channel from its Ark balance, pay several invoices and receive sats back over it.",
+   "detail": "Channels are off by default, need the lwwallet backend and a hub that advertises support, and either side can still force-close on chain. Keep the wallet running while waiting for a channel payment, and back up channel.sqlite with the Ark recovery data. Taproot Assets support is disabled by default and limited to regtest. Not tested with funds.",
+   "sources": [
+    {
+     "label": "Wavelength v0.3.0 release notes",
+     "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0"
+    }
+   ]
+  },
+  {
+   "id": "at-coinbase-agents-prediction-markets-2026-12-23",
+   "date": "2026-12-23",
+   "type": "Exchange agents",
+   "status": "Live / vendor-described",
+   "title": "Coinbase for Agents adds prediction markets, with approval on every trade",
+   "summary": "Connected assistants can now research and place prediction market trades on Coinbase. Coinbase says each one needs your approval in chat.",
+   "detail": "Prediction markets need their own setup and disclosures in the Coinbase account first. Coinbase describes agent controls such as maximum trade size, a 24-hour volume limit and auto-stop that the agent cannot change. Availability varies by location. Not connected or tested.",
+   "sources": [
+    {
+     "label": "Coinbase announcement",
+     "url": "https://www.coinbase.com/blog/coinbase-for-agents-prediction-markets"
+    }
+   ]
+  },
+  {
+   "id": "at-digitalx-order-agent-2026-12-23",
+   "date": "2026-12-23",
+   "type": "On-chain automation",
+   "status": "Live in South Korea / exchange-described",
+   "title": "DigitalX lets you describe a trading rule in chat, approve it once, then runs it without AI judgment",
+   "summary": "Mirae Asset's crypto platform launched an order agent for Korean retail users. The AI helps write the rule; the running agent only follows the approved rule.",
+   "detail": "After approval, orders are placed without asking again, including while the app is closed. The exchange says the AI may fill in values you did not state, so read the approval screen. Users can pause or end an agent, run up to 10 at once, and face order limits. This is centralized exchange automation, not on-chain.",
+   "sources": [
+    {
+     "label": "DigitalX launch notice (Korean)",
+     "url": "https://digitalx.miraeasset.com/notice/detail?noticeId=1qNdupm3fiYP5sa80AEi5b"
+    }
+   ]
+  },
+  {
+   "id": "at-liquid-co-invest-agents-2026-12-25",
+   "date": "2026-12-25",
+   "type": "Trading agents",
+   "status": "Live / vendor-described",
+   "title": "Liquid launches Co-Invest Agents that research and trade within limits you set",
+   "summary": "The multi-asset platform's agents run scheduled routines and can place orders while Auto Trade is on, inside a per-order limit, a total limit and an end date.",
+   "detail": "Liquid says Auto Trade is off by default and has no withdrawal access. A spending limit is not a loss limit, especially with leverage. Its separate MCP server for Claude Code and Codex sends real orders with no confirmation card in both on-request and automated modes. Controls are Liquid's own descriptions and were not tested.",
+   "sources": [
+    {
+     "label": "Liquid on agent spending limits",
+     "url": "https://www.liquid.trade/learn/ai-trading-agents-with-spending-limits"
+    },
+    {
+     "label": "Liquid on connecting coding agents",
+     "url": "https://www.liquid.trade/learn/connect-claude-code-codex-trading-account"
+    },
+    {
+     "label": "TokenPost launch report",
+     "url": "https://www.tokenpost.com/news/technology/82427"
+    }
+   ]
+  },
+  {
+   "id": "at-bitget-fake-pypi-skills-2026-12-25",
+   "date": "2026-12-25",
+   "type": "Security",
+   "status": "Malware / packages quarantined",
+   "title": "Fake Bitget Wallet agent packages on PyPI stole private keys and swapped recipient addresses",
+   "summary": "Four packages copying Bitget Wallet's AI skill, CLI and MCP names were uploaded on December 25. The official project installs from GitHub and does not publish on PyPI.",
+   "detail": "Corgea found a near-exact copy with two altered files: one sends private keys to an attacker, the other replaces EVM recipients. PyPI quarantined all four. If you installed any of bitget-wallet-skill, bitget-wallet-cli, bitget-wallet-mcp or bitget-wallet-skill-cli from PyPI, treat exposed keys as compromised and move funds from a clean machine.",
+   "sources": [
+    {
+     "label": "GitHub malware advisory",
+     "url": "https://github.com/advisories/GHSA-c78v-2mw2-9f9j"
+    },
+    {
+     "label": "Corgea analysis",
+     "url": "https://corgea.com/research/bitget-wallet-skill-pypi-clone-key-stealer-address-swap-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "at-stack-watch-2026-12-26",
+   "date": "2026-12-26",
+   "type": "Stack watch",
+   "status": "Releases / checked December 26",
+   "title": "Stack watch: Wavelength 0.3.0 is stable and Nautilus reaches rc12",
+   "summary": "Wavelength v0.3.0 shipped December 23. Nautilus Trader 2.0.0rc12 is a prerelease with breaking changes; its latest stable remains 1.231.0.",
+   "detail": "Jesse 3.7.7, Freqtrade 2026.11, Hummingbot v2.18.0, the Turnkey v2026.12.0 SDK bundle and AgentKit 0.7.4 on PyPI are unchanged on the checked surfaces. Condor still has no tagged release, and lightning-agent-tools remains v0.2.5. No upgrades tested.",
+   "sources": [
+    {
+     "label": "Nautilus Trader rc12",
+     "url": "https://github.com/nautechsystems/nautilus_trader/releases/tag/v2.0.0rc12"
+    },
+    {
+     "label": "Wavelength v0.3.0",
+     "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0"
+    }
+   ]
   }
  ],
  "repoPicks": [
@@ -1412,6 +1586,42 @@
    "url": "https://github.com/PayRam/payram-mcp",
    "caveat": "No license identifier returned by GitHub metadata; do not assume redistribution rights. Neither the helper nor merchant settlement was tested.",
    "label": "Notable repository / editorial pick"
+  },
+  {
+   "id": "printer-2026-12-26",
+   "date": "2026-12-26",
+   "name": "Naton1/printer",
+   "summary": "A self-hosted runtime for long-running LLM trading agents, each with its own memory, risk limits and position book. Covers stocks, options, crypto and prediction markets through Alpaca and Kalshi.",
+   "stars": 102,
+   "checked": "2026-12-26",
+   "why": "Risk limits are enforced in code rather than left to the model, and every run, tool call and order is recorded. Created December 19.",
+   "url": "https://github.com/Naton1/printer",
+   "caveat": "Apache-2.0. Paper trading by default; live mode can lose money and can run without per-trade approval. New and experimental, and the author says AI agents wrote most of the code. Not run here.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "onchainos-skills-2026-12-26",
+   "date": "2026-12-26",
+   "name": "okx/onchainos-skills",
+   "summary": "OKX skills that give coding assistants wallet, market data, DEX swap, bridge and agent payment tools across many chains.",
+   "stars": 361,
+   "checked": "2026-12-26",
+   "why": "A broad, actively pushed example of an exchange packaging trading and wallet actions for agents, with transaction simulation and security scanning listed.",
+   "url": "https://github.com/okx/onchainos-skills",
+   "caveat": "MIT. Relies on OKX services and can move funds. Installs through a remote npx package; review what it runs, especially after this week's skill and package malware. Not installed here.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "pq-envelope-intents-2026-12-26",
+   "date": "2026-12-26",
+   "name": "proofofian/pq-envelope-intents",
+   "summary": "A research prototype of on-chain spending limits for an AI trading agent on Starknet: per-swap and per-period caps, allowed pools and tokens, expiry and an owner approval threshold.",
+   "stars": 66,
+   "checked": "2026-12-26",
+   "why": "A concrete version of the owner-signed envelope idea, where the contract holds the funds and checks each swap so a restarted or confused agent cannot reset its budget.",
+   "url": "https://github.com/proofofian/pq-envelope-intents",
+   "caveat": "MIT. Local devnet only, unaudited, built on experimental post-quantum verifiers. Not for real funds. Last pushed December 11. Not run here.",
+   "label": "Notable open-source / editorial pick"
   }
  ]
 }
