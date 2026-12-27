@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "topics": [
   {
    "id": "blockchain",
@@ -3834,6 +3834,27 @@
     {
      "label": "Zcash Foundation: miner sentiment poll dates and proposal",
      "url": "https://forum.zcashcommunity.com/t/miner-sentiment-poll-pausing-sapling-withdrawals/60513"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-btc-upside-crossing-2026-12-27-1150",
+   "date": "2026-12-27",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT/BTC crosses above its +5% watch line",
+   "summary": "At the December 27 check around 11:50am PST, CoinGecko showed NIGHT/BTC at 0.000000809, up 5.13% over a rolling 24 hours. NIGHT was $0.04062, up 6.81% over 24 hours and about 3% from the 8:15am digest, while BTC rose about 0.4% over the same stretch. This is the BTC-pair trigger only, well short of the +15% NIGHT/USD line.",
+   "detail": "Kraken's last NIGHT/USD trade was $0.04065, with a rolling session high of $0.04087. CoinGecko showed ZEC/BTC at +0.93% over 24 hours. The drop reference of $0.03588 is unchanged. No clear news catalyst was found. The APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
   }
