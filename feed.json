@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "topics": [
   {
    "id": "blockchain",
@@ -3847,6 +3847,27 @@
    "title": "NIGHT/BTC crosses above its +5% watch line",
    "summary": "At the December 27 check around 11:50am PST, CoinGecko showed NIGHT/BTC at 0.000000809, up 5.13% over a rolling 24 hours. NIGHT was $0.04062, up 6.81% over 24 hours and about 3% from the 8:15am digest, while BTC rose about 0.4% over the same stretch. This is the BTC-pair trigger only, well short of the +15% NIGHT/USD line.",
    "detail": "Kraken's last NIGHT/USD trade was $0.04065, with a rolling session high of $0.04087. CoinGecko showed ZEC/BTC at +0.93% over 24 hours. The drop reference of $0.03588 is unchanged. No clear news catalyst was found. The APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-zec-usd-downside-crossing-2026-12-27-2350",
+   "date": "2026-12-27",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC crosses below its -5% watch line",
+   "summary": "At the December 27 check around 11:50pm PST, ZEC was $768.20, down 5.26% over a rolling 24 hours. It had fallen about 2.4% since 8:50pm while BTC fell about 1%. ZEC/BTC was 0.016073, down 1.8%, so most of the move tracked the broader market.",
+   "detail": "Kraken's ZEC/USD reading was $767.05, with a rolling 24-hour traded low of $765.71, not a candle close. At the same check BTC was $47,807 (-3.5%), ADA $0.1220 (-4.3%) and NIGHT $0.0386 (-1.5%), still well above the $0.03588 drop reference. No Zcash-specific news catalyst was found. The APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
    "sources": [
     {
      "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
