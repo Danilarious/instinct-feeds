@@ -3899,6 +3899,31 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-usd-upside-crossing-2026-12-28-2051",
+   "date": "2026-12-28",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC crosses back above its +5% watch line",
+   "summary": "At the December 28 check around 8:51pm PST, ZEC was $827.82, up 5.12% over a rolling 24 hours, a rebound from $768.20 at the previous night's drop alert. ZEC/BTC was 0.016838, up 3.2%. No confirmed catalyst was found.",
+   "detail": "Kraken showed ZEC/USD at $827.83 with a rolling 24-hour high of $831.07. At the same check BTC was $49,192 (+1.8%) and NIGHT $0.04100 (+6.0%, high $0.04222). NIGHT/BTC was up 4.1%, back under the 5% line after the 5:51pm crossing. The drop reference of $0.03588 is unchanged. Separately, a pull request with a draft NU9 deployment ZIP was opened in the Zcash ZIPs repository the same evening. It was unmerged at the time of writing, with activation heights still to be determined, and no price move is attributed to it. The APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Zcash ZIPs pull request 1629: draft NU9 deployment ZIP",
+     "url": "https://github.com/zcash/zips/pull/1629"
+    }
+   ]
   }
  ],
  "timeline": [
