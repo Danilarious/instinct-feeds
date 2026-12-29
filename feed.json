@@ -3961,6 +3961,35 @@
      "url": "https://catalogue.gallery/dispatch/2026-12-22/"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-usd-upside-move-2026-12-29-0821",
+   "date": "2026-12-29",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price move / historical snapshot",
+   "title": "ZEC climbs 9.7% in a day, 10.6% against BTC",
+   "summary": "At the December 29 check around 8:21am PST, ZEC was $861.98, up 9.7% over a rolling 24 hours, after trading at $819 at 5:52am. ZEC/BTC was 0.017959, up 10.6%, strongly outperforming BTC at $48,061 (-0.5%).",
+   "detail": "Kraken showed ZEC/USD at $871.34, about 1% above the CoinGecko aggregate, with a reported high of $891. That is a traded high, not a close. The drop reference of $0.03588 is unchanged. Two Zcash items are context only, and no price move is attributed to either. The Zakura team announced Hinoki, a post-quantum proof system for Ironwood that it is targeting for NU9 in January; it is announced, not live. Separately, the Zcash Community Grants committee's December 23 vote to remove 50,000 ZEC from circulation was posted on December 28. It has not happened: it still needs ZIP 1018 to take effect and a resolution of the Financial Privacy Foundation board. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Hinoki announcement coverage (CoinDesk, December 29)",
+     "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
+    },
+    {
+     "label": "Proposed 50,000 ZEC donation and its conditions (Zcash forum)",
+     "url": "https://forum.zcashcommunity.com/t/proposed-nsm-donation-in-accordance-with-zip-1018/60583"
+    }
+   ]
   }
  ],
  "timeline": [
