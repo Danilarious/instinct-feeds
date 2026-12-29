@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "topics": [
   {
    "id": "blockchain",
@@ -3922,6 +3922,43 @@
     {
      "label": "Zcash ZIPs pull request 1629: draft NU9 deployment ZIP",
      "url": "https://github.com/zcash/zips/pull/1629"
+    }
+   ]
+  },
+  {
+   "id": "ordinals-field-guide-2026-12-29",
+   "date": "2026-12-29",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Weekly field guide",
+   "status": "Published edition / source-linked research",
+   "title": "Ordinals field guide: reported Bitcoin NFT sales near $2M; live, playable inscriptions",
+   "summary": "The December 29 edition covers press-reported Bitcoin NFT sales of about $2 million, the project-described Vanitas still lifes, a playable tour drawn from The Manings and Lemonhaze's sealed Self-Portrait.",
+   "detail": "Crypto.news, citing CryptoSlam for the seven days through December 26, reports $2.03 million in Bitcoin NFT sales, down 49.20%; one $286,111 BRC-20 token trade is included and is not an art sale. TokenPost's later December 29 snapshot reports $2.04 million, down 10.94%, on a different rolling window. Vanitas' live behavior comes from its own inscription text and was not tested; sales of its 222 pieces were not verified. Self-Portrait was inscribed in February and revisited by CATALOGUE on December 22.",
+   "sources": [
+    {
+     "label": "December 29 field guide and archive",
+     "url": "https://danilarious-ordinals-field-guide.netlify.app/"
+    },
+    {
+     "label": "December 26 market report (crypto.news)",
+     "url": "https://crypto.news/weekly-nft-sales-december-26-polygon-cryptopunks/"
+    },
+    {
+     "label": "December 29 market report (TokenPost)",
+     "url": "https://www.tokenpost.com/news/investing/83532"
+    },
+    {
+     "label": "Vanitas parent inscription",
+     "url": "https://ordinals.com/inscription/7102793c024c90e11931bce7c59400d7b783a1fa70205d73d2c84939e78440d2i0"
+    },
+    {
+     "label": "The Manings: World Tour inscription",
+     "url": "https://ordinals.unisat.io/inscription/133787da079cee2c520fbb722932c918c06581fdae0eb7b3174ef328068c991bi0"
+    },
+    {
+     "label": "Self-Portrait coverage (CATALOGUE)",
+     "url": "https://catalogue.gallery/dispatch/2026-12-22/"
     }
    ]
   }
