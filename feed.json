@@ -3990,6 +3990,31 @@
      "url": "https://forum.zcashcommunity.com/t/proposed-nsm-donation-in-accordance-with-zip-1018/60583"
     }
    ]
+  },
+  {
+   "id": "zec-sapling-pause-zip-281-2026-12-29",
+   "date": "2026-12-29",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Governance",
+   "status": "Draft proposal / not adopted or active",
+   "title": "Draft ZIP 281 names block 3,775,000 for a Sapling pause",
+   "summary": "A pull request opened December 29 adds draft ZIP 281, which would freeze the Sapling pool from mainnet block 3,775,000, estimated around the evening of Monday, January 11 Pacific at the current block rate. It is open and unmerged: a proposal only, not adopted and not active. If you hold ZEC in Sapling (zs- addresses), the proposal's authors advise moving it to Ironwood or a post-quantum transparent address beforehand.",
+   "detail": "If adopted, nothing could move into, out of or within the Sapling pool from that block until a later network upgrade adds a recovery path. Holders without ZEC in Sapling have nothing to do, and Orchard and Ironwood are not affected. Moving funds out reveals the amount that leaves the pool. Some older or non-standard keys may not be covered by the planned recovery, including some exported from zcashd, so check the forum proposal if that could apply. Nobody needs your seed phrase or keys to help. In the Zcash Foundation's miner poll, every ballot cast so far supports the pause, but only 336 of 7,967 counted blocks (4.2%) carried one as of 11:15pm PST December 29. The poll is still open and measures sentiment; it does not activate anything. The January 11 time is an estimate from the block height, assuming 25-second blocks.",
+   "sources": [
+    {
+     "label": "Zcash ZIPs pull request 1634: draft ZIP 281",
+     "url": "https://github.com/zcash/zips/pull/1634"
+    },
+    {
+     "label": "Zcash forum: proposal to disable Sapling withdrawals",
+     "url": "https://forum.zcashcommunity.com/t/proposal-to-disable-sapling-withdrawals-on-jan-12th-until-quantum-recovery-goes-live/60414"
+    },
+    {
+     "label": "Zcash Foundation miner poll (live tally)",
+     "url": "https://miner-poll.zfnd.org/"
+    }
+   ]
   }
  ],
  "timeline": [
