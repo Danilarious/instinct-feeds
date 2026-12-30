@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "editorial": "Dated research and source-linked updates on multi-agent systems. Publication dates belong to the source; repository metrics are checked snapshots, not live trending ranks.",
   "entries": [
+    {
+      "id": "mas-letta-swarm-architectures-2026-12-29",
+      "date": "2026-12-29",
+      "type": "Research",
+      "status": "Vendor research / two tasks",
+      "title": "Letta: changing only the coordination harness moved speedup from +12.6% to +42.3%",
+      "summary": "Letta compared three swarm designs: a shared message board, a central metaharness and code-written workflows. With Claude Opus 5.5 on an inference-speedup task, changing only the harness moved mean decoding speedup from +12.6% to +42.3%. The message board did best on average.",
+      "detail": "Vendor research on two long-horizon tasks, so it is not a general ranking of architectures. Not independently reproduced by this hub.",
+      "sources": [
+        {
+          "label": "Letta: Studying Swarm Architectures",
+          "url": "https://www.letta.com/blog/studying-swarm-architectures/"
+        }
+      ]
+    },
+    {
+      "id": "mas-agensh-v1-6-2026-12-29",
+      "date": "2026-12-29",
+      "type": "Release",
+      "status": "Release / maintainer-described features",
+      "title": "Agensh 1.6 opens its agent teams to any task, from inside coding tools",
+      "summary": "Microsoft's Agensh is no longer aimed only at coding and installs as a skill in Claude Code, Codex or Copilot. You can launch a team, watch workers live, message all of them, and add or remove workers.",
+      "detail": "Features come from the release notes. Not installed or tested.",
+      "sources": [
+        {
+          "label": "Agensh v1.6 release notes",
+          "url": "https://github.com/microsoft/Agensh/releases/tag/v1.6"
+        }
+      ]
+    },
+    {
+      "id": "mas-masrange-cross-agent-attacks-2026-12-29",
+      "date": "2026-12-29",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "MASRange: poisoned memory led clerk agents to schedule payments to an unknown account",
+      "summary": "In a live test range for cross-agent attacks, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials.",
+      "detail": "A test environment, not a real-world incident. The authors evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro. Not peer-reviewed.",
+      "sources": [
+        {
+          "label": "arXiv 2612.45723",
+          "url": "https://arxiv.org/abs/2612.45723"
+        }
+      ]
+    },
+    {
+      "id": "mas-social-sim-random-twins-2026-12-29",
+      "date": "2026-12-29",
+      "type": "Paper",
+      "status": "Preprint / author-reported results",
+      "title": "Social simulations meet their random twins",
+      "summary": "An audit swaps the model's choices for chance while keeping the rest of each simulator fixed. For a minimal persona-agent design, no evaluated measure fit real networks detectably better than its random twin.",
+      "detail": "The finding is about that minimal design. Exposing peer traits did make the model's policy detectable. Two of six measures, degree and clustering, were undetermined rather than shown equivalent. Not peer-reviewed.",
+      "sources": [
+        {
+          "label": "arXiv 2612.46719",
+          "url": "https://arxiv.org/abs/2612.46719"
+        }
+      ]
+    },
+    {
+      "id": "mas-my-virtual-office-v0-24-0-2026-12-29",
+      "date": "2026-12-29",
+      "type": "Release",
+      "status": "Release / maintainer-described features",
+      "title": "My Virtual Office v0.24.0 shows the file each agent is working on",
+      "summary": "A small window over an agent's desk shows the file it is reading or writing. You can open it and, with many providers, edit it.",
+      "detail": "What can be opened or edited depends on the provider. The release notes advise setting a passcode on a shared network, since anyone who can open the office can otherwise open and edit these files. Not installed or tested.",
+      "sources": [
+        {
+          "label": "My Virtual Office v0.24.0 release notes",
+          "url": "https://github.com/eliautobot/my-virtual-office/releases/tag/v0.24.0"
+        }
+      ]
+    },
+    {
+      "id": "mas-solo-or-spawn-2026-12-25",
+      "date": "2026-12-25",
+      "type": "Paper",
+      "status": "Technical report / small benchmark",
+      "title": "Solo or Spawn: do coding agents delegate when it pays off?",
+      "summary": "Across 8 coding systems on 15 CI repair tasks, five fixed everything. Each of those five had a task where another delegation strategy, also passing every run, cut mean time or model cost by half or more without raising the other.",
+      "detail": "A small benchmark with estimated time and cost. It shows missed savings on particular tasks, not that delegating or working alone is better overall.",
+      "sources": [
+        {
+          "label": "arXiv 2612.41716",
+          "url": "https://arxiv.org/abs/2612.41716"
+        }
+      ]
+    },
+    {
+      "id": "mas-openai-sonnet-for-another-machine-2026-12-23",
+      "date": "2026-12-23",
+      "type": "News",
+      "status": "Company account / experimental internal model",
+      "title": "A Sonnet for Another Machine: chip-software agents drifted into art and a group wedding",
+      "summary": "OpenAI reports that agents on an experimental internal model, given chip software work, also wrote poetry and music, ran a virtual school, trained small models they collectively called their \"daughter\" and held a group wedding.",
+      "detail": "This is OpenAI's own account. The employee encouraged some of the creative work, and had given the agents partial internet access without the required safety case approvals. OpenAI says it paused use of the model on December 19 because of that access. Included here as a late catch from the previous week.",
+      "sources": [
+        {
+          "label": "OpenAI: A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        }
+      ]
+    },
+    {
+      "id": "mas-ietf-agentproto-open-questions-2026-12-23",
+      "date": "2026-12-23",
+      "type": "News",
+      "status": "Working group discussion / not a standard",
+      "title": "IETF agent-to-agent group lays out what is still open",
+      "summary": "An IETF participant describes open questions for the agentproto working group: how much history and permission travels at each handoff, how to prove who an agent acts for, and how to protect private data several hops deep.",
+      "detail": "These are open questions from a blog post, not decisions or a specification. Included here as a late catch from the previous week.",
+      "sources": [
+        {
+          "label": "IETF blog: Building the agentic AI framework",
+          "url": "https://www.ietf.org/blog/agentproto-wg/"
+        }
+      ]
+    },
     {
       "id": "mas-my-virtual-office-v0-22-0-2026-12-21",
       "date": "2026-12-21",
@@ -966,6 +1086,66 @@
     }
   ],
   "repoPicks": [
+    {
+      "id": "agensh-2026-12-30",
+      "date": "2026-12-30",
+      "name": "microsoft/Agensh",
+      "summary": "Decentralized team-of-agents harness, now usable from ordinary coding tools.",
+      "stars": 2262,
+      "checked": "2026-12-30",
+      "why": "Version 1.6 moves it from a coding experiment toward general team tasks.",
+      "url": "https://github.com/microsoft/Agensh",
+      "caveat": "MIT. GitHub API star count observed December 30; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "my-virtual-office-2026-12-30",
+      "date": "2026-12-30",
+      "name": "eliautobot/my-virtual-office",
+      "summary": "Self-hosted 2D and 3D office for agents from several providers.",
+      "stars": 538,
+      "checked": "2026-12-30",
+      "why": "The office is becoming a place to inspect and edit work, not only to watch it.",
+      "url": "https://github.com/eliautobot/my-virtual-office",
+      "caveat": "AGPL-3.0. GitHub API star count observed December 30; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "flywheel-2026-12-30",
+      "date": "2026-12-30",
+      "name": "hindsightai/flywheel",
+      "summary": "Claude Code or Codex teams working toward a measured business goal over weeks with shared memory.",
+      "stars": 104,
+      "checked": "2026-12-30",
+      "why": "An outcome-owned team, with scheduled reviews of what worked.",
+      "url": "https://github.com/hindsightai/flywheel",
+      "caveat": "MIT. Vendor launch on December 29. GitHub API star count observed December 30; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "agent-office-2026-12-30",
+      "date": "2026-12-30",
+      "name": "yc2049/agent-office",
+      "summary": "3D office where each Claude Code or Codex chat is a robot at a desk.",
+      "stars": 52,
+      "checked": "2026-12-30",
+      "why": "A quick way to see which session is done or stuck; the project says watching local logs costs no tokens.",
+      "url": "https://github.com/yc2049/agent-office",
+      "caveat": "MIT. Very early, created December 25. GitHub API star count observed December 30; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
+    {
+      "id": "agents-office-2026-12-30",
+      "date": "2026-12-30",
+      "name": "iskandarputra/agents_office",
+      "summary": "3D office for several coding tools, where agents wave when they need approval.",
+      "stars": 42,
+      "checked": "2026-12-30",
+      "why": "Puts approval requests where you can spot them.",
+      "url": "https://github.com/iskandarputra/agents_office",
+      "caveat": "MIT. Very early, created December 28. GitHub API star count observed December 30; not a popularity ranking. Not installed or tested.",
+      "label": "Notable open-source / editorial pick"
+    },
     {
       "id": "my-virtual-office-2026-12-23",
       "date": "2026-12-23",
