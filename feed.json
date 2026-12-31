@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "topics": [
   {
    "id": "blockchain",
@@ -4038,6 +4038,35 @@
     {
      "label": "Grayscale Zcash ETF inflows, Farside figures (crypto.news)",
      "url": "https://crypto.news/zcash-price-jumps-14-as-grayscale-etf-attracts-25-9m-in-two-days/"
+    }
+   ]
+  },
+  {
+   "id": "mkt-btc-usd-upside-move-2026-12-30-1754",
+   "date": "2026-12-30",
+   "topic": "blockchain",
+   "project": "bitcoin",
+   "type": "Market structure",
+   "status": "Price move / historical snapshot",
+   "title": "Bitcoin jumps back above $50,000, and ZEC touches $1,000",
+   "summary": "At the December 30 check around 5:54pm PST, BTC was $50,899, up 5.6% over a rolling 24 hours. ADA was $0.1292, up 5.2%. ZEC was $993, up 13.6%, after a Kraken traded high of $1,018. That is a high, not a close above $1,000.",
+   "detail": "Kraken showed BTC at $50,930 with a traded high of $51,674. ZEC/BTC was 0.019572, up 7.9%. NIGHT was $0.0441, up 6.6%, with NIGHT/BTC up 1.2%, under the +15% NIGHT/USD line. The drop reference of $0.03588 is unchanged. No clear cause. The jump came in thin year-end trading with about $50 million in Bitcoin short positions closed out over four hours, per CoinGlass data as reported by Bloomingbit. Separately, with no proven link to the price: the authors of the Waystone post-quantum proposal for Bitcoin offered a compromise the same day, allowing the current signature scheme to be used on its own. It remains a draft with no activation date and does not freeze coins. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Bitcoin short liquidations (Bloomingbit)",
+     "url": "https://en.bloomingbit.io/feed/news/127723"
+    },
+    {
+     "label": "Waystone proposal update (CoinDesk, December 30)",
+     "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
     }
    ]
   }
