@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "topics": [
   {
    "id": "blockchain",
@@ -4092,6 +4092,27 @@
     {
      "label": "Grayscale Zcash ETF inflows, Farside figures (MaxBit)",
      "url": "https://maxbit.cc/news/zcash-crosses-1000-etf-inflows-december-31"
+    }
+   ]
+  },
+  {
+   "id": "mkt-night-usd-downside-crossing-2026-12-31-0854",
+   "date": "2026-12-31",
+   "topic": "blockchain",
+   "project": "ecosystem",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "NIGHT crosses below its -5% watch line",
+   "summary": "At the December 31 check around 8:54am PST, NIGHT was $0.0398, down 5.4% over a rolling 24 hours, from $0.0405 at the 8:17am reading. NIGHT/BTC was 0.000000811, down 6.3%, underperforming BTC at $48,948. ZEC/BTC was up 5.9% for contrast.",
+   "detail": "Kraken showed NIGHT/USD at $0.0397, also its low for the day so far. That is a traded low, not a close. The price was below the $0.0415 support level, with the next watched support around $0.0378, still well above the $0.03588 drop reference. No NIGHT-specific news was found. BTC had also slid from its high of the previous evening. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
   }
