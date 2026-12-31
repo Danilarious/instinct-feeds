@@ -4069,6 +4069,31 @@
      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-usd-upside-move-2026-12-30-2354",
+   "date": "2026-12-30",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price move / historical snapshot",
+   "title": "ZEC pushes past $1,000 to $1,054",
+   "summary": "At the December 30 check around 11:54pm PST, ZEC was $1,054, up from $993 at 5:54pm and up 11.4% over a rolling 24 hours. ZEC/BTC was 0.020579, up 5.8%. BTC was $51,284, up 5.6%, holding its earlier jump.",
+   "detail": "Kraken showed ZEC/USD at $1,051 with a traded high of $1,064, not a close. NIGHT was $0.0441, down 0.8%, and NIGHT/BTC was down 5.8%, past the -5% line. That is mostly the rolling window, not a fresh drop: BTC rose while NIGHT held flat, and the previous night's spike sits in the 24-hour base. The drop reference of $0.03588 is unchanged. Context, with no proven cause: Grayscale's Zcash ETF took in $27.7 million on December 30 and $53.6 million over three sessions, according to Farside figures as reported by MaxBit. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Grayscale Zcash ETF inflows, Farside figures (MaxBit)",
+     "url": "https://maxbit.cc/news/zcash-crosses-1000-etf-inflows-december-31"
+    }
+   ]
   }
  ],
  "timeline": [
