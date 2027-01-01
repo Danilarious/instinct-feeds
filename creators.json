@@ -1,7 +1,82 @@
 {
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "editorial": "A checked collection, not a live trend chart. Dates on notes are publication dates when known; repository metrics are snapshots. Older essays are marked as archive. Inclusion is not endorsement.",
  "entries": [
+  {
+   "id": "rights-ny-training-data-law-20270101",
+   "date": "2027-01-01",
+   "kind": "New law / disclosure deadline",
+   "lens": "Rights & labor",
+   "title": "New York's AI training-data disclosure law reaches its first deadline",
+   "summary": "By January 1, developers of generative AI offered to New Yorkers must post a summary of the data used to train it, including whether it contains copyrighted material. Governor Hochul signed the law on December 19.",
+   "detail": "It requires a summary, not the datasets themselves, and does not require permission or payment. Based on a law firm's reading of the Act, which also flags open questions, including how much a company that fine-tunes someone else's model must disclose. Compliance was not checked.",
+   "sources": [
+    {
+     "label": "Akerman: New York's AI Training Data Transparency Act",
+     "url": "https://www.akerman.com/en/perspectives/new-yorks-newly-enacted-ai-training-data-transparency-act-who-is-covered-and-what-must-be-disclosed-by-january-1-2027.html"
+    }
+   ]
+  },
+  {
+   "id": "rights-australia-ai-copyright-plan-20261230",
+   "date": "2026-12-30",
+   "kind": "Government plan / reported",
+   "lens": "Rights & labor",
+   "title": "Australian artists sound the alarm over an AI copyright plan",
+   "summary": "At an invite-only briefing in mid-December, the Attorney-General outlined a permit system with a regulator to enforce it. The Australian Guild of Screen Composers warns against any opt-out or \"do not train\" list that puts the work of protection on creators.",
+   "detail": "No bill has been published. The government says it is consulting on options that give creators control and fair pay, and is expected to unveil an AI reform package in early 2027. The opt-out approach was floated by Anthropic.",
+   "sources": [
+    {
+     "label": "The Guardian on the briefing and response",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+    }
+   ]
+  },
+  {
+   "id": "rights-anthropic-settlement-checks-20261230",
+   "date": "2026-12-30",
+   "kind": "Author account / settlement payments",
+   "lens": "Rights & labor",
+   "title": "Anthropic settlement money is reaching authors, in parts",
+   "summary": "Writer Alan Boyle reports cashing $1,101.78 of the roughly $1,500 he expects as his half of the $3,000 for one book. Two rounds of payments have gone out under the $1.5 billion settlement over pirated books.",
+   "detail": "One author's experience, not a typical figure for everyone. Splits between authors and publishers differ, disputed claims are held back, and the rest of his share waits on the final installment from Anthropic.",
+   "sources": [
+    {
+     "label": "GeekWire: one author's payout",
+     "url": "https://www.geekwire.com/2026/anthropic-ai-piracy-payout/"
+    }
+   ]
+  },
+  {
+   "id": "rights-springer-nature-ai-clause-20261229",
+   "date": "2026-12-29",
+   "kind": "Author dispute / reported",
+   "lens": "Rights & labor",
+   "title": "A scholar pulls her chapter over Springer Nature's AI terms",
+   "summary": "Andrea Maria Pelliconi withdrew a co-authored book chapter rather than sign a contributor agreement with AI permissions she considered far too broad. Check AI and text-mining clauses before signing.",
+   "detail": "This is one dispute, reported by Times Higher Education. Springer Nature told the book's editor that its use stays within publication ethics standards and does not contribute to training its AI supplier's models. It also said it needs to develop and train its own AI tools.",
+   "sources": [
+    {
+     "label": "Times Higher Education",
+     "url": "https://www.timeshighereducation.com/news/scholar-withdraws-book-chapter-after-springer-nature-ai-row"
+    }
+   ]
+  },
+  {
+   "id": "film-val-kilmer-ai-performance-20261228",
+   "date": "2026-12-28",
+   "kind": "Reporting / planned release",
+   "lens": "Rights & labor",
+   "title": "An AI-recreated Val Kilmer reopens the consent argument",
+   "summary": "As Deep as the Grave, expected in 2027, recreates the late actor with generative AI, using archive material with his family's permission. His estate was paid.",
+   "detail": "Kilmer had agreed to the role before he died but could not film it. SAG-AFTRA says digital replicas of dead performers need authorization from their estates under applicable agreements and state law. The film is not out, and the result was not reviewed.",
+   "sources": [
+    {
+     "label": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/artificial-intelligence/late-hollywood-star-val-kilmer-s-ai-generated-performance-reignites-debate-over-future-of-cinema/4172879"
+    }
+   ]
+  },
   {
    "id": "artists-dom-dolla-taupin-ai-20261223",
    "date": "2026-12-23",
@@ -1131,6 +1206,18 @@
   }
  ],
  "repoPicks": [
+  {
+   "id": "creator-repo-openfilm-20270101",
+   "date": "2027-01-01",
+   "name": "openfilm/openfilm",
+   "summary": "A video editor that a coding agent can work in alongside you: it cuts the film, and you can point at any clip or moment and change it by hand.",
+   "stars": 13010,
+   "checked": "2027-01-01",
+   "why": "Version 1.0 came out January 1 with desktop apps for Apple silicon Macs and Windows, and private screening links for finished films.",
+   "url": "https://github.com/openfilm/openfilm",
+   "label": "Notable open-source / editorial pick, not a trend rank",
+   "caveat": "MIT code. The agent you connect may have its own costs. Private screenings upload the exported film to OpenFilm. Check the license and credit for any footage, music or voice before publishing. Feature claims are the maintainer's. GitHub API star snapshot. Not run here."
+  },
   {
    "id": "creator-repo-ace-music-v1-flash-20261225",
    "date": "2026-12-25",
