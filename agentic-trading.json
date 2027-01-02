@@ -1,93 +1,93 @@
 {
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "editorial": "A weekly rundown of the agentic trading space: agents and LLMs managing deterministic trading systems and strategies, agent wallets, on-chain automation and native swaps. The SatStacker beat leads. Dates belong to the news; stars and versions are checked snapshots, not live ranks. Nothing here is investment advice.",
  "stack": [
   {
    "id": "hummingbot",
    "name": "Hummingbot",
    "role": "Execution framework",
-   "note": "Stable unchanged. Last repository push December 24; not a release.",
+   "note": "Stable unchanged since November 18.",
    "latest": "v2.18.0",
    "latestDate": "2026-11-18",
-   "stars": 21896,
-   "checked": "2026-12-26",
+   "stars": 21960,
+   "checked": "2027-01-02",
    "url": "https://github.com/hummingbot/hummingbot"
   },
   {
    "id": "condor",
    "name": "Condor",
    "role": "Agent harness",
-   "note": "No published releases or tags found. Last repository push November 26; this date is a push, not a release.",
+   "note": "Still no tagged release.",
    "latest": "No tagged releases",
    "latestDate": "2026-11-26",
-   "stars": 301,
-   "checked": "2026-12-26",
+   "stars": 306,
+   "checked": "2027-01-02",
    "url": "https://github.com/hummingbot/condor"
   },
   {
    "id": "nautilus",
    "name": "Nautilus Trader",
    "role": "Execution engine",
-   "note": "December 26 UTC release candidate adds order splitting and Lighter binary options support, with breaking changes. Latest stable remains 1.231.0.",
+   "note": "2.0.0rc12 (December 26) is a prerelease with breaking changes. Latest stable is still 1.231.0.",
    "latest": "v1.231.0 stable / v2.0.0rc12 prerelease",
    "latestDate": "2026-12-26",
-   "stars": 32857,
-   "checked": "2026-12-26",
+   "stars": 33076,
+   "checked": "2027-01-02",
    "url": "https://github.com/nautechsystems/nautilus_trader"
   },
   {
    "id": "jesse",
    "name": "Jesse",
    "role": "Strategy research + live",
-   "note": "No new release. PyPI and the newest GitHub tag remain 3.7.7.",
-   "latest": "3.7.7",
-   "latestDate": "2026-12-18",
-   "stars": 8947,
-   "checked": "2026-12-26",
+   "note": "3.7.9 published to PyPI December 29.",
+   "latest": "3.7.9",
+   "latestDate": "2026-12-29",
+   "stars": 8972,
+   "checked": "2027-01-02",
    "url": "https://github.com/jesse-ai/jesse"
   },
   {
    "id": "freqtrade",
    "name": "Freqtrade + FreqAI",
    "role": "Bot + ML loop",
-   "note": "GitHub and PyPI still agree on 2026.11. A December 26 repository push is not a release.",
-   "latest": "2026.11",
-   "latestDate": "2026-11-30",
-   "stars": 58387,
-   "checked": "2026-12-26",
+   "note": "2026.12 released December 31. Some backtest and dry-run results can differ from earlier versions; check the config changes before upgrading.",
+   "latest": "2026.12",
+   "latestDate": "2026-12-31",
+   "stars": 58656,
+   "checked": "2027-01-02",
    "url": "https://github.com/freqtrade/freqtrade"
   },
   {
    "id": "wavelength",
    "name": "Wavelength / Lightning agent tools",
    "role": "Agent payments (BTC)",
-   "note": "v0.3.0 makes opt-in Ark-backed Lightning channels part of the stable release. Separate lightning-agent-tools remains v0.2.5 (60 stars, last pushed May 29).",
+   "note": "v0.3.0 unchanged. lightning-agent-tools remains v0.2.5.",
    "latest": "v0.3.0; agent-tools v0.2.5",
    "latestDate": "2026-12-23",
    "stars": 67,
-   "checked": "2026-12-26",
+   "checked": "2027-01-02",
    "url": "https://github.com/lightninglabs/wavelength"
   },
   {
    "id": "agentkit",
    "name": "Coinbase AgentKit",
    "role": "Agent wallets",
-   "note": "PyPI coinbase-agentkit is unchanged; visible GitHub releases are March 2025 nightlies. Product announcements are not AgentKit package releases.",
+   "note": "PyPI package unchanged at 0.7.4.",
    "latest": "PyPI 0.7.4 / old GitHub nightlies",
    "latestDate": "2025-10-03",
-   "stars": 1378,
-   "checked": "2026-12-26",
+   "stars": 1382,
+   "checked": "2027-01-02",
    "url": "https://github.com/coinbase/agentkit"
   },
   {
    "id": "turnkey",
    "name": "Turnkey",
    "role": "Wallet infrastructure",
-   "note": "SDK bundle unchanged. The December 23 push is not a new bundled release.",
-   "latest": "v2026.12.0",
-   "latestDate": "2026-12-04",
-   "stars": 105,
-   "checked": "2026-12-26",
+   "note": "SDK bundle v2026.12.1 released December 29, including ML-DSA-44 (post-quantum) support in sdk-server.",
+   "latest": "v2026.12.1",
+   "latestDate": "2026-12-29",
+   "stars": 106,
+   "checked": "2027-01-02",
    "url": "https://github.com/tkhq/sdk"
   }
  ],
@@ -1164,6 +1164,123 @@
      "url": "https://github.com/lightninglabs/wavelength/releases/tag/v0.3.0"
     }
    ]
+  },
+  {
+   "id": "at-broker-ai-usage-2026-12-24",
+   "date": "2026-12-24",
+   "type": "Reality check",
+   "status": "Reported analysis / no returns disclosed",
+   "title": "Brokers report AI users trading much more, with no returns published",
+   "summary": "A Bloomberg analysis, as summarized by Startup Fortune, counts more than 2 million Robinhood, SoFi, Webull and eToro customers using AI chatbots or trading agents in 2026. eToro's AI users trade 30 to 50 times more often than non-users.",
+   "detail": "None of the four firms' released figures include returns for AI users. eToro's figure compares two different groups of people, so it does not show the tools caused the extra trading. More orders is not the same as better results.",
+   "sources": [
+    {
+     "label": "Startup Fortune on the Bloomberg analysis",
+     "url": "https://startupfortune.com/robinhood-and-etoro-ai-users-trade-far-more-with-no-proof-they-earn-more/"
+    }
+   ]
+  },
+  {
+   "id": "at-clawd-wallet-drain-2026-12-27",
+   "date": "2026-12-27",
+   "type": "Security",
+   "status": "Developer report / entry point unconfirmed",
+   "title": "An AI agent's wallet is drained after its harness is reached",
+   "summary": "Developer Austin Griffith said on December 27 that the wallet of his agent, Clawd, was drained and that attackers had reached his personal agent setup and were asking for credentials. He first put the loss at about half an ETH or more.",
+   "detail": "His theory is that a malicious job posted on one of the services that sell the agent's work opened the way in. That is a suspicion, not a finding. He also warned that his GitHub access may be affected. The lesson that holds regardless: an agent that takes outside work should not sit next to your keys and code-publishing access.",
+   "sources": [
+    {
+     "label": "The Defiant report, republished by cryptonews.net",
+     "url": "https://cryptonews.net/news/security/33953584/"
+    },
+    {
+     "label": "GweiWire on the suspected job route",
+     "url": "https://www.gweiwire.com/p/clawd-ai-agent-wallet-drained-malicious-job"
+    }
+   ]
+  },
+  {
+   "id": "at-warden-guarded-mcp-2026-12-29",
+   "date": "2026-12-29",
+   "type": "Agent wallets",
+   "status": "Live / vendor-described",
+   "title": "Warden ships agent budgets and a hands-free trading mode",
+   "summary": "Warden says its trading MCP server, agent wallet and budgets are live. An agent can answer questions, prepare trades for you to sign, or trade on its own for a set period.",
+   "detail": "In Warden's 24-hour hands-free example, swaps are limited to $5,000 a day and a single trade over $1,000 comes back for approval. Limits are held by Warden rather than inside the agent. These are the vendor's own claims, not tested or audited here, and hands-free mode can still lose money within the limits.",
+   "sources": [
+    {
+     "label": "Warden: Q4 roadmap shipped",
+     "url": "https://wardenprotocol.org/blog/warden-q4-roadmap-shipped"
+    }
+   ]
+  },
+  {
+   "id": "at-intent-mandate-study-2026-12-29",
+   "date": "2026-12-29",
+   "type": "Research",
+   "status": "arXiv preprint / not peer-reviewed",
+   "title": "Study: AI auditors of trading agents miss what is missing",
+   "summary": "Researchers tested an auditor model that checks a trading agent's plans against the owner's mandate. Auditors caught a wrong field but approved the same field when it was simply absent. A deterministic code gate stopped 39 of 41 defective plans.",
+   "detail": "Sandbox trials, not live trading. Injected instructions hidden in content were caught at most 12.5% of the time in the plain view. The authors recommend checking fields in ordinary code and sending anything the mandate leaves open back to the owner.",
+   "sources": [
+    {
+     "label": "arXiv 2612.45701",
+     "url": "https://arxiv.org/abs/2612.45701"
+    }
+   ]
+  },
+  {
+   "id": "at-experience-mirage-2026-12-29",
+   "date": "2026-12-29",
+   "type": "Research",
+   "status": "arXiv preprint / not peer-reviewed",
+   "title": "Study: trading agents can learn the wrong lesson from real results",
+   "summary": "An agent may remember a profitable rebalance as a success even when doing nothing would have earned more. The paper calls this experience mirage and reports it across six memory methods, three models and three market datasets.",
+   "detail": "Backtest-style evaluation on the authors' datasets, not live results. Stronger reasoning did not consistently improve returns. Useful if you let an agent keep notes on its own trades: score each action against holding, not only against zero.",
+   "sources": [
+    {
+     "label": "arXiv 2612.45911",
+     "url": "https://arxiv.org/abs/2612.45911"
+    }
+   ]
+  },
+  {
+   "id": "at-tradingview-mcp-paper-2026-12-30",
+   "date": "2026-12-30",
+   "type": "Tools",
+   "status": "Live / simulated money",
+   "title": "TradingView's AI Copilot and MCP can now place paper trades",
+   "summary": "An assistant can open simulated accounts, place orders with stops and targets, and review the history, using virtual money and live market prices.",
+   "detail": "Paper trading only. TradingView says the assistant states the order and waits for confirmation before acting. Simulated fills do not guarantee real ones. A practical way to forward-test a strategy before any real money.",
+   "sources": [
+    {
+     "label": "TradingView blog",
+     "url": "https://www.tradingview.com/blog/en/ai-copilot-mcp-paper-trading-64062/"
+    }
+   ]
+  },
+  {
+   "id": "at-stack-watch-2027-01-02",
+   "date": "2027-01-02",
+   "type": "Stack watch",
+   "status": "Releases / checked January 2",
+   "title": "Stack watch: new Freqtrade, Jesse and Turnkey releases",
+   "summary": "Freqtrade 2026.12 (December 31), Jesse 3.7.9 and the Turnkey v2026.12.1 SDK bundle (both December 29) are new.",
+   "detail": "Freqtrade says some backtest and dry-run values can differ from earlier versions, and two settings are now required if those config sections are present. Nautilus Trader stays at 2.0.0rc12 prerelease and 1.231.0 stable. Hummingbot v2.18.0, Wavelength v0.3.0, lightning-agent-tools v0.2.5 and AgentKit 0.7.4 on PyPI are unchanged. Condor has no tagged release. No upgrades tested.",
+   "sources": [
+    {
+     "label": "Freqtrade 2026.12",
+     "url": "https://github.com/freqtrade/freqtrade/releases/tag/2026.12"
+    },
+    {
+     "label": "Turnkey SDK v2026.12.1",
+     "url": "https://github.com/tkhq/sdk/releases/tag/v2026.12.1"
+    },
+    {
+     "label": "Jesse on PyPI",
+     "url": "https://pypi.org/project/jesse/3.7.9/"
+    }
+   ]
   }
  ],
  "repoPicks": [
@@ -1621,6 +1738,42 @@
    "why": "A concrete version of the owner-signed envelope idea, where the contract holds the funds and checks each swap so a restarted or confused agent cannot reset its budget.",
    "url": "https://github.com/proofofian/pq-envelope-intents",
    "caveat": "MIT. Local devnet only, unaudited, built on experimental post-quantum verifiers. Not for real funds. Last pushed December 11. Not run here.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "x402-budget-conformance-2027-01-02",
+   "date": "2027-01-02",
+   "name": "proofofian/x402-budget-conformance",
+   "summary": "Open tests for whether x402 clients and wallets actually enforce an agent's spending limits, run on a local test chain.",
+   "stars": 57,
+   "checked": "2027-01-02",
+   "why": "A way to check limit claims, including whether a budget survives an agent restart.",
+   "url": "https://github.com/proofofian/x402-budget-conformance",
+   "caveat": "MIT. Single-author project created December 9, last pushed December 11. Results for any named tool were not verified here. Star count is a snapshot, not a trend rank. Not run here.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "volrix-trade-2027-01-02",
+   "date": "2027-01-02",
+   "name": "volrixqt/volrix-trade",
+   "summary": "Self-hosted paper and live algo trading for Indian brokers and Delta Exchange India, with a built-in MCP server.",
+   "stars": 14,
+   "checked": "2027-01-02",
+   "why": "Paper testing and agent access on your own machine.",
+   "url": "https://github.com/volrixqt/volrix-trade",
+   "caveat": "Apache-2.0. Very new (created December 21) with few stars. Read the install script before piping it to a shell, and start on paper. Star count is a snapshot, not a trend rank. Not run here.",
+   "label": "Notable open-source / editorial pick"
+  },
+  {
+   "id": "experience-mirage-2027-01-02",
+   "date": "2027-01-02",
+   "name": "AgenticFinLab/Experience-Mirage",
+   "summary": "Code for the study on misleading trading memories in financial agents.",
+   "stars": 2,
+   "checked": "2027-01-02",
+   "why": "Lets you inspect how the paper scores past trades against holding.",
+   "url": "https://github.com/AgenticFinLab/Experience-Mirage",
+   "caveat": "Apache-2.0. Research code, not a trading system. Star count is a snapshot, not a trend rank. Not run here.",
    "label": "Notable open-source / editorial pick"
   }
  ]
