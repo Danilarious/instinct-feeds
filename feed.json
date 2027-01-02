@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "topics": [
   {
    "id": "blockchain",
@@ -4105,6 +4105,27 @@
    "title": "NIGHT crosses below its -5% watch line",
    "summary": "At the December 31 check around 8:54am PST, NIGHT was $0.0398, down 5.4% over a rolling 24 hours, from $0.0405 at the 8:17am reading. NIGHT/BTC was 0.000000811, down 6.3%, underperforming BTC at $48,948. ZEC/BTC was up 5.9% for contrast.",
    "detail": "Kraken showed NIGHT/USD at $0.0397, also its low for the day so far. That is a traded low, not a close. The price was below the $0.0415 support level, with the next watched support around $0.0378, still well above the $0.03588 drop reference. No NIGHT-specific news was found. BTC had also slid from its high of the previous evening. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    }
+   ]
+  },
+  {
+   "id": "mkt-zec-usd-downside-crossing-2027-01-01-2055",
+   "date": "2027-01-01",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price alert / historical snapshot",
+   "title": "ZEC crosses below -5% on the day as the market falls",
+   "summary": "At the January 1 check around 8:55pm PST, ZEC was $936, down 7.3% over a rolling 24 hours, from $1,035 at the morning reading. BTC was $46,978, down 4.3%. ZEC/BTC was 0.019926, down 3.2%, so ZEC fell harder than BTC.",
+   "detail": "The Kraken reading at the check was $951 with a low of $945, above the $936 aggregate figure. Kraken traded down to about $933 a minute or so later, so the price was still moving. Kraken's low for BTC was $46,343. NIGHT was $0.0403, flat over 24 hours with no new low, and NIGHT/BTC was up 4.5%. No new Zcash-specific news was found to explain the move. The drop reference of $0.03588 is unchanged. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
    "sources": [
     {
      "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
