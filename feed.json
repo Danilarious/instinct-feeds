@@ -4136,6 +4136,35 @@
      "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
     }
    ]
+  },
+  {
+   "id": "mkt-zec-usd-downside-move-2027-01-01-2355",
+   "date": "2027-01-01",
+   "topic": "blockchain",
+   "project": "zcash",
+   "type": "Market structure",
+   "status": "Price move / historical snapshot",
+   "title": "Selloff deepens: ZEC down 13% on the day",
+   "summary": "At the January 1 check around 11:55pm PST, ZEC was $887, down 13.1% over a rolling 24 hours, from $936 at 8:55pm. BTC was $46,751, down 5.3%. ZEC/BTC was 0.018953, down 8.4%, strongly underperforming BTC.",
+   "detail": "Kraken showed ZEC/USD at $895 with a low of $893, and a BTC low of $46,343. ADA was $0.1184, down 5.7%. NIGHT was $0.0409, down 4.7%, holding up better than BTC, with NIGHT/BTC up 0.5%. Several outlets link the wider selloff to new US and Israeli strikes on Iran, which pushed oil up. That is the reported driver, and it does not show how much of any one coin's fall it explains, including why ZEC fell further than BTC. The drop reference of $0.03588 is unchanged. The price APIs show current values, not the archived check. Historical snapshot, not live quotes or investment advice.",
+   "sources": [
+    {
+     "label": "CoinGecko aggregate USD/BTC snapshot API (live)",
+     "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin%2Czcash%2Ccardano%2Cmidnight-3&vs_currencies=usd%2Cbtc&include_24hr_change=true"
+    },
+    {
+     "label": "Kraken public ticker: BTC, ADA, ZEC and NIGHT (live)",
+     "url": "https://api.kraken.com/0/public/Ticker?pair=NIGHTUSD%2CZECUSD%2CXBTUSD%2CADAUSD"
+    },
+    {
+     "label": "Crypto falls as US-Iran strikes resume (ETHNews)",
+     "url": "https://ethnews.com/bitcoin-falls-below-47000-as-u-s-iran-strikes-drag-crypto-lower/"
+    },
+    {
+     "label": "Oil and the renewed strikes (Reuters via Investing.com)",
+     "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730"
+    }
+   ]
   }
  ],
  "timeline": [
